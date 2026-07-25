@@ -655,7 +655,6 @@ def main() -> None:
     traffic_path = Path(args.traffic)
     threat_path = Path(args.threat)
     derived_path = Path(args.derived)
-    started_at = pd.Timestamp.now(tz="Europe/Istanbul").isoformat()
     wall = time.perf_counter()
 
     print("STAGE read restricted raw inputs", flush=True)
@@ -766,13 +765,10 @@ def main() -> None:
 
     payload = {
         "status": "COMPLETE_STRICT_TEMPORAL_EXPOSURE_UNCERTAINTY",
-        "created_at": pd.Timestamp.now(tz="Europe/Istanbul").isoformat(),
-        "started_at": started_at,
         "runtime_seconds": time.perf_counter() - wall,
         "environment": {
             "python": platform.python_version(),
-            "platform": platform.platform(),
-            "host": platform.node(),
+            "os_family": "Windows",
             "logical_cpu": os.cpu_count(),
             "packages": package_versions(),
         },

@@ -1,9 +1,9 @@
-"""Generate the empirical manuscript figures from the canonical corrected run.
+"""Generate empirical figures from the corrected and sensitivity runs.
 
 The workflow diagram is source-native TikZ and is compiled separately.  This
-script deliberately reads only the aggregate JSON produced by the corrected
-1,233-positive, group-disjoint run.  It never reads the predecessor 19,311-label
-model outputs or restricted row-level telemetry.
+script reads only aggregate JSON produced by the corrected 1,233-positive run,
+the reviewer-directed sensitivity run, and the round-2 linkage audit.  It never
+reads restricted row-level telemetry.
 """
 
 from __future__ import annotations
@@ -14,6 +14,7 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
+import pandas as pd
 
 from fig_style import ACCENT, C1, C2, C3, GRID, INK, NEUTRAL, save, set_style
 
@@ -30,9 +31,24 @@ LOCAL_RESULTS = LOCAL_CANDIDATES[-1] if LOCAL_CANDIDATES else Path("__missing_lo
 PUBLIC_RESULTS = ROOT / "results" / "corrected_linkage_results.json"
 DEFAULT_RESULTS = LOCAL_RESULTS if LOCAL_RESULTS.exists() else PUBLIC_RESULTS
 
-# Aggregate construct-audit count from the preserved predecessor target record.
-# This is contextual evidence, not a corrected-run model metric.
-PREDECESSOR_AUDIT_COUNT = 19_311
+# The archived reviewer-sensitivity curve is not distributed. Supply an
+# authorized aggregate curve explicitly to regenerate that optional figure.
+DEFAULT_SENSITIVITY_PR = None
+
+LOCAL_ROUND2_CANDIDATES = sorted(
+    ROOT.glob("experiments/*/out/reviewer_major_round2_results.json")
+)
+LOCAL_ROUND2_RESULTS = (
+    LOCAL_ROUND2_CANDIDATES[-1]
+    if LOCAL_ROUND2_CANDIDATES
+    else Path("__missing_local_round2_results__")
+)
+PUBLIC_ROUND2_RESULTS = ROOT / "results" / "reviewer_major_round2_results.json"
+DEFAULT_ROUND2_RESULTS = (
+    LOCAL_ROUND2_RESULTS
+    if LOCAL_ROUND2_RESULTS.exists()
+    else PUBLIC_ROUND2_RESULTS
+)
 
 
 def panel_label(ax, label: str, size: float = 9.5) -> None:
@@ -49,100 +65,99 @@ def panel_label(ax, label: str, size: float = 9.5) -> None:
     )
 
 
-def linkage(data: dict, out: Path) -> None:
+def linkage(data: dict, round2: dict, out: Path) -> None:
     audit = data["label_audit"]
+    exact = round2["exact_set_audit"]
+    comparison = exact["strict_window_membership_versus_zero_tolerance_canonical"]
+    mechanism = exact["mechanism"]
+    shared = comparison["both"]
+    restored = comparison["left_only"]
+    per_session_only = comparison["right_only"]
+    strict_rows = mechanism["strict_window_membership_rows"]
+    zero_second_rows = mechanism["zero_tolerance_canonical_rows"]
+    canonical_rows = mechanism["thirty_second_canonical_rows"]
+    if shared + restored != strict_rows:
+        raise ValueError("Strict-window exact-set decomposition is inconsistent")
+    if shared + per_session_only != zero_second_rows:
+        raise ValueError("Zero-tolerance exact-set decomposition is inconsistent")
+    if shared + restored + per_session_only != canonical_rows:
+        raise ValueError("Thirty-second exact-set decomposition is inconsistent")
+    if canonical_rows != audit["corrected_positive_rows"]:
+        raise ValueError("Round-2 and canonical positive counts disagree")
     old_rc = plt.rcParams.copy()
     plt.rcParams.update({"axes.labelsize": 9.5, "xtick.labelsize": 9.0, "ytick.labelsize": 9.0})
-    fig, axes = plt.subplots(
-        1,
-        2,
-        figsize=(8.25, 2.6),
-        gridspec_kw={"width_ratios": [1.15, 1.0]},
-    )
-
-    names = [
-        "Traffic rows",
-        "Unrestricted ID contrast",
-        "Corrected same-session target",
+    fig, ax = plt.subplots(1, 1, figsize=(8.25, 2.45))
+    labels = [
+        "Strict-window ID membership (S)",
+        "Per-session target at 0 s (C0)",
+        "Per-session target at 30 s (C30)",
     ]
-    values = [audit["traffic_rows"], PREDECESSOR_AUDIT_COUNT, audit["corrected_positive_rows"]]
-    colors = [C1, NEUTRAL, ACCENT]
-    y = np.arange(len(names))
-    bars = axes[0].barh(y, values, color=colors, height=0.58, zorder=3)
-    axes[0].set_xscale("log")
-    axes[0].set_yticks(y, names)
-    axes[0].set_ylim(3.1, -1.1)
-    axes[0].set_xlabel("Rows (log scale)")
-    axes[0].grid(axis="x", color=GRID, linewidth=0.7, zorder=0)
-    axes[0].spines["left"].set_visible(True)
-    axes[0].tick_params(axis="y", length=0)
-    for bar, value in zip(bars, values):
-        axes[0].text(
-            value * 1.10,
-            bar.get_y() + bar.get_height() / 2,
-            f"{value:,}",
+    y = np.arange(len(labels))[::-1]
+    shared_values = np.array([shared, shared, shared])
+    restored_values = np.array([restored, 0, restored])
+    per_session_values = np.array([0, per_session_only, per_session_only])
+    totals = np.array([strict_rows, zero_second_rows, canonical_rows])
+
+    ax.barh(
+        y,
+        shared_values,
+        height=0.48,
+        color=C1,
+        edgecolor="white",
+        linewidth=0.7,
+        label=f"Shared at 0 s ({shared:,})",
+        zorder=3,
+    )
+    ax.barh(
+        y,
+        restored_values,
+        left=shared_values,
+        height=0.48,
+        color=ACCENT,
+        edgecolor="white",
+        linewidth=0.7,
+        label=f"Recovered into C30 ({restored:,})",
+        zorder=3,
+    )
+    ax.barh(
+        y,
+        per_session_values,
+        left=shared_values + restored_values,
+        height=0.48,
+        color=NEUTRAL,
+        edgecolor="white",
+        linewidth=0.7,
+        label=f"Outside global envelope ({per_session_only:,})",
+        zorder=3,
+    )
+    for yi, total in zip(y, totals):
+        ax.annotate(
+            f"{total:,}",
+            (total, yi),
+            xytext=(6, 0),
+            textcoords="offset points",
+            ha="left",
             va="center",
-            fontsize=9,
+            fontsize=8.6,
             color=INK,
         )
-    panel_label(axes[0], "a", size=10.5)
-
-    tolerances = [0, 30, 60, 300]
-    tolerance_counts = [audit["tolerance_positive_rows"][str(x)] for x in tolerances]
-    axes[1].plot(
-        tolerances,
-        tolerance_counts,
-        marker="o",
-        color=C1,
-        linewidth=1.8,
-        markersize=4.5,
-        label="Time-compatible rows",
+    ax.set_yticks(y, labels)
+    ax.set_xlabel("Traffic rows")
+    ax.set_xlim(0, 1325)
+    ax.grid(axis="x", color=GRID, linewidth=0.7, zorder=0)
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="y", length=0)
+    ax.legend(
+        frameon=False,
+        loc="lower center",
+        bbox_to_anchor=(0.5, 1.01),
+        ncol=3,
+        fontsize=8.0,
+        columnspacing=1.5,
+        handlelength=1.8,
     )
-    direct_tuple_count = audit.get(
-        "exact_direct_tuple_rows_fail_closed",
-        audit.get("exact_direct_tuple_rows"),
-    )
-    if direct_tuple_count is None:
-        raise KeyError("No direct-tuple audit count found in canonical results")
-    axes[1].axhline(
-        direct_tuple_count,
-        color=ACCENT,
-        linestyle="--",
-        linewidth=1.25,
-        label="Direct and NAT-aware\ntuple audits",
-    )
-    axes[1].set_xticks(tolerances)
-    axes[1].set_xlabel("Boundary tolerance (s)")
-    axes[1].set_ylabel("Corrected positives")
-    axes[1].set_ylim(min(tolerance_counts) - 5, max(tolerance_counts) + 8)
-    axes[1].grid(axis="y", color=GRID, linewidth=0.7)
-    axes[1].annotate(
-        f"{tolerance_counts[0]:,}",
-        (tolerances[0], tolerance_counts[0]),
-        xytext=(0, 7),
-        textcoords="offset points",
-        ha="center",
-        fontsize=8.4,
-    )
-    axes[1].annotate(
-        "1,233 at 30--300 s",
-        (60, tolerance_counts[2]),
-        xytext=(0, 8),
-        textcoords="offset points",
-        ha="center",
-        fontsize=8.4,
-    )
-    leg = axes[1].legend(frameon=False, bbox_to_anchor=(1.05, 1.0), loc="upper left", fontsize=8.2)
-    leg.set_in_layout(False)
-    panel_label(axes[1], "b", size=10.5)
-
-    fig.tight_layout(w_pad=4.4)
-    fig.savefig(out / "fig_corrected_linkage_audit.pdf", bbox_inches="tight", bbox_extra_artists=[leg], pad_inches=0.03, facecolor="white")
-    fig.savefig(out / "fig_corrected_linkage_audit.png", bbox_inches="tight", bbox_extra_artists=[leg], pad_inches=0.03, facecolor="white")
-    fallback_dir = out / "figures"
-    if fallback_dir.exists():
-        fig.savefig(fallback_dir / "fig_corrected_linkage_audit.png", bbox_inches="tight", bbox_extra_artists=[leg], pad_inches=0.03, facecolor="white")
-    plt.close(fig)
+    fig.tight_layout(pad=0.45)
+    save(fig, out, "fig_corrected_linkage_audit")
     plt.rcParams.update(old_rc)
 
 
@@ -174,12 +189,12 @@ def model_evidence(data: dict, out: Path) -> None:
     }
     labels = [
         "XGBoost / full core",
-        "XGBoost / no outcome",
-        "XGBoost / hard proxy",
-        "Extra Trees / no outcome",
-        "LightGBM / no outcome",
-        "CatBoost / no outcome",
-        "Linear / no outcome",
+        "XGBoost / App-ID-retaining completed session",
+        "XGBoost / exposure only",
+        "Extra Trees / App-ID-retaining completed session",
+        "LightGBM / App-ID-retaining completed session",
+        "CatBoost / App-ID-retaining completed session",
+        "Linear / App-ID-retaining completed session",
     ]
     colors = [ACCENT, C1, C2, C3, C3, C3, NEUTRAL]
     metrics = [
@@ -243,9 +258,9 @@ def topk_budget(data: dict, out: Path) -> None:
         and row["feature_set"] in {"full_core", "no_outcome", "hard_proxy"}
     ]
     styles = {
-        "full_core": ("Full core (upper bound)", ACCENT, "o"),
-        "no_outcome": ("No outcome (primary)", C1, "s"),
-        "hard_proxy": ("Hard proxy stress test", C2, "^"),
+        "full_core": ("Outcome-inclusive full core", ACCENT, "o"),
+        "no_outcome": ("App-ID-retaining completed session", C1, "s"),
+        "hard_proxy": ("Exposure only", C2, "^"),
     }
     fig, axes = plt.subplots(1, 2, figsize=(8.25, 3.25), sharex=True)
     for feature_set, (label, color, marker) in styles.items():
@@ -266,10 +281,21 @@ def topk_budget(data: dict, out: Path) -> None:
         ax.grid(color=GRID, linewidth=0.7)
     axes[0].set_ylabel("Precision")
     axes[1].set_ylabel("Recall")
-    axes[0].legend(frameon=False, loc="upper right", fontsize=7.2)
+    handles, legend_labels = axes[0].get_legend_handles_labels()
+    fig.legend(
+        handles,
+        legend_labels,
+        frameon=False,
+        loc="upper center",
+        bbox_to_anchor=(0.5, 1.01),
+        ncol=3,
+        fontsize=7.0,
+        columnspacing=1.5,
+        handlelength=2.5,
+    )
     panel_label(axes[0], "a")
     panel_label(axes[1], "b")
-    fig.tight_layout(w_pad=4.4)
+    fig.tight_layout(rect=(0, 0, 1, 0.91), w_pad=4.4)
     save(fig, out, "fig_corrected_topk_budget")
 
 
@@ -321,7 +347,6 @@ def stability(data: dict, out: Path) -> None:
     )
     axes[0].set_xlabel("Complete-fit seed")
     axes[0].set_ylabel("Score")
-    axes[0].set_title("Stochastic fit sensitivity")
 
     axes[1].plot(
         range(1, 4),
@@ -341,7 +366,6 @@ def stability(data: dict, out: Path) -> None:
     )
     axes[1].set_xticks([1, 2, 3])
     axes[1].set_xlabel("Ordered test block")
-    axes[1].set_title("Within-window block variation")
     for ax in axes:
         ax.set_ylim(0.45, 1.02)
         ax.grid(color=GRID, linewidth=0.7)
@@ -352,19 +376,78 @@ def stability(data: dict, out: Path) -> None:
     save(fig, out, "fig_corrected_stability")
 
 
+def sensitivity_pr_curve(path: Path, out: Path) -> None:
+    frame = pd.read_csv(path)
+    styles = {
+        "Direct-outcome-excluded XGBoost": (
+            C1,
+            "-",
+            2.0,
+            "App-ID-retaining completed-session XGBoost",
+        ),
+        "Hard-proxy XGBoost": (C2, "--", 1.8, "Exposure-only XGBoost"),
+        "Balanced direct-outcome-excluded XGBoost": (
+            ACCENT,
+            "-.",
+            1.6,
+            "Balanced App-ID-retaining XGBoost",
+        ),
+        "One-hot balanced linear": (NEUTRAL, ":", 1.8, "One-hot balanced linear"),
+    }
+    fig, ax = plt.subplots(1, 1, figsize=(5.7, 3.65))
+    for analysis, (color, line_style, width, display_label) in styles.items():
+        subset = frame.loc[frame["analysis"].eq(analysis)].sort_values(
+            "recall", kind="mergesort"
+        )
+        if subset.empty:
+            raise ValueError(f"Missing sensitivity curve: {analysis}")
+        ax.plot(
+            subset["recall"],
+            subset["precision"],
+            color=color,
+            linestyle=line_style,
+            linewidth=width,
+            label=display_label,
+        )
+    ax.axhline(
+        0.0009531707224080905,
+        color=INK,
+        linestyle=(0, (1, 2)),
+        linewidth=1.0,
+        label="Test prevalence",
+    )
+    ax.set_xlabel("Recall")
+    ax.set_ylabel("Precision")
+    ax.set_xlim(0, 1.0)
+    ax.set_ylim(0, 1.02)
+    ax.grid(color=GRID, linewidth=0.7)
+    ax.legend(frameon=False, loc="upper right", fontsize=7.0)
+    fig.tight_layout()
+    save(fig, out, "fig_reviewer_sensitivity_pr_curve")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--results", type=Path, default=DEFAULT_RESULTS)
+    parser.add_argument("--round2-results", type=Path, default=DEFAULT_ROUND2_RESULTS)
+    parser.add_argument("--sensitivity-pr", type=Path, default=DEFAULT_SENSITIVITY_PR)
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--only-linkage", action="store_true")
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     print(f"figure data source: {args.results.resolve()}")
     data = json.loads(args.results.read_text(encoding="utf-8"))
+    print(f"round-2 data source: {args.round2_results.resolve()}")
+    round2 = json.loads(args.round2_results.read_text(encoding="utf-8"))
     set_style()
-    linkage(data, args.output_dir)
+    linkage(data, round2, args.output_dir)
+    if args.only_linkage:
+        return
     model_evidence(data, args.output_dir)
     topk_budget(data, args.output_dir)
     stability(data, args.output_dir)
+    if args.sensitivity_pr is not None:
+        sensitivity_pr_curve(args.sensitivity_pr, args.output_dir)
 
 
 if __name__ == "__main__":

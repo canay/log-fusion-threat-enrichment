@@ -1,0 +1,627 @@
+{
+  "status": "COMPLETE_MAJOR_TRIGGER_CLOSURE",
+  "runtime_seconds": 357.87889140000334,
+  "privacy": "aggregate_only_no_row_level_labels_predictions_addresses_identifiers_group_hashes_event_names_policy_values_or_absolute_timestamps",
+  "environment": {
+    "python": "3.12.12",
+    "os_family": "Windows",
+    "logical_cpu": 8,
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.1.3"
+    }
+  },
+  "provenance": {
+    "traffic_sha256": "bd51c9a249b13220dd5c1b3d4c6e52d19178c0ee7bf85fac1cae110d445b4fe4",
+    "threat_sha256": "9df84bc33c7cf090b05b015f7aafb98a4354cc5a4f3f8938fde77ff6cd8ae00f",
+    "canonical_script_sha256": "94742674c8e5a5757a65879b5a540bd5885520aa395d21e36386d12a5cb3a20e",
+    "canonical_results_sha256": "c47161d97af7f215231eacbb4553442ad10a2930a1527595aacbbcc255409309",
+    "closure_script_sha256": "606ee00464cf1093d9e7b965ed74ca940d24e8805c64c3d6a2d1966649be1a8c",
+    "canonical_target_positive_rows": 1233,
+    "canonical_split_test_rows": 209826,
+    "canonical_split_test_positives": 200,
+    "frozen_reference_average_precision": 0.5594559713876998,
+    "closure_reference_average_precision": 0.5544703157128473,
+    "reference_average_precision_absolute_difference": 0.0049856556748524294
+  },
+  "window_scope_audit": {
+    "traffic_export_duration_seconds": 2794.0,
+    "threat_export_duration_seconds": 23426.0,
+    "traffic_rows": 1048576,
+    "threat_rows": 186271,
+    "traffic_zero_session_id_rows": 230181,
+    "traffic_zero_session_id_fraction": 0.21951770782470703,
+    "threat_zero_session_id_rows": 163598,
+    "threat_zero_session_id_fraction": 0.8782794960031353,
+    "threat_rows_inside_strict_traffic_window": 7987,
+    "nonzero_threat_rows_inside_strict_traffic_window": 1283,
+    "canonical_matched_threat_rows_inside_strict_traffic_window": 1249,
+    "within_window_matched_fraction_of_nonzero_threat_rows": 0.9734996102883866,
+    "unrestricted_membership_by_threat_scope": [
+      {
+        "threat_scope": "traffic_window",
+        "nonzero_threat_rows": 1283,
+        "unrestricted_membership_traffic_rows": 1205
+      },
+      {
+        "threat_scope": "traffic_window_plus_minus_30m",
+        "nonzero_threat_rows": 2474,
+        "unrestricted_membership_traffic_rows": 2095
+      },
+      {
+        "threat_scope": "traffic_window_plus_minus_1h",
+        "nonzero_threat_rows": 3667,
+        "unrestricted_membership_traffic_rows": 3100
+      },
+      {
+        "threat_scope": "traffic_window_plus_minus_2h",
+        "nonzero_threat_rows": 5131,
+        "unrestricted_membership_traffic_rows": 4413
+      },
+      {
+        "threat_scope": "full_threat_export",
+        "nonzero_threat_rows": 22673,
+        "unrestricted_membership_traffic_rows": 19311
+      }
+    ],
+    "privacy": "durations and counts only; absolute timestamps suppressed"
+  },
+  "canonical_vs_tuple_time_2x2": {
+    "universe": "traffic rows",
+    "both": 1233,
+    "canonical_only": 0,
+    "tuple_time_only": 68,
+    "neither": 1047275,
+    "canonical_total": 1233,
+    "tuple_time_total": 1301,
+    "interpretation": "Tuple-time-only rows are optimistic unresolved candidates; they are not adjudicated positives."
+  },
+  "candidate_expanded_target": {
+    "definition": "canonical session-ID-and-time positives union all direct-tuple-and-time candidates, including zero-ID and disagreeing-ID rows",
+    "total_positive_rows": 1301,
+    "additional_positive_rows": 68,
+    "train_positive_rows": 1092,
+    "test_positive_rows": 209,
+    "scope": "Optimistic construct sensitivity only; additional rows remain unadjudicated."
+  },
+  "ambiguous_candidate_excluded_target": {
+    "definition": "canonical target after removing all tuple-time-only unresolved candidate rows from fitting and evaluation",
+    "excluded_rows": 68,
+    "excluded_train_rows": 59,
+    "excluded_test_rows": 9,
+    "scope": "Conservative ambiguity sensitivity only; exclusion does not adjudicate the removed rows."
+  },
+  "event_heterogeneity": {
+    "accepted_pairs": 1277,
+    "unique_traffic_rows": 1233,
+    "unique_threat_rows": 1277,
+    "field_concentration": {
+      "Threat/Content Type": {
+        "rows": 1277,
+        "unique_values": 2,
+        "dominant_share": 0.8324197337509789,
+        "top3_share": 1.0,
+        "top5_share": 1.0,
+        "hhi": 0.7210057587741434,
+        "effective_categories_inverse_hhi": 1.3869514741466193,
+        "missing_or_empty_rows": 0,
+        "privacy": "category labels suppressed"
+      },
+      "Threat/Content Name": {
+        "rows": 1277,
+        "unique_values": 67,
+        "dominant_share": 0.36256851996867656,
+        "top3_share": 0.5998433829287393,
+        "top5_share": 0.7509788566953799,
+        "hhi": 0.17452378660096185,
+        "effective_categories_inverse_hhi": 5.72987796950819,
+        "missing_or_empty_rows": 0,
+        "privacy": "category labels suppressed"
+      },
+      "Category": {
+        "rows": 1277,
+        "unique_values": 5,
+        "dominant_share": 0.9052466718872357,
+        "top3_share": 0.9960845732184809,
+        "top5_share": 1.0000000000000002,
+        "hhi": 0.8244343480737756,
+        "effective_categories_inverse_hhi": 1.2129528595411136,
+        "missing_or_empty_rows": 0,
+        "privacy": "category labels suppressed"
+      },
+      "Severity": {
+        "rows": 1277,
+        "unique_values": 6,
+        "dominant_share": 0.8277212216131559,
+        "top3_share": 0.9483163664839468,
+        "top5_share": 0.9913860610806579,
+        "hhi": 0.6947389787021633,
+        "effective_categories_inverse_hhi": 1.4393895126887692,
+        "missing_or_empty_rows": 0,
+        "privacy": "category labels suppressed"
+      },
+      "Application": {
+        "rows": 1277,
+        "unique_values": 7,
+        "dominant_share": 0.8324197337509789,
+        "top3_share": 0.9898198903680502,
+        "top5_share": 0.9968676585747848,
+        "hhi": 0.7056359456414892,
+        "effective_categories_inverse_hhi": 1.417161365115699,
+        "missing_or_empty_rows": 0,
+        "privacy": "category labels suppressed"
+      },
+      "Action": {
+        "rows": 1277,
+        "unique_values": 5,
+        "dominant_share": 0.7611589663273297,
+        "top3_share": 0.9772905246671887,
+        "top5_share": 1.0,
+        "hhi": 0.6059369766527732,
+        "effective_categories_inverse_hhi": 1.6503366497355072,
+        "missing_or_empty_rows": 0,
+        "privacy": "category labels suppressed"
+      }
+    },
+    "dominant_event_name_unique_traffic_row_share": 0.37550689375506896,
+    "top5_event_names_unique_traffic_row_share": 0.7753446877534469,
+    "relative_five_minute_bins_with_events": 15,
+    "dominant_relative_five_minute_bin_share": 0.13625685199686766,
+    "top3_relative_five_minute_bins_share": 0.39310884886452624,
+    "repeat_count_nonmissing_rows": 1277,
+    "repeat_count_rows_above_one": 0,
+    "repeat_count_median": 1.0,
+    "repeat_count_maximum": 1.0,
+    "boundary_tolerance_audit": {
+      "within_raw_session_rows": 1253,
+      "before_raw_start_rows": 24,
+      "after_raw_end_rows": 0,
+      "rows_requiring_nonzero_tolerance": 24,
+      "threat_minus_session_start_seconds_quantiles": {
+        "0.0": -1.0,
+        "0.05": 0.0,
+        "0.5": 6.0,
+        "0.95": 16.0,
+        "1.0": 64.0
+      },
+      "threat_minus_session_end_seconds_quantiles": {
+        "0.0": -4474.0,
+        "0.05": -140.0,
+        "0.5": -60.0,
+        "0.95": -58.99999999999977,
+        "1.0": -15.0
+      },
+      "interpretation": "Negative start offsets and positive end offsets identify rows admitted only by the fixed boundary tolerance; no absolute time is serialized."
+    },
+    "privacy": "event, policy, address, identifier, and absolute-time values suppressed"
+  },
+  "feature_family_definitions": {
+    "direct_outcome_excluded_fields": [
+      "Application",
+      "Source Zone",
+      "Destination Zone",
+      "Inbound Interface",
+      "Outbound Interface",
+      "IP Protocol",
+      "Source Port",
+      "Destination Port",
+      "Source Country",
+      "Destination Country",
+      "Category",
+      "Bytes",
+      "Bytes Sent",
+      "Bytes Received",
+      "Packets",
+      "Packets Sent",
+      "Packets Received",
+      "Elapsed Time (sec)",
+      "Subcategory of app",
+      "Category of app",
+      "Technology of app",
+      "Risk of app",
+      "SaaS of app",
+      "AI Traffic"
+    ],
+    "exposure_only_fields": [
+      "Bytes",
+      "Bytes Sent",
+      "Bytes Received",
+      "Packets",
+      "Packets Sent",
+      "Packets Received",
+      "Elapsed Time (sec)"
+    ],
+    "context_only_field_count": 17,
+    "context_only_fields": [
+      "Application",
+      "Source Zone",
+      "Destination Zone",
+      "Inbound Interface",
+      "Outbound Interface",
+      "IP Protocol",
+      "Source Port",
+      "Destination Port",
+      "Source Country",
+      "Destination Country",
+      "Category",
+      "Subcategory of app",
+      "Category of app",
+      "Technology of app",
+      "Risk of app",
+      "SaaS of app",
+      "AI Traffic"
+    ]
+  },
+  "model_results": [
+    {
+      "analysis": "canonical_full_core",
+      "features": 27,
+      "fit_seconds": 36.48441150000144,
+      "test_rows": 209826,
+      "test_positives": 200,
+      "test_prevalence": 0.0009531707224080905,
+      "test_groups": 209444,
+      "row_average_precision": 0.9682929823405744,
+      "group_average_precision": 0.9682931280762345,
+      "roc_auc": 0.9978156574089092,
+      "positive_precision_at_0_5": 0.9109947643979057,
+      "positive_recall_at_0_5": 0.87,
+      "tn": 209609,
+      "fp": 17,
+      "fn": 26,
+      "tp": 174,
+      "top100_precision": 1.0,
+      "top100_recall": 0.5
+    },
+    {
+      "analysis": "canonical_direct_outcome_excluded",
+      "features": 24,
+      "fit_seconds": 25.764551200001733,
+      "test_rows": 209826,
+      "test_positives": 200,
+      "test_prevalence": 0.0009531707224080905,
+      "test_groups": 209444,
+      "row_average_precision": 0.5544703157128473,
+      "group_average_precision": 0.5544703702958124,
+      "roc_auc": 0.9874112944005038,
+      "positive_precision_at_0_5": 0.6711409395973155,
+      "positive_recall_at_0_5": 0.5,
+      "tn": 209577,
+      "fp": 49,
+      "fn": 100,
+      "tp": 100,
+      "top100_precision": 0.7,
+      "top100_recall": 0.35
+    },
+    {
+      "analysis": "canonical_exposure_only",
+      "features": 7,
+      "fit_seconds": 16.81933360000039,
+      "test_rows": 209826,
+      "test_positives": 200,
+      "test_prevalence": 0.0009531707224080905,
+      "test_groups": 209444,
+      "row_average_precision": 0.48837930011607095,
+      "group_average_precision": 0.4883797958393843,
+      "roc_auc": 0.9764715254787097,
+      "positive_precision_at_0_5": 0.6397058823529411,
+      "positive_recall_at_0_5": 0.435,
+      "tn": 209577,
+      "fp": 49,
+      "fn": 113,
+      "tp": 87,
+      "top100_precision": 0.71,
+      "top100_recall": 0.355
+    },
+    {
+      "analysis": "canonical_context_only",
+      "features": 17,
+      "fit_seconds": 31.22514180000144,
+      "test_rows": 209826,
+      "test_positives": 200,
+      "test_prevalence": 0.0009531707224080905,
+      "test_groups": 209444,
+      "row_average_precision": 0.10400844813428764,
+      "group_average_precision": 0.10400844948629034,
+      "roc_auc": 0.9319771283142358,
+      "positive_precision_at_0_5": 0.8333333333333334,
+      "positive_recall_at_0_5": 0.075,
+      "tn": 209623,
+      "fp": 3,
+      "fn": 185,
+      "tp": 15,
+      "top100_precision": 0.21,
+      "top100_recall": 0.105
+    },
+    {
+      "analysis": "candidate_expanded_direct_outcome_excluded",
+      "features": 24,
+      "fit_seconds": 36.86570430000211,
+      "test_rows": 209826,
+      "test_positives": 209,
+      "test_prevalence": 0.0009960634049164547,
+      "test_groups": 209444,
+      "row_average_precision": 0.5277142971883948,
+      "group_average_precision": 0.5277144880354873,
+      "roc_auc": 0.9853047662479802,
+      "positive_precision_at_0_5": 0.6573426573426573,
+      "positive_recall_at_0_5": 0.44976076555023925,
+      "tn": 209568,
+      "fp": 49,
+      "fn": 115,
+      "tp": 94,
+      "top100_precision": 0.69,
+      "top100_recall": 0.33014354066985646
+    },
+    {
+      "analysis": "ambiguous_candidate_excluded_direct_outcome_excluded",
+      "features": 24,
+      "fit_seconds": 42.53132109999933,
+      "test_rows": 209817,
+      "test_positives": 200,
+      "test_prevalence": 0.0009532116082109648,
+      "test_groups": 209435,
+      "row_average_precision": 0.5582366238267968,
+      "group_average_precision": 0.5582366315334993,
+      "roc_auc": 0.9884288249521747,
+      "positive_precision_at_0_5": 0.6453900709219859,
+      "positive_recall_at_0_5": 0.455,
+      "tn": 209567,
+      "fp": 50,
+      "fn": 109,
+      "tp": 91,
+      "top100_precision": 0.67,
+      "top100_recall": 0.335
+    }
+  ],
+  "duration_stratum_average_precision": [
+    {
+      "train_defined_duration_stratum": 1,
+      "test_rows": 190647,
+      "test_positives": 64,
+      "test_prevalence": 0.0003356989619558661,
+      "direct_outcome_excluded_average_precision": 0.422897892220957,
+      "exposure_only_average_precision": 0.2947420385099299,
+      "context_only_average_precision": 0.08715014837047631
+    },
+    {
+      "train_defined_duration_stratum": 2,
+      "test_rows": 19179,
+      "test_positives": 136,
+      "test_prevalence": 0.007091089212159132,
+      "direct_outcome_excluded_average_precision": 0.6352790113189415,
+      "exposure_only_average_precision": 0.5936601271828101,
+      "context_only_average_precision": 0.20855888043495227
+    }
+  ],
+  "circular_group_label_refit_controls": [
+    {
+      "shift_fraction": 0.1,
+      "partition_metadata": {
+        "train": {
+          "groups": 837585,
+          "offset_groups": 83758,
+          "positive_groups_before": 1033,
+          "positive_groups_after": 1033,
+          "positive_rows_after": 1035
+        },
+        "test": {
+          "groups": 209444,
+          "offset_groups": 20944,
+          "positive_groups_before": 200,
+          "positive_groups_after": 200,
+          "positive_rows_after": 200
+        }
+      },
+      "metrics": {
+        "analysis": "circular_group_label_shift_10pct",
+        "features": 24,
+        "fit_seconds": 36.54806109999845,
+        "test_rows": 209826,
+        "test_positives": 200,
+        "test_prevalence": 0.0009531707224080905,
+        "test_groups": 209444,
+        "row_average_precision": 0.0009110943965281552,
+        "group_average_precision": 0.0009120325909944289,
+        "roc_auc": 0.4893051434459466,
+        "positive_precision_at_0_5": 0.0,
+        "positive_recall_at_0_5": 0.0,
+        "tn": 209626,
+        "fp": 0,
+        "fn": 200,
+        "tp": 0,
+        "top100_precision": 0.0,
+        "top100_recall": 0.0
+      },
+      "scope": "Group labels are circularly shifted separately within train and test group-time order, preserving split prevalence and label clustering while breaking feature-label alignment; the full fit is repeated."
+    },
+    {
+      "shift_fraction": 0.25,
+      "partition_metadata": {
+        "train": {
+          "groups": 837585,
+          "offset_groups": 209396,
+          "positive_groups_before": 1033,
+          "positive_groups_after": 1033,
+          "positive_rows_after": 1033
+        },
+        "test": {
+          "groups": 209444,
+          "offset_groups": 52361,
+          "positive_groups_before": 200,
+          "positive_groups_after": 200,
+          "positive_rows_after": 200
+        }
+      },
+      "metrics": {
+        "analysis": "circular_group_label_shift_25pct",
+        "features": 24,
+        "fit_seconds": 29.839472799998475,
+        "test_rows": 209826,
+        "test_positives": 200,
+        "test_prevalence": 0.0009531707224080905,
+        "test_groups": 209444,
+        "row_average_precision": 0.0009096417584988341,
+        "group_average_precision": 0.0009098058948108956,
+        "roc_auc": 0.4901009058990774,
+        "positive_precision_at_0_5": 0.0,
+        "positive_recall_at_0_5": 0.0,
+        "tn": 209626,
+        "fp": 0,
+        "fn": 200,
+        "tp": 0,
+        "top100_precision": 0.0,
+        "top100_recall": 0.0
+      },
+      "scope": "Group labels are circularly shifted separately within train and test group-time order, preserving split prevalence and label clustering while breaking feature-label alignment; the full fit is repeated."
+    },
+    {
+      "shift_fraction": 0.5,
+      "partition_metadata": {
+        "train": {
+          "groups": 837585,
+          "offset_groups": 418792,
+          "positive_groups_before": 1033,
+          "positive_groups_after": 1033,
+          "positive_rows_after": 1035
+        },
+        "test": {
+          "groups": 209444,
+          "offset_groups": 104722,
+          "positive_groups_before": 200,
+          "positive_groups_after": 200,
+          "positive_rows_after": 200
+        }
+      },
+      "metrics": {
+        "analysis": "circular_group_label_shift_50pct",
+        "features": 24,
+        "fit_seconds": 40.621286800000235,
+        "test_rows": 209826,
+        "test_positives": 200,
+        "test_prevalence": 0.0009531707224080905,
+        "test_groups": 209444,
+        "row_average_precision": 0.0010512592362525322,
+        "group_average_precision": 0.0010534785135894653,
+        "roc_auc": 0.5175885863394808,
+        "positive_precision_at_0_5": 0.0,
+        "positive_recall_at_0_5": 0.0,
+        "tn": 209626,
+        "fp": 0,
+        "fn": 200,
+        "tp": 0,
+        "top100_precision": 0.0,
+        "top100_recall": 0.0
+      },
+      "scope": "Group labels are circularly shifted separately within train and test group-time order, preserving split prevalence and label clustering while breaking feature-label alignment; the full fit is repeated."
+    }
+  ],
+  "group_score_heterogeneity": {
+    "test_rows": 209826,
+    "test_groups": 209444,
+    "multirow_groups": 378,
+    "multirow_groups_with_score_spread_above_1e_12": 378,
+    "multirow_positive_groups": 0,
+    "median_score_spread_among_multirow_groups": 1.3974813555250876e-06,
+    "maximum_score_spread_among_multirow_groups": 0.00012961160973645747,
+    "row_average_precision": 0.5544703157128473,
+    "max_aggregated_group_average_precision": 0.5544703702958124,
+    "absolute_ap_difference": 5.4582965036686915e-08
+  },
+  "entity_overlap_audit": {
+    "split_scope": "The reference split is session-instance-disjoint and chronological; it is not host-, endpoint-, five-tuple-, or policy-disjoint.",
+    "overlap": {
+      "source_address": {
+        "columns": 1,
+        "train_unique_hashes": 22172,
+        "test_rows": 209826,
+        "test_rows_seen_in_train": 194480,
+        "test_seen_fraction": 0.9268632104696272,
+        "test_rows_unseen_in_train": 15346,
+        "unseen_test_positives": 16,
+        "hash_note": "pandas uint64 row hash; values and hashes are not serialized",
+        "unseen_subset_average_precision": 0.5596712983777579
+      },
+      "destination_address": {
+        "columns": 1,
+        "train_unique_hashes": 7648,
+        "test_rows": 209826,
+        "test_rows_seen_in_train": 207674,
+        "test_seen_fraction": 0.989743883026889,
+        "test_rows_unseen_in_train": 2152,
+        "unseen_test_positives": 9,
+        "hash_note": "pandas uint64 row hash; values and hashes are not serialized",
+        "unseen_subset_average_precision": 0.05491195430189062
+      },
+      "endpoint_pair": {
+        "columns": 2,
+        "train_unique_hashes": 152240,
+        "test_rows": 209826,
+        "test_rows_seen_in_train": 155220,
+        "test_seen_fraction": 0.739755797660919,
+        "test_rows_unseen_in_train": 54606,
+        "unseen_test_positives": 32,
+        "hash_note": "pandas uint64 row hash; values and hashes are not serialized",
+        "unseen_subset_average_precision": 0.5391408022918716
+      },
+      "five_tuple": {
+        "columns": 5,
+        "train_unique_hashes": 664567,
+        "test_rows": 209826,
+        "test_rows_seen_in_train": 43422,
+        "test_seen_fraction": 0.20694289554202053,
+        "test_rows_unseen_in_train": 166404,
+        "unseen_test_positives": 137,
+        "hash_note": "pandas uint64 row hash; values and hashes are not serialized",
+        "unseen_subset_average_precision": 0.6172154776640121
+      },
+      "policy_rule": {
+        "columns": 1,
+        "train_unique_hashes": 64,
+        "test_rows": 209826,
+        "test_rows_seen_in_train": 209665,
+        "test_seen_fraction": 0.9992326975684614,
+        "test_rows_unseen_in_train": 161,
+        "unseen_test_positives": 2,
+        "hash_note": "pandas uint64 row hash; values and hashes are not serialized",
+        "unseen_subset_average_precision": 0.015358720807910793
+      },
+      "five_tuple_label_consistency": {
+        "unique_five_tuple_hashes": 822456,
+        "hashes_with_both_labels": 259,
+        "rows_in_hashes_with_both_labels": 2423,
+        "interpretation": "Repeated five-tuples can legitimately span distinct temporal sessions; this is a descriptive identity-overlap audit, not a relabeling rule."
+      }
+    }
+  },
+  "interpretation_boundaries": [
+    "All performance analyses characterize one capped traffic window.",
+    "The candidate-expanded target is an optimistic ambiguity stress test, not new ground truth.",
+    "Circular shifts are geometry-preserving full-refit null controls, not external validation.",
+    "Entity overlap is descriptive because raw addresses and five-tuples are not predictors.",
+    "Threat-event category labels are suppressed; concentration statistics do not establish event severity or maliciousness."
+  ],
+  "public_release_boundary": {
+    "included": [
+      "input SHA-256 values",
+      "aggregate linkage and fail-closed completeness counts",
+      "strict temporal split invariants without absolute timestamps",
+      "aggregate model and top-k metrics",
+      "exposure and paired nonoverlapping-block-bootstrap summaries",
+      "exact-set, timestamp-semantics, and zero-ID counts",
+      "feature-boundary and categorical-representation sensitivities",
+      "seeds, dependency versions, and runtime"
+    ],
+    "excluded": [
+      "raw or processed row-level telemetry",
+      "session identifiers or identifier hashes",
+      "absolute timestamps or hostnames",
+      "row-level labels, predictions, or group hashes",
+      "sensitive device, interface, zone, country, or rule values"
+    ],
+    "authorized_aggregate_scope": "Anonymized application, category, and policy-pocket summaries may be published under institutional permission; no row-level mapping is included in this package."
+  }
+}

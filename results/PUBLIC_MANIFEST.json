@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "package": "corrected_same_session_aggregate_evidence",
-  "source_run": "internal strict-temporal corrected same-session exposure-uncertainty run",
+  "source_run": "internal strict-temporal corrected same-session, construct-closure, round-2 audit, and one-hot representation-sensitivity runs",
   "text_identity": "SHA-256 and byte counts use LF-normalized bytes for text files",
   "files": [
     {
@@ -16,8 +16,8 @@
     },
     {
       "path": "CITATION.cff",
-      "sha256": "f25ada5beea9c8917ea6a9cd6f4ac948d342cb743e5bcda0252aa7f1e95c829f",
-      "bytes": 631
+      "sha256": "249270b26b9b686829601f6dfb1054f0b67150172db27d69612333b231e3c8d5",
+      "bytes": 646
     },
     {
       "path": "code/fig_style.py",
@@ -25,19 +25,34 @@
       "bytes": 2561
     },
     {
+      "path": "code/major_trigger_closure.py",
+      "sha256": "340eea7b8ee1e9a332be5318b31f6b70527da7b9c665808ec04e0174da5eecc3",
+      "bytes": 38872
+    },
+    {
       "path": "code/make_corrected_figures.py",
-      "sha256": "209ef7792178cdc51c6c8095f5ea0cc951adecc039898abb5b9f84fdf172d2aa",
-      "bytes": 12625
+      "sha256": "41570c6121fbb3509de3fb8519c7f5311f1014e5f02b3d40dc77dc2575b83f61",
+      "bytes": 15343
+    },
+    {
+      "path": "code/onehot_xgboost_sensitivity.py",
+      "sha256": "bc37e1b805a7e8e491c25e97607873b20e8c8d7dfc7cf89ad92269bb93747a97",
+      "bytes": 20136
+    },
+    {
+      "path": "code/reviewer_major_round2.py",
+      "sha256": "377fe3cabd090ff0bb7c487943d6d6ed40101f5b4494956976ea6c113446bf18",
+      "bytes": 24204
     },
     {
       "path": "code/strict_temporal_exposure_uncertainty_pipeline.py",
-      "sha256": "7c9fd11d828fd1016b0b12f175f43d53045e0dd4f9c80cfb7284e5eabf74e37b",
-      "bytes": 39738
+      "sha256": "567cf6edac39be346ff11f3db589e532dae11c7c13d7f817d5294b26d7103c64",
+      "bytes": 39516
     },
     {
       "path": "code/validate_public_package.py",
-      "sha256": "9ebaee874fbdfcad131501ab5748e21d3aa2d441d84063010ae6d00dfb22e7c2",
-      "bytes": 8278
+      "sha256": "69158e33abac3d43b935664be42a58ded5512bcf82322e13f49f5cdd01ffd7a8",
+      "bytes": 19686
     },
     {
       "path": "CORRECTION_NOTICE.md",
@@ -56,8 +71,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "3b44d13ff9e1994e65df7b258ab94ad0c750b2c906fcc98aab0dbcb246ce36ef",
-      "bytes": 4773
+      "sha256": "affffda312176ea1a3aef16d95157aa62a29cb46221f8d343a35aa17f4b4b148",
+      "bytes": 7105
     },
     {
       "path": "requirements-model.lock.txt",
@@ -70,14 +85,19 @@
       "bytes": 186
     },
     {
+      "path": "results/circular_group_label_refit_metrics.csv",
+      "sha256": "2583a9235865efa7fd90620a4e449c78b09544ada5e60a92ee42580155cce519",
+      "bytes": 823
+    },
+    {
       "path": "results/corrected_linkage_metrics.csv",
       "sha256": "3e147b9195750fcbdab7583d8862b33f20e492e1931c9ba34eb0d90663ca3548",
       "bytes": 4641
     },
     {
       "path": "results/corrected_linkage_results.json",
-      "sha256": "57ef906aef2d574a35ef4b0adbf6301e0881290042cd9113d01f198f3e89ba96",
-      "bytes": 57503
+      "sha256": "2b20631d03afc7e6e79655169fff6d1d0c47c64695710a793cb7e483a1152a7a",
+      "bytes": 57823
     },
     {
       "path": "results/corrected_linkage_summary.md",
@@ -90,14 +110,54 @@
       "bytes": 11153
     },
     {
+      "path": "results/duration_stratum_average_precision.csv",
+      "sha256": "bad68aeef373e1d75f0844f9ab3608138663922c8d6c51ef06c0199a1d74fabd",
+      "bytes": 359
+    },
+    {
       "path": "results/exposure_strata.csv",
       "sha256": "e19546ea5f8231caa9b3b9f1937208cd24eab4a15cb02110e1f2ee19441d121c",
       "bytes": 731
     },
     {
+      "path": "results/major_trigger_closure_metrics.csv",
+      "sha256": "93e8743c84ccc1c3d1734b1bd1f0a3bb4626fb48319de75d4aa111a3617ed252",
+      "bytes": 1475
+    },
+    {
+      "path": "results/major_trigger_closure_results.json",
+      "sha256": "b67db8fe15d2c91e9525c4d96a8765214bd6a7f0539eace7296917de0bf274b9",
+      "bytes": 22670
+    },
+    {
+      "path": "results/major_trigger_closure_summary.md",
+      "sha256": "2793214acd35df7343bbc60368a2d376a24fdb4e43c89c044ec095347708ad8a",
+      "bytes": 1232
+    },
+    {
+      "path": "results/onehot_xgboost_sensitivity_metrics.csv",
+      "sha256": "df442eaa905d1ca2234ca1b942397552b5a6abc77eec6d6f49f436eb37792ea5",
+      "bytes": 760
+    },
+    {
+      "path": "results/onehot_xgboost_sensitivity_results.json",
+      "sha256": "94b4853e905670f702ab53c67d332190440061c051f44f999fbc5a6f7df4075a",
+      "bytes": 7041
+    },
+    {
       "path": "results/paired_seed_configuration_ap.csv",
       "sha256": "15a18c707d4338650bae8af197fc921a6d8d93210cc11c693113723c49ed8f37",
       "bytes": 375
+    },
+    {
+      "path": "results/reviewer_major_round2_metrics.csv",
+      "sha256": "2e6ba72a730542335ae00ea2f5efdad3b1e3441f53c4f77d942ae08979de19a1",
+      "bytes": 1068
+    },
+    {
+      "path": "results/reviewer_major_round2_results.json",
+      "sha256": "36e81efcda01aa7281d7d8e4f808de7e3cbe73c1c23c3da29c973ce63f7af788",
+      "bytes": 14611
     },
     {
       "path": "results/uncertainty_summary.json",
@@ -106,8 +166,8 @@
     },
     {
       "path": "TRACEABILITY.md",
-      "sha256": "b5e07e4f467e053eb89bd9658159738be388b854165d071f5f1dc46d0c712bc1",
-      "bytes": 2060
+      "sha256": "ce92d5be6304de96624d7f2842be1bd179a8ea45b670f54c6130ba1144873c1e",
+      "bytes": 3619
     }
   ]
 }

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this aggregate reproducibility package, please cite the associated manuscript."
-title: "The Echo in the Traffic: Corrected Same-Session Log-Linkage Reproducibility Package"
+message: "If you use this aggregate audit package, please cite the associated manuscript."
+title: "The Echo in the Traffic: Auditing Identifier Reuse and Export-Window Asymmetry in Firewall Cross-Log Linkage"
 type: software
 authors:
   - family-names: "Canay"

@@ -1,8 +1,8 @@
-# The Echo in the Traffic
+# The Echo in the Traffic: Auditing Identifier Reuse and Export-Window Asymmetry in Firewall Cross-Log Linkage
 
-Aggregate reproducibility package for the manuscript **“The Echo in the
-Traffic: Validating Time-Aware Linkage Between Enterprise Firewall Sessions and
-Threat-Log Evidence.”**
+Aggregate audit package for the manuscript **“The Echo in the Traffic:
+Auditing Identifier Reuse and Export-Window Asymmetry in Firewall Cross-Log
+Linkage.”**
 
 This repository represents the corrected same-session study. It does not retain
 the predecessor cross-window numeric-identifier task as current evidence. See
@@ -12,48 +12,68 @@ the predecessor cross-window numeric-identifier task as current evidence. See
 
 The study asks whether attributes recorded for a completed firewall traffic
 session rank the presence of threat-log evidence from the same temporal session.
-The corrected target requires:
+The audited target requires:
 
 1. a common device and virtual-system namespace;
 2. a nonzero session identifier;
 3. a threat event inside the traffic-session interval with a 30-second boundary
-   tolerance; and
-4. aggregate validation against direct and NAT-aware flow-tuple checks.
+   tolerance.
+
+Direct, NAT-aware, and identifier-independent tuple-time checks audit the
+accepted set but do not add rows to it. The identifier-independent check
+therefore remains a candidate audit rather than a second acceptance rule.
 
 Evaluation uses composite session-instance groups, a later chronological test
 block with cutoff-tie assignment and a boundary purge, train-only preprocessing,
-zero group overlap, and a strict latest-train-before-earliest-test invariant. The
-no-outcome feature set is the primary claim-bearing configuration; full core is
-an inspection-informed upper bound, hard proxy is a stricter stress test, and
-exposure-only/rate-normalized models bound observation-opportunity dependence.
+zero group overlap, and a strict latest-train-before-earliest-test invariant.
+The 24-field App-ID-retaining configuration is a locked completed-session
+reference. Ordinal and training-only one-hot 16-field fits remove application
+identity and taxonomy, while a nine-field fit also removes completed-session
+exposure measurements. Ambiguous-target scenarios, event-composition checks,
+entity overlap, and circular full-refit controls delimit the within-window
+association.
 
 ## Canonical aggregate results
 
 | Quantity | Value |
 |---|---:|
-| Traffic rows | 1,048,576 |
-| Corrected same-session positives | 1,233 (0.1176%) |
-| Direct tuple audit | 1,233 |
-| NAT-aware tuple audit | 1,233 |
+| Traffic / threat rows | 1,048,576 / 186,271 |
+| Traffic / threat zero session IDs | 21.95% / 87.83% |
+| Full-export identifier membership | 19,311 |
+| Strict-window identifier membership | 1,205 |
+| Audited target at 0 s / 30 s | 1,213 / 1,233 |
+| Shared at 0 s / restored by 30 s / outside global envelope | 1,185 / 20 / 28 |
+| Strict-window zero-ID threat events | 6,704 / 7,987 (83.94%) |
+| Direct / NAT-aware tuple audit | 1,233 / 1,233 |
+| Tuple-time-only traffic rows | 68 |
+| Zero-ID tuple-time events / outside-set traffic rows | 54 / 39 |
 | Train/test composite-group overlap | 0 |
 | Strict temporal boundary | PASS |
-| Primary no-outcome XGBoost AP | 0.559456 |
-| Primary no-outcome macro-F1 | 0.778552 |
-| Primary no-outcome precision at 100 | 0.70 |
-| Hard-proxy XGBoost AP | 0.518131 |
-| Volume-only / rate-normalized AP | 0.433048 / 0.437593 |
-| Paired no-outcome minus hard-proxy AP 95% interval | -0.0318–0.1230 |
-| Rolling-origin AP range | 0.559456–0.711880 |
+| Current-host 24-field reference AP / P@100 | 0.554470 / 0.70 |
+| 16-field ordinal AP / P@100 | 0.510818 / 0.66 |
+| 16-field one-hot AP / P@100 | 0.554907 / 0.68 |
+| Nine-field network-context AP / P@100 | 0.041774 / 0.13 |
+| Dominant-training-event-excluded AP / P@100 | 0.468142 / 0.55 |
+| Prior-host 24-field reference AP | 0.559456 |
+| Circular full-refit AP range | 0.000910-0.001051 |
+| Circular full-refit P@100 | 0 in all three controls |
 
-These are retrospective, within-export association measurements. They do not
-establish maliciousness, future prediction, analyst-effort reduction,
-deployment utility, or cross-organization generalization.
+The locked script and the independent closure pipeline reproduce AP
+0.5544703157 exactly on the current host. The earlier host produced AP
+0.5594559714 under the same target, split, package versions, and model
+parameters; no unsupported cause is assigned to the difference. All
+measurements are retrospective and within one export. They do not establish
+maliciousness, future prediction, analyst-effort reduction, deployment utility,
+or cross-organization generalization.
 
 ## Repository contents
 
 ```text
 code/
   strict_temporal_exposure_uncertainty_pipeline.py
+  major_trigger_closure.py
+  reviewer_major_round2.py
+  onehot_xgboost_sensitivity.py
   make_corrected_figures.py
   fig_style.py
   validate_public_package.py
@@ -67,6 +87,15 @@ results/
   exposure_strata.csv
   paired_seed_configuration_ap.csv
   uncertainty_summary.json
+  major_trigger_closure_results.json
+  major_trigger_closure_metrics.csv
+  circular_group_label_refit_metrics.csv
+  duration_stratum_average_precision.csv
+  major_trigger_closure_summary.md
+  reviewer_major_round2_results.json
+  reviewer_major_round2_metrics.csv
+  onehot_xgboost_sensitivity_results.json
+  onehot_xgboost_sensitivity_metrics.csv
   PUBLIC_MANIFEST.json
 CORRECTION_NOTICE.md
 TRACEABILITY.md
@@ -78,7 +107,7 @@ requirements-model.lock.txt
 Python 3.12 is recommended. Install the pinned environment:
 
 ```powershell
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-model.lock.txt
 ```
 
 Run the corrected pipeline only in an authorized workspace containing the
@@ -94,13 +123,47 @@ python code/strict_temporal_exposure_uncertainty_pipeline.py `
   --bootstrap-blocks 20
 ```
 
-Regenerate the empirical figures from the already-published aggregate JSON:
+Run the construct-closure sensitivities after the canonical aggregate JSON is
+available at `results/corrected_linkage_results.json`:
+
+```powershell
+python code/major_trigger_closure.py `
+  --traffic C:\authorized\traffic.csv `
+  --threat C:\authorized\threat.csv `
+  --outdir closure-out
+```
+
+Run the exact-set, timestamp-semantics, zero-ID, feature-boundary, and
+execution-provenance audit:
+
+```powershell
+python code/reviewer_major_round2.py `
+  --traffic C:\authorized\traffic.csv `
+  --threat C:\authorized\threat.csv `
+  --outdir round2-out
+```
+
+Run the training-only one-hot representation sensitivity:
+
+```powershell
+python code/onehot_xgboost_sensitivity.py `
+  --traffic C:\authorized\traffic.csv `
+  --threat C:\authorized\threat.csv `
+  --outdir onehot-out
+```
+
+Regenerate the empirical figures from the published aggregate JSON:
 
 ```powershell
 python code/make_corrected_figures.py `
   --results results/corrected_linkage_results.json `
+  --round2-results results/reviewer_major_round2_results.json `
   --output-dir figures
 ```
+
+The archived reviewer-sensitivity precision-recall curve is not distributed.
+Its optional figure is generated only when an authorized aggregate curve is
+passed with `--sensitivity-pr`.
 
 Validate the curated package before release:
 
@@ -112,22 +175,17 @@ python code/validate_public_package.py .
 
 Raw firewall telemetry is not distributed. The necessary institutional
 permissions were obtained for the master's thesis from which the study was
-developed. The public package excludes raw or
-processed row-level records, IP addresses, hostnames, usernames, session
-identifiers, session hashes, group hashes, absolute timestamps, row-level
-labels, predictions, and sensitive deployment details.
-
-Institutional permission covers publication of anonymized, aggregate
-application, category, and policy-pocket labels in the manuscript and public
-repository. Such summaries must be derived from the corrected same-session
-target and must not contain row-level mappings. This repository does not reuse
-predecessor-target category or pocket results.
+developed. The public package excludes raw or processed row-level records, IP
+addresses, hostnames, usernames, session identifiers, session hashes, group
+hashes, absolute timestamps, row-level labels, predictions, category values,
+category-order fingerprints, and sensitive deployment details.
 
 Input SHA-256 values are retained so an authorized same-data reproduction can
-confirm file identity without publishing the files themselves.
+confirm file identity without publishing the files themselves. The retained
+event and entity evidence consists only of privacy-screened counts,
+concentration measures, overlap fractions, and metrics.
 
 ## Citation and license
 
-Citation metadata are in [CITATION.cff](CITATION.cff). No DOI or release date is
-claimed until the authors create an actual archived release. Code and curated
-aggregate artifacts are provided under the [MIT License](LICENSE).
+Citation metadata are in [CITATION.cff](CITATION.cff). Code and curated aggregate
+artifacts are provided under the [MIT License](LICENSE).

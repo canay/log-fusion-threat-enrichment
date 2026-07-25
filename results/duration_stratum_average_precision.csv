@@ -1,0 +1,3 @@
+train_defined_duration_stratum,test_rows,test_positives,test_prevalence,direct_outcome_excluded_average_precision,exposure_only_average_precision,context_only_average_precision
+1,190647,64,0.0003356989619558661,0.422897892220957,0.2947420385099299,0.08715014837047631
+2,19179,136,0.007091089212159132,0.6352790113189415,0.5936601271828101,0.20855888043495227
