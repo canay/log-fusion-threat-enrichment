@@ -65,7 +65,6 @@ def vgrid(ax) -> None:
 
 
 def save(fig, outdir: Path, stem: str) -> None:
-    fig.savefig(outdir / f"{stem}.pdf", bbox_inches="tight", pad_inches=0.03, facecolor="white")
     fig.savefig(outdir / f"{stem}.png", bbox_inches="tight", pad_inches=0.03, facecolor="white")
     fallback_dir = outdir / "figures"
     if fallback_dir.exists():

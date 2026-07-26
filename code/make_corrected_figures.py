@@ -258,45 +258,39 @@ def topk_budget(data: dict, out: Path) -> None:
         and row["feature_set"] in {"full_core", "no_outcome", "hard_proxy"}
     ]
     styles = {
-        "full_core": ("Outcome-inclusive full core", ACCENT, "o"),
-        "no_outcome": ("App-ID-retaining completed session", C1, "s"),
+        "full_core": ("Full core", ACCENT, "o"),
+        "no_outcome": ("App-ID-retaining", C1, "s"),
         "hard_proxy": ("Exposure only", C2, "^"),
     }
-    fig, axes = plt.subplots(1, 2, figsize=(8.25, 3.25), sharex=True)
-    for feature_set, (label, color, marker) in styles.items():
-        subset = sorted(
-            [row for row in rows if row["feature_set"] == feature_set],
-            key=lambda row: row["k"],
-        )
-        k = np.array([row["k"] for row in subset])
-        precision = np.array([row["precision"] for row in subset])
-        recall = np.array([row["recall"] for row in subset])
-        axes[0].plot(k, precision, marker=marker, color=color, linewidth=1.65, label=label)
-        axes[1].plot(k, recall, marker=marker, color=color, linewidth=1.65, label=label)
-    for ax in axes:
+    for metric, y_label, stem, legend_location in (
+        ("precision", "Precision", "fig_corrected_topk_precision", "upper right"),
+        ("recall", "Recall", "fig_corrected_topk_recall", "lower right"),
+    ):
+        fig, ax = plt.subplots(1, 1, figsize=(3.55, 3.05))
+        for feature_set, (label, color, marker) in styles.items():
+            subset = sorted(
+                [row for row in rows if row["feature_set"] == feature_set],
+                key=lambda row: row["k"],
+            )
+            k = np.array([row["k"] for row in subset])
+            values = np.array([row[metric] for row in subset])
+            ax.plot(
+                k,
+                values,
+                marker=marker,
+                color=color,
+                linewidth=1.65,
+                label=label,
+            )
         ax.set_xscale("log")
         ax.set_xticks([50, 100, 250, 500, 1000], ["50", "100", "250", "500", "1,000"])
         ax.set_xlabel("Review budget $k$ (unique groups)")
+        ax.set_ylabel(y_label)
         ax.set_ylim(0, 1.03)
         ax.grid(color=GRID, linewidth=0.7)
-    axes[0].set_ylabel("Precision")
-    axes[1].set_ylabel("Recall")
-    handles, legend_labels = axes[0].get_legend_handles_labels()
-    fig.legend(
-        handles,
-        legend_labels,
-        frameon=False,
-        loc="upper center",
-        bbox_to_anchor=(0.5, 1.01),
-        ncol=3,
-        fontsize=7.0,
-        columnspacing=1.5,
-        handlelength=2.5,
-    )
-    panel_label(axes[0], "a")
-    panel_label(axes[1], "b")
-    fig.tight_layout(rect=(0, 0, 1, 0.91), w_pad=4.4)
-    save(fig, out, "fig_corrected_topk_budget")
+        ax.legend(frameon=False, loc=legend_location, fontsize=7.0)
+        fig.tight_layout(pad=0.45)
+        save(fig, out, stem)
 
 
 def stability(data: dict, out: Path) -> None:
@@ -328,8 +322,8 @@ def stability(data: dict, out: Path) -> None:
         if row["evaluation"].startswith("rolling_origin_fold_") and row["k"] == 100
     }
 
-    fig, axes = plt.subplots(1, 2, figsize=(8.25, 3.2), sharey=True)
-    axes[0].plot(
+    fig, ax = plt.subplots(1, 1, figsize=(3.55, 2.65))
+    ax.plot(
         [row["seed"] for row in seed_rows],
         [row["average_precision"] for row in seed_rows],
         "o-",
@@ -337,7 +331,7 @@ def stability(data: dict, out: Path) -> None:
         linewidth=1.7,
         label="AP",
     )
-    axes[0].plot(
+    ax.plot(
         [row["seed"] for row in seed_rows],
         [seed_top100[row["seed"]] for row in seed_rows],
         "s--",
@@ -345,10 +339,16 @@ def stability(data: dict, out: Path) -> None:
         linewidth=1.5,
         label="P@100",
     )
-    axes[0].set_xlabel("Complete-fit seed")
-    axes[0].set_ylabel("Score")
+    ax.set_xlabel("Complete-fit seed")
+    ax.set_ylabel("Score")
+    ax.set_ylim(0.45, 1.02)
+    ax.grid(color=GRID, linewidth=0.7)
+    ax.legend(frameon=False, loc="lower right")
+    fig.tight_layout(pad=0.45)
+    save(fig, out, "fig_corrected_seed_stability")
 
-    axes[1].plot(
+    fig, ax = plt.subplots(1, 1, figsize=(3.55, 2.65))
+    ax.plot(
         range(1, 4),
         [row["average_precision"] for row in rolling],
         "o-",
@@ -356,7 +356,7 @@ def stability(data: dict, out: Path) -> None:
         linewidth=1.7,
         label="AP",
     )
-    axes[1].plot(
+    ax.plot(
         range(1, 4),
         [rolling_top100[row["evaluation"]] for row in rolling],
         "s--",
@@ -364,16 +364,14 @@ def stability(data: dict, out: Path) -> None:
         linewidth=1.5,
         label="P@100",
     )
-    axes[1].set_xticks([1, 2, 3])
-    axes[1].set_xlabel("Ordered test block")
-    for ax in axes:
-        ax.set_ylim(0.45, 1.02)
-        ax.grid(color=GRID, linewidth=0.7)
-    axes[0].legend(frameon=False, loc="lower right")
-    panel_label(axes[0], "a")
-    panel_label(axes[1], "b")
-    fig.tight_layout(w_pad=4.4)
-    save(fig, out, "fig_corrected_stability")
+    ax.set_xticks([1, 2, 3])
+    ax.set_xlabel("Ordered test block")
+    ax.set_ylabel("Score")
+    ax.set_ylim(0.45, 1.02)
+    ax.grid(color=GRID, linewidth=0.7)
+    ax.legend(frameon=False, loc="lower right")
+    fig.tight_layout(pad=0.45)
+    save(fig, out, "fig_corrected_ordered_block_stability")
 
 
 def sensitivity_pr_curve(path: Path, out: Path) -> None:
