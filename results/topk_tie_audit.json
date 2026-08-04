@@ -1,0 +1,127 @@
+{
+  "status": "COMPLETE_TOPK_TIE_AUDIT",
+  "privacy": "aggregate_only_no_scores_groups_labels_or_thresholds_serialized",
+  "tie_definition": "exact equality of float32 group-maximum model scores",
+  "records": [
+    {
+      "feature_set": "no_outcome",
+      "budget": 50,
+      "groups_above_boundary_score": 49,
+      "groups_equal_boundary_score": 1,
+      "groups_from_boundary_tie_in_budget": 1,
+      "boundary_splits_tie": false,
+      "tie_agnostic_precision_range": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "feature_set": "no_outcome",
+      "budget": 100,
+      "groups_above_boundary_score": 99,
+      "groups_equal_boundary_score": 1,
+      "groups_from_boundary_tie_in_budget": 1,
+      "boundary_splits_tie": false,
+      "tie_agnostic_precision_range": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "feature_set": "no_outcome",
+      "budget": 250,
+      "groups_above_boundary_score": 249,
+      "groups_equal_boundary_score": 1,
+      "groups_from_boundary_tie_in_budget": 1,
+      "boundary_splits_tie": false,
+      "tie_agnostic_precision_range": [
+        0.548,
+        0.548
+      ]
+    },
+    {
+      "feature_set": "no_outcome",
+      "budget": 500,
+      "groups_above_boundary_score": 499,
+      "groups_equal_boundary_score": 1,
+      "groups_from_boundary_tie_in_budget": 1,
+      "boundary_splits_tie": false,
+      "tie_agnostic_precision_range": [
+        0.318,
+        0.318
+      ]
+    },
+    {
+      "feature_set": "no_outcome",
+      "budget": 1000,
+      "groups_above_boundary_score": 999,
+      "groups_equal_boundary_score": 1,
+      "groups_from_boundary_tie_in_budget": 1,
+      "boundary_splits_tie": false,
+      "tie_agnostic_precision_range": [
+        0.165,
+        0.165
+      ]
+    },
+    {
+      "feature_set": "hard_proxy",
+      "budget": 50,
+      "groups_above_boundary_score": 48,
+      "groups_equal_boundary_score": 2,
+      "groups_from_boundary_tie_in_budget": 2,
+      "boundary_splits_tie": false,
+      "tie_agnostic_precision_range": [
+        0.76,
+        0.76
+      ]
+    },
+    {
+      "feature_set": "hard_proxy",
+      "budget": 100,
+      "groups_above_boundary_score": 96,
+      "groups_equal_boundary_score": 4,
+      "groups_from_boundary_tie_in_budget": 4,
+      "boundary_splits_tie": false,
+      "tie_agnostic_precision_range": [
+        0.69,
+        0.69
+      ]
+    },
+    {
+      "feature_set": "hard_proxy",
+      "budget": 250,
+      "groups_above_boundary_score": 249,
+      "groups_equal_boundary_score": 1,
+      "groups_from_boundary_tie_in_budget": 1,
+      "boundary_splits_tie": false,
+      "tie_agnostic_precision_range": [
+        0.552,
+        0.552
+      ]
+    },
+    {
+      "feature_set": "hard_proxy",
+      "budget": 500,
+      "groups_above_boundary_score": 496,
+      "groups_equal_boundary_score": 16,
+      "groups_from_boundary_tie_in_budget": 4,
+      "boundary_splits_tie": true,
+      "tie_agnostic_precision_range": [
+        0.296,
+        0.296
+      ]
+    },
+    {
+      "feature_set": "hard_proxy",
+      "budget": 1000,
+      "groups_above_boundary_score": 998,
+      "groups_equal_boundary_score": 2,
+      "groups_from_boundary_tie_in_budget": 2,
+      "boundary_splits_tie": false,
+      "tie_agnostic_precision_range": [
+        0.155,
+        0.155
+      ]
+    }
+  ]
+}

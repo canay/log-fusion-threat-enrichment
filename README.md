@@ -58,21 +58,36 @@ association.
 | Circular full-refit AP range | 0.000910-0.001051 |
 | Circular full-refit P@100 | 0 in all three controls |
 
-The locked script and the independent closure pipeline reproduce AP
-0.5544703157 exactly on the current host. The earlier host produced AP
+The locked reference script and a separate closure refit that reuses the
+canonical target, split, and preprocessing implementation reproduce AP
+0.5544703157 exactly on the current execution environment. The earlier host produced AP
 0.5594559714 under the same target, split, package versions, and model
-parameters; no unsupported cause is assigned to the difference. All
-measurements are retrospective and within one export. They do not establish
-maliciousness, future prediction, analyst-effort reduction, deployment utility,
-or cross-organization generalization.
+parameters. Recorded comparisons localize this variation to XGBoost-derived
+scores across the observed execution configurations, but they do not isolate a
+single execution mechanism. The forward rerun path fixes `n_jobs=2` and
+`OMP_NUM_THREADS=2`; recorded metrics remain attached to their original
+executions. All measurements are retrospective and within one export. They do
+not establish maliciousness, future prediction, analyst-effort reduction,
+deployment utility, or cross-organization generalization.
+
+Erratum: the free-text `method` field in the frozen archival uncertainty JSON
+describes a "moving-block bootstrap." The implementation and manuscript use
+sampling with replacement from contiguous, nonoverlapping session-group
+blocks. This terminology correction does not change the frozen numerical
+results.
 
 ## Repository contents
 
 ```text
 code/
   strict_temporal_exposure_uncertainty_pipeline.py
+  archive/
+    strict_temporal_exposure_uncertainty_pipeline_locked_20260717.py
+    README.md
   major_trigger_closure.py
   reviewer_major_round2.py
+  reviewer_sensitivity_pipeline.py
+  topk_tie_audit.py
   onehot_xgboost_sensitivity.py
   make_corrected_figures.py
   fig_style.py
@@ -80,6 +95,7 @@ code/
 data/processed/
   README.md
 results/
+  current_host_locked_reproduction.json
   corrected_linkage_results.json
   corrected_linkage_metrics.csv
   corrected_linkage_topk.csv
@@ -94,6 +110,8 @@ results/
   major_trigger_closure_summary.md
   reviewer_major_round2_results.json
   reviewer_major_round2_metrics.csv
+  reviewer_sensitivity_results.json
+  topk_tie_audit.json
   onehot_xgboost_sensitivity_results.json
   onehot_xgboost_sensitivity_metrics.csv
   PUBLIC_MANIFEST.json
@@ -101,6 +119,13 @@ CORRECTION_NOTICE.md
 TRACEABILITY.md
 requirements-model.lock.txt
 ```
+
+The archived script is the byte-exact historical producing source with SHA-256
+`94742674c8e5a5757a65879b5a540bd5885520aa395d21e36386d12a5cb3a20e`.
+The root-level strict pipeline is the forward rerun path with fixed two-thread
+execution. The current-host aggregate record preserves the locked AP,
+exposure-only AP, rolling-origin AP, target, and split values without exposing
+row-level telemetry or recomputing results.
 
 ## Reproduce on authorized local data
 
@@ -114,6 +139,7 @@ Run the corrected pipeline only in an authorized workspace containing the
 restricted traffic and threat exports:
 
 ```powershell
+$env:OMP_NUM_THREADS = "2"
 python code/strict_temporal_exposure_uncertainty_pipeline.py `
   --traffic C:\authorized\traffic.csv `
   --threat C:\authorized\threat.csv `
@@ -150,6 +176,27 @@ python code/onehot_xgboost_sensitivity.py `
   --traffic C:\authorized\traffic.csv `
   --threat C:\authorized\threat.csv `
   --outdir onehot-out
+```
+
+Run the reviewer-directed group, weighting, linear, block-count, and
+fixed-score permutation sensitivities on authorized local data:
+
+```powershell
+python code/reviewer_sensitivity_pipeline.py `
+  --traffic C:\authorized\traffic.csv `
+  --threat C:\authorized\threat.csv `
+  --outdir reviewer-sensitivity-out `
+  --bootstrap-reps 2000 `
+  --permutation-reps 500
+```
+
+Run the exact fixed-budget score-tie audit:
+
+```powershell
+python code/topk_tie_audit.py `
+  --traffic C:\authorized\traffic.csv `
+  --threat C:\authorized\threat.csv `
+  --output reviewer-sensitivity-out\topk_tie_audit.json
 ```
 
 Regenerate the empirical figures from the published aggregate JSON:

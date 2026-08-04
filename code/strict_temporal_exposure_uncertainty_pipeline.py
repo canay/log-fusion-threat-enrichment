@@ -18,6 +18,9 @@ import platform
 import time
 from pathlib import Path
 
+XGB_N_JOBS = 2
+os.environ.setdefault("OMP_NUM_THREADS", str(XGB_N_JOBS))
+
 import numpy as np
 import pandas as pd
 from scipy.stats import beta
@@ -434,7 +437,7 @@ def estimator(name: str, seed: int):
             eval_metric="logloss",
             tree_method="hist",
             random_state=seed,
-            n_jobs=-1,
+            n_jobs=XGB_N_JOBS,
         )
     if name == "Extra Trees":
         return ExtraTreesClassifier(n_estimators=200, class_weight="balanced", random_state=seed, n_jobs=-1)
@@ -770,6 +773,8 @@ def main() -> None:
             "python": platform.python_version(),
             "os_family": "Windows",
             "logical_cpu": os.cpu_count(),
+            "xgboost_n_jobs": XGB_N_JOBS,
+            "omp_num_threads": os.environ.get("OMP_NUM_THREADS"),
             "packages": package_versions(),
         },
         "provenance": provenance,

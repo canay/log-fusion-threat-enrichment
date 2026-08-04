@@ -2,17 +2,19 @@
 
 ## Source runs
 
-The public artifacts are exported from four internal aggregate runs:
+The public artifacts are exported from six internal aggregate runs:
 
 ```text
 2026-07-17 strict-temporal corrected same-session exposure-uncertainty run
+2026-07-24 reviewer-sensitivity closure run
+2026-07-25 locked-script current-host reproduction run
 2026-07-25 major-trigger construct-closure run
 2026-07-25 reviewer-major round-2 audit run
 2026-07-25 one-hot XGBoost representation-sensitivity run
 ```
 
 The source records are not copied verbatim because their manifests and JSON
-contain local host, run-time, and internal-path metadata. The public exporter
+contain local host, wall-clock, and internal-path metadata. The public exporter
 removes those fields and low-entropy category-order fingerprints without
 changing linkage or completeness counts, strict split invariants, model
 metrics, top-k records, exposure and uncertainty summaries, event and entity
@@ -25,6 +27,7 @@ dependency versions, or input SHA-256 values.
 | Claim family | Public evidence |
 |---|---|
 | Corrected target and linkage acceptance | `results/corrected_linkage_results.json` |
+| Current-host locked reference, exposure-only, and rolling-origin metrics | `results/current_host_locked_reproduction.json` |
 | Primary, seed, and rolling-origin model metrics | `results/corrected_linkage_metrics.csv` |
 | Fixed-budget descriptive precision and recall point measurements | `results/corrected_linkage_topk.csv` |
 | Exposure strata and exposure-only diagnostics | `results/exposure_strata.csv`, `results/corrected_linkage_metrics.csv` |
@@ -38,15 +41,19 @@ dependency versions, or input SHA-256 values.
 | Human-readable closure summary | `results/major_trigger_closure_summary.md` |
 | Exact-set reconciliation, alternate timestamps, strict-window zero-ID audit, and execution provenance | `results/reviewer_major_round2_results.json` |
 | Current-host feature-boundary and dominant-event-exclusion refits | `results/reviewer_major_round2_metrics.csv` |
+| Group-size, zero-ID, weighting, linear, block-count, and fixed-score permutation checks | `results/reviewer_sensitivity_results.json` |
+| Exact fixed-budget score-tie checks | `results/topk_tie_audit.json` |
 | Training-only one-hot representation result and unknown-category counts | `results/onehot_xgboost_sensitivity_results.json` |
 | One-hot XGBoost aggregate metric row | `results/onehot_xgboost_sensitivity_metrics.csv` |
-| Corrected target, strict split, exposure, and uncertainty implementation | `code/strict_temporal_exposure_uncertainty_pipeline.py` |
+| Exact historical producing script | `code/archive/strict_temporal_exposure_uncertainty_pipeline_locked_20260717.py` |
+| Forward corrected target, strict split, exposure, and uncertainty implementation | `code/strict_temporal_exposure_uncertainty_pipeline.py` |
 | Construct-closure implementation | `code/major_trigger_closure.py` |
 | Exact-set, timestamp, zero-ID, feature-boundary, and provenance implementation | `code/reviewer_major_round2.py` |
 | One-hot XGBoost representation-sensitivity implementation | `code/onehot_xgboost_sensitivity.py` |
+| Reviewer-sensitivity and fixed-score permutation implementation | `code/reviewer_sensitivity_pipeline.py` |
+| Exact fixed-budget score-tie implementation | `code/topk_tie_audit.py` |
 | Exact modeling dependency lock | `requirements-model.lock.txt` |
 | Empirical figure regeneration | `code/make_corrected_figures.py`, `code/fig_style.py` |
-| Source-native workflow figure | `code/fig_methodology_workflow_*.tex` |
 | File hashes and byte sizes | `results/PUBLIC_MANIFEST.json` |
 
 ## Release boundary

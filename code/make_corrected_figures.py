@@ -20,16 +20,8 @@ from fig_style import ACCENT, C1, C2, C3, GRID, INK, NEUTRAL, save, set_style
 
 
 ROOT = Path(__file__).resolve().parents[1]
-# Date-prefixed run folders sort chronologically; take the newest canonical
-# output so a superseded run can never silently feed the figures again
-# (FIG-01, 2026-07-23: figures pinned to the retired 2026-07-12 run while the
-# tables reported the 2026-07-17 strict run).
-LOCAL_CANDIDATES = sorted(
-    ROOT.glob("experiments/*/out/corrected_linkage_results.json")
-)
-LOCAL_RESULTS = LOCAL_CANDIDATES[-1] if LOCAL_CANDIDATES else Path("__missing_local_results__")
 PUBLIC_RESULTS = ROOT / "results" / "corrected_linkage_results.json"
-DEFAULT_RESULTS = LOCAL_RESULTS if LOCAL_RESULTS.exists() else PUBLIC_RESULTS
+DEFAULT_RESULTS = PUBLIC_RESULTS
 
 # The archived reviewer-sensitivity curve is not distributed. Supply an
 # authorized aggregate curve explicitly to regenerate that optional figure.
@@ -326,17 +318,17 @@ def stability(data: dict, out: Path) -> None:
     ax.plot(
         [row["seed"] for row in seed_rows],
         [row["average_precision"] for row in seed_rows],
-        "o-",
+        marker="o",
+        linestyle="None",
         color=C1,
-        linewidth=1.7,
         label="AP",
     )
     ax.plot(
         [row["seed"] for row in seed_rows],
         [seed_top100[row["seed"]] for row in seed_rows],
-        "s--",
+        marker="s",
+        linestyle="None",
         color=ACCENT,
-        linewidth=1.5,
         label="P@100",
     )
     ax.set_xlabel("Complete-fit seed")

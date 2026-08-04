@@ -1,0 +1,421 @@
+{
+    "status":  "COMPLETE_REVIEWER_SENSITIVITY_CLOSURE",
+    "runtime_seconds":  532.4576513999782,
+    "privacy":  "aggregate_only_no_row_level_labels_groups_predictions_or_timestamps",
+    "environment":  {
+                        "python":  "3.12.12",
+                        "logical_cpu":  12
+                    },
+    "provenance":  {
+                       "traffic_sha256":  "bd51c9a249b13220dd5c1b3d4c6e52d19178c0ee7bf85fac1cae110d445b4fe4",
+                       "threat_sha256":  "9df84bc33c7cf090b05b015f7aafb98a4354cc5a4f3f8938fde77ff6cd8ae00f",
+                       "canonical_script_sha256":  "94742674c8e5a5757a65879b5a540bd5885520aa395d21e36386d12a5cb3a20e",
+                       "canonical_results_sha256":  "c47161d97af7f215231eacbb4553442ad10a2930a1527595aacbbcc255409309",
+                       "sensitivity_script_sha256":  "ef188076f597a4898fb6bcab778c715cdd8a667d43b7bd675796078df722a38f",
+                       "canonical_target_positive_rows":  1233,
+                       "canonical_split_test_rows":  209826,
+                       "canonical_split_test_positives":  200
+                   },
+    "group_size_audit":  {
+                             "all":  {
+                                         "rows":  1048576,
+                                         "groups":  1047030,
+                                         "positive_rows":  1233,
+                                         "positive_groups":  1233,
+                                         "singleton_groups":  1045509,
+                                         "singleton_group_fraction":  0.9985473195610441,
+                                         "groups_with_multiple_rows":  1521,
+                                         "maximum_rows_per_group":  3,
+                                         "group_size_quantiles":  {
+                                                                      "0.5":  1.0,
+                                                                      "0.9":  1.0,
+                                                                      "0.99":  1.0,
+                                                                      "1.0":  3.0
+                                                                  }
+                                     },
+                             "train":  {
+                                           "rows":  838748,
+                                           "groups":  837585,
+                                           "positive_rows":  1033,
+                                           "positive_groups":  1033,
+                                           "singleton_groups":  836443,
+                                           "singleton_group_fraction":  0.9986365562898094,
+                                           "groups_with_multiple_rows":  1142,
+                                           "maximum_rows_per_group":  3,
+                                           "group_size_quantiles":  {
+                                                                        "0.5":  1.0,
+                                                                        "0.9":  1.0,
+                                                                        "0.99":  1.0,
+                                                                        "1.0":  3.0
+                                                                    }
+                                       },
+                             "test":  {
+                                          "rows":  209826,
+                                          "groups":  209444,
+                                          "positive_rows":  200,
+                                          "positive_groups":  200,
+                                          "singleton_groups":  209066,
+                                          "singleton_group_fraction":  0.9981952216344225,
+                                          "groups_with_multiple_rows":  378,
+                                          "maximum_rows_per_group":  3,
+                                          "group_size_quantiles":  {
+                                                                       "0.5":  1.0,
+                                                                       "0.9":  1.0,
+                                                                       "0.99":  1.0,
+                                                                       "1.0":  3.0
+                                                                   }
+                                      }
+                         },
+    "reverse_linkage_audit":  {
+                                  "candidate_pairs_before_time_filter":  19728,
+                                  "accepted_pairs":  1277,
+                                  "unique_matched_traffic_rows":  1233,
+                                  "unique_matched_threat_rows":  1277,
+                                  "nonzero_threat_rows":  22673,
+                                  "unmatched_nonzero_threat_rows":  21396,
+                                  "matched_fraction_of_nonzero_threat_rows":  0.05632249812552375,
+                                  "traffic_rows_with_multiple_threat_events":  40,
+                                  "threat_rows_linked_to_multiple_traffic_rows":  0,
+                                  "maximum_threat_events_per_traffic_row":  5,
+                                  "maximum_traffic_rows_per_threat_event":  1,
+                                  "one_to_one_pairs":  1193,
+                                  "one_traffic_to_many_threat_pairs":  84,
+                                  "many_traffic_to_one_threat_pairs":  0,
+                                  "many_to_many_pairs":  0,
+                                  "interpretation":  "The matched fraction is export coverage, not linkage recall, because the threat export spans a wider interval and no complete event ground truth exists."
+                              },
+    "session_independent_direct_tuple_time_audit":  {
+                                                        "candidate_pairs_before_time_filter":  51836,
+                                                        "accepted_pairs":  1362,
+                                                        "unique_traffic_rows":  1301,
+                                                        "unique_threat_rows":  1331,
+                                                        "pairs_same_nonzero_session_id":  1277,
+                                                        "pairs_both_zero_session_id":  15,
+                                                        "pairs_session_id_disagreement":  70,
+                                                        "unique_traffic_rows_same_nonzero_session_id":  1233,
+                                                        "unique_zero_id_traffic_rows":  15,
+                                                        "unique_disagreement_traffic_rows":  53,
+                                                        "additional_unique_traffic_rows_beyond_same_nonzero_set":  68,
+                                                        "maximum_threat_events_per_traffic_row":  7,
+                                                        "maximum_traffic_rows_per_threat_event":  2,
+                                                        "interpretation":  "This is a candidate sensitivity audit rather than an alternative target: tuple-time coincidence cannot adjudicate repeated or ambiguous identifiers."
+                                                    },
+    "time_shift_placebos":  [
+                                {
+                                    "threat_time_shift_seconds":  -7200,
+                                    "accepted_pairs":  0,
+                                    "unique_traffic_rows":  0,
+                                    "unique_threat_rows":  0
+                                },
+                                {
+                                    "threat_time_shift_seconds":  -3600,
+                                    "accepted_pairs":  0,
+                                    "unique_traffic_rows":  0,
+                                    "unique_threat_rows":  0
+                                },
+                                {
+                                    "threat_time_shift_seconds":  0,
+                                    "accepted_pairs":  1277,
+                                    "unique_traffic_rows":  1233,
+                                    "unique_threat_rows":  1277
+                                },
+                                {
+                                    "threat_time_shift_seconds":  3600,
+                                    "accepted_pairs":  15,
+                                    "unique_traffic_rows":  15,
+                                    "unique_threat_rows":  15
+                                },
+                                {
+                                    "threat_time_shift_seconds":  7200,
+                                    "accepted_pairs":  8,
+                                    "unique_traffic_rows":  8,
+                                    "unique_threat_rows":  8
+                                }
+                            ],
+    "model_sensitivities":  [
+                                {
+                                    "analysis":  "xgboost_direct_outcome_excluded_unweighted",
+                                    "fit_seconds":  14.256818399997428,
+                                    "test_rows":  209826,
+                                    "test_positives":  200,
+                                    "test_prevalence":  0.0009531707224080905,
+                                    "test_groups":  209444,
+                                    "test_positive_groups":  200,
+                                    "row_average_precision":  0.5594559713876998,
+                                    "group_average_precision":  0.5594560261032944,
+                                    "roc_auc":  0.9895193225077042,
+                                    "balanced_accuracy":  0.7423783547842348,
+                                    "macro_f1":  0.7785519945367594,
+                                    "positive_precision":  0.6554054054054054,
+                                    "positive_recall":  0.485,
+                                    "tn":  209575,
+                                    "fp":  51,
+                                    "fn":  103,
+                                    "tp":  97,
+                                    "top100_precision":  0.7,
+                                    "top100_recall":  0.35,
+                                    "feature_set":  "no_outcome",
+                                    "class_weighting":  "none"
+                                },
+                                {
+                                    "analysis":  "xgboost_hard_proxy_unweighted",
+                                    "fit_seconds":  6.659341399994446,
+                                    "test_rows":  209826,
+                                    "test_positives":  200,
+                                    "test_prevalence":  0.0009531707224080905,
+                                    "test_groups":  209444,
+                                    "test_positive_groups":  200,
+                                    "row_average_precision":  0.5181306129224734,
+                                    "group_average_precision":  0.5181308239735601,
+                                    "roc_auc":  0.9780319235209374,
+                                    "balanced_accuracy":  0.7173783547842347,
+                                    "macro_f1":  0.7572008921983111,
+                                    "positive_precision":  0.6304347826086957,
+                                    "positive_recall":  0.435,
+                                    "tn":  209575,
+                                    "fp":  51,
+                                    "fn":  113,
+                                    "tp":  87,
+                                    "top100_precision":  0.69,
+                                    "top100_recall":  0.345,
+                                    "feature_set":  "hard_proxy",
+                                    "class_weighting":  "none"
+                                },
+                                {
+                                    "analysis":  "xgboost_direct_outcome_excluded_balanced",
+                                    "fit_seconds":  14.939235600002576,
+                                    "test_rows":  209826,
+                                    "test_positives":  200,
+                                    "test_prevalence":  0.0009531707224080905,
+                                    "test_groups":  209444,
+                                    "test_positive_groups":  200,
+                                    "row_average_precision":  0.5299396823410899,
+                                    "group_average_precision":  0.5299399277296802,
+                                    "roc_auc":  0.9925979482506941,
+                                    "balanced_accuracy":  0.9112429994370927,
+                                    "macro_f1":  0.6843065497237841,
+                                    "positive_precision":  0.2384393063583815,
+                                    "positive_recall":  0.825,
+                                    "tn":  209099,
+                                    "fp":  527,
+                                    "fn":  35,
+                                    "tp":  165,
+                                    "top100_precision":  0.68,
+                                    "top100_recall":  0.34,
+                                    "feature_set":  "no_outcome",
+                                    "class_weighting":  "scale_pos_weight=810.953533"
+                                },
+                                {
+                                    "analysis":  "onehot_linear_balanced",
+                                    "fit_seconds":  18.053317999991123,
+                                    "test_rows":  209826,
+                                    "test_positives":  200,
+                                    "test_prevalence":  0.0009531707224080905,
+                                    "test_groups":  209444,
+                                    "test_positive_groups":  200,
+                                    "row_average_precision":  0.011838744984669162,
+                                    "group_average_precision":  0.011838810343138871,
+                                    "roc_auc":  0.9182053275834104,
+                                    "balanced_accuracy":  0.9022174730233845,
+                                    "macro_f1":  0.4571493206129226,
+                                    "positive_precision":  0.005297440471364091,
+                                    "positive_recall":  0.98,
+                                    "tn":  172823,
+                                    "fp":  36803,
+                                    "fn":  4,
+                                    "tp":  196,
+                                    "top100_precision":  0.08,
+                                    "top100_recall":  0.04,
+                                    "feature_set":  "no_outcome",
+                                    "class_weighting":  "balanced"
+                                },
+                                {
+                                    "analysis":  "xgboost_direct_outcome_excluded_nonzero_id_only",
+                                    "fit_seconds":  11.153363300021738,
+                                    "test_rows":  159468,
+                                    "test_positives":  200,
+                                    "test_prevalence":  0.0012541701156344846,
+                                    "test_groups":  159086,
+                                    "test_positive_groups":  200,
+                                    "row_average_precision":  0.5566248010547111,
+                                    "group_average_precision":  0.5566249012767202,
+                                    "roc_auc":  0.9890529327925257,
+                                    "balanced_accuracy":  0.7323336137830575,
+                                    "macro_f1":  0.7685350207298888,
+                                    "positive_precision":  0.636986301369863,
+                                    "positive_recall":  0.465,
+                                    "tn":  159215,
+                                    "fp":  53,
+                                    "fn":  107,
+                                    "tp":  93,
+                                    "top100_precision":  0.68,
+                                    "top100_recall":  0.34,
+                                    "feature_set":  "no_outcome",
+                                    "class_weighting":  "none"
+                                }
+                            ],
+    "nonzero_id_sensitivity":  {
+                                   "train_rows_retained":  658925,
+                                   "test_rows_retained":  159468,
+                                   "train_rows_removed_zero_id":  179823,
+                                   "test_rows_removed_zero_id":  50358,
+                                   "train_positives_retained":  1033,
+                                   "test_positives_retained":  200,
+                                   "target_definition":  "Canonical nonzero-session target retained; zero-ID rows excluded from both fitting and evaluation."
+                               },
+    "onehot_linear_representation":  {
+                                         "categorical_fields":  14,
+                                         "numeric_fields":  10,
+                                         "onehot_output_columns":  498,
+                                         "unknown_category_policy":  "ignore"
+                                     },
+    "canonical_ordinal_linear_reference":  {
+                                               "source":  "immutable 2026-07-17 canonical aggregate result",
+                                               "average_precision":  0.0018487307989776159,
+                                               "macro_f1":  0.33014126288781775,
+                                               "positive_precision":  0.0018441592310414843,
+                                               "positive_recall":  0.99
+                                           },
+    "bootstrap_block_count_sensitivity":  {
+                                              "10":  {
+                                                         "method":  "paired moving-block bootstrap over temporally ordered, nonoverlapping session groups on fixed seed-42 test scores",
+                                                         "scope":  "evaluation-sampling uncertainty; not full training-population uncertainty",
+                                                         "requested_repetitions":  2000,
+                                                         "temporal_blocks":  10,
+                                                         "no_outcome_ap":  {
+                                                                               "replicates":  2000,
+                                                                               "median":  0.5643836728337577,
+                                                                               "percentile_95":  [
+                                                                                                     0.43396845966129405,
+                                                                                                     0.7401100588552555
+                                                                                                 ]
+                                                                           },
+                                                         "hard_proxy_ap":  {
+                                                                               "replicates":  2000,
+                                                                               "median":  0.5250545946656562,
+                                                                               "percentile_95":  [
+                                                                                                     0.39842574440066547,
+                                                                                                     0.6777840326469043
+                                                                                                 ]
+                                                                           },
+                                                         "paired_ap_difference_no_outcome_minus_hard_proxy":  {
+                                                                                                                  "replicates":  2000,
+                                                                                                                  "median":  0.04046041503836065,
+                                                                                                                  "percentile_95":  [
+                                                                                                                                        0.0044708970126988885,
+                                                                                                                                        0.08801843167804696
+                                                                                                                                    ]
+                                                                                                              }
+                                                     },
+                                              "20":  {
+                                                         "method":  "paired moving-block bootstrap over temporally ordered, nonoverlapping session groups on fixed seed-42 test scores",
+                                                         "scope":  "evaluation-sampling uncertainty; not full training-population uncertainty",
+                                                         "requested_repetitions":  2000,
+                                                         "temporal_blocks":  20,
+                                                         "no_outcome_ap":  {
+                                                                               "replicates":  2000,
+                                                                               "median":  0.564186101416316,
+                                                                               "percentile_95":  [
+                                                                                                     0.4331122513326195,
+                                                                                                     0.7057329951994603
+                                                                                                 ]
+                                                                           },
+                                                         "hard_proxy_ap":  {
+                                                                               "replicates":  2000,
+                                                                               "median":  0.5269725007164018,
+                                                                               "percentile_95":  [
+                                                                                                     0.3537524306375853,
+                                                                                                     0.6729403087451173
+                                                                                                 ]
+                                                                           },
+                                                         "paired_ap_difference_no_outcome_minus_hard_proxy":  {
+                                                                                                                  "replicates":  2000,
+                                                                                                                  "median":  0.0413533206539749,
+                                                                                                                  "percentile_95":  [
+                                                                                                                                        -0.026377810137202997,
+                                                                                                                                        0.12014634154613808
+                                                                                                                                    ]
+                                                                                                              }
+                                                     },
+                                              "40":  {
+                                                         "method":  "paired moving-block bootstrap over temporally ordered, nonoverlapping session groups on fixed seed-42 test scores",
+                                                         "scope":  "evaluation-sampling uncertainty; not full training-population uncertainty",
+                                                         "requested_repetitions":  2000,
+                                                         "temporal_blocks":  40,
+                                                         "no_outcome_ap":  {
+                                                                               "replicates":  2000,
+                                                                               "median":  0.5634887726250515,
+                                                                               "percentile_95":  [
+                                                                                                     0.433962905624379,
+                                                                                                     0.6887502951315186
+                                                                                                 ]
+                                                                           },
+                                                         "hard_proxy_ap":  {
+                                                                               "replicates":  2000,
+                                                                               "median":  0.5249836627018756,
+                                                                               "percentile_95":  [
+                                                                                                     0.3746166419215648,
+                                                                                                     0.6706212419810308
+                                                                                                 ]
+                                                                           },
+                                                         "paired_ap_difference_no_outcome_minus_hard_proxy":  {
+                                                                                                                  "replicates":  2000,
+                                                                                                                  "median":  0.038525585279437724,
+                                                                                                                  "percentile_95":  [
+                                                                                                                                        -0.027730643322031772,
+                                                                                                                                        0.11873962394102099
+                                                                                                                                    ]
+                                                                                                              }
+                                                     },
+                                              "80":  {
+                                                         "method":  "paired moving-block bootstrap over temporally ordered, nonoverlapping session groups on fixed seed-42 test scores",
+                                                         "scope":  "evaluation-sampling uncertainty; not full training-population uncertainty",
+                                                         "requested_repetitions":  2000,
+                                                         "temporal_blocks":  80,
+                                                         "no_outcome_ap":  {
+                                                                               "replicates":  2000,
+                                                                               "median":  0.5628166221626449,
+                                                                               "percentile_95":  [
+                                                                                                     0.4483618814238764,
+                                                                                                     0.6764054965798688
+                                                                                                 ]
+                                                                           },
+                                                         "hard_proxy_ap":  {
+                                                                               "replicates":  2000,
+                                                                               "median":  0.5220078033965261,
+                                                                               "percentile_95":  [
+                                                                                                     0.4025444551148353,
+                                                                                                     0.6457710704089947
+                                                                                                 ]
+                                                                           },
+                                                         "paired_ap_difference_no_outcome_minus_hard_proxy":  {
+                                                                                                                  "replicates":  2000,
+                                                                                                                  "median":  0.03689659156906008,
+                                                                                                                  "percentile_95":  [
+                                                                                                                                        -0.022836921644905177,
+                                                                                                                                        0.111901923871959
+                                                                                                                                    ]
+                                                                                                              }
+                                                     }
+                                          },
+    "fixed_score_label_permutation":  {
+                                          "method":  "fixed-score test-label permutation with positive count preserved",
+                                          "repetitions":  500,
+                                          "observed_average_precision":  0.5594559713876998,
+                                          "null_median":  0.0009851348355470104,
+                                          "null_percentile_95":  [
+                                                                     0.0008596084825148372,
+                                                                     0.0012563822592652637
+                                                                 ],
+                                          "upper_tail_p_value":  0.001996007984031936,
+                                          "test_prevalence":  0.0009531707224080905,
+                                          "scope":  "Association sanity check for fixed test scores; it is not a refit permutation test or an external-validation result."
+                                      },
+    "interpretation_boundaries":  [
+                                      "Row-level and group-level metrics use the same held-out rows and differ only in aggregation unit.",
+                                      "The zero-ID sensitivity excludes zero-ID rows; it does not relabel them as positive or establish ground truth for unknown identifiers.",
+                                      "The reverse matched fraction is export coverage rather than linkage recall because the threat export spans a wider interval.",
+                                      "Time shifts and fixed-score label permutation are negative controls, not external validation.",
+                                      "The balanced XGBoost and one-hot linear analyses test weighting and representation sensitivity; they do not create an algorithmic contribution."
+                                  ]
+}

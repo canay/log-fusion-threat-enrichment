@@ -25,6 +25,7 @@ FORBIDDEN_JSON_KEYS = {
     "host",
     "created_at",
     "started_at",
+    "platform",
     "cutoff_time",
     "training_category_order_sha256_by_field",
 }
@@ -69,12 +70,20 @@ def main() -> int:
         root / "TRACEABILITY.md",
         root / "CITATION.cff",
         root / "requirements.txt",
+        root / "code" / "archive" / "README.md",
+        root
+        / "code"
+        / "archive"
+        / "strict_temporal_exposure_uncertainty_pipeline_locked_20260717.py",
         root / "code" / "strict_temporal_exposure_uncertainty_pipeline.py",
         root / "code" / "major_trigger_closure.py",
         root / "code" / "reviewer_major_round2.py",
+        root / "code" / "reviewer_sensitivity_pipeline.py",
+        root / "code" / "topk_tie_audit.py",
         root / "code" / "onehot_xgboost_sensitivity.py",
         root / "code" / "make_corrected_figures.py",
         root / "requirements-model.lock.txt",
+        results / "current_host_locked_reproduction.json",
         results / "corrected_linkage_results.json",
         results / "corrected_linkage_metrics.csv",
         results / "corrected_linkage_topk.csv",
@@ -88,6 +97,8 @@ def main() -> int:
         results / "major_trigger_closure_summary.md",
         results / "reviewer_major_round2_results.json",
         results / "reviewer_major_round2_metrics.csv",
+        results / "reviewer_sensitivity_results.json",
+        results / "topk_tie_audit.json",
         results / "onehot_xgboost_sensitivity_results.json",
         results / "onehot_xgboost_sensitivity_metrics.csv",
         results / "PUBLIC_MANIFEST.json",
@@ -112,6 +123,8 @@ def main() -> int:
         root / "code" / "strict_temporal_exposure_uncertainty_pipeline.py",
         root / "code" / "major_trigger_closure.py",
         root / "code" / "reviewer_major_round2.py",
+        root / "code" / "reviewer_sensitivity_pipeline.py",
+        root / "code" / "topk_tie_audit.py",
         root / "code" / "onehot_xgboost_sensitivity.py",
     ]
     forbidden_output_fragments = [
@@ -131,6 +144,9 @@ def main() -> int:
                 )
 
     public_json = json.loads((results / "corrected_linkage_results.json").read_text(encoding="utf-8"))
+    current_host_json = json.loads(
+        (results / "current_host_locked_reproduction.json").read_text(encoding="utf-8")
+    )
     closure_json = json.loads(
         (results / "major_trigger_closure_results.json").read_text(encoding="utf-8")
     )
@@ -142,11 +158,20 @@ def main() -> int:
             encoding="utf-8"
         )
     )
+    reviewer_sensitivity_json = json.loads(
+        (results / "reviewer_sensitivity_results.json").read_text(encoding="utf-8")
+    )
+    tie_json = json.loads(
+        (results / "topk_tie_audit.json").read_text(encoding="utf-8")
+    )
     all_keys = (
         set(flatten_keys(public_json))
+        | set(flatten_keys(current_host_json))
         | set(flatten_keys(closure_json))
         | set(flatten_keys(round2_json))
         | set(flatten_keys(onehot_json))
+        | set(flatten_keys(reviewer_sensitivity_json))
+        | set(flatten_keys(tie_json))
     )
     leaked_keys = sorted(
         key
@@ -327,6 +352,47 @@ def main() -> int:
     if label_audit.get("nat_aware_rows_added_only_by_missing_missing_equality") != 0:
         errors.append("NAT-aware tuple missing-equals-missing invariant failed")
 
+    archived_locked_script = (
+        root
+        / "code"
+        / "archive"
+        / "strict_temporal_exposure_uncertainty_pipeline_locked_20260717.py"
+    )
+    archived_locked_sha256, _ = manifest_identity(archived_locked_script)
+    current_provenance = current_host_json.get("provenance", {})
+    current_target = current_host_json.get("target_acceptance", {})
+    current_metrics = current_host_json.get("metrics", {})
+    current_rolling = current_metrics.get("rolling_origin_average_precision", {})
+    if archived_locked_sha256 != (
+        "94742674c8e5a5757a65879b5a540bd5885520aa395d21e36386d12a5cb3a20e"
+    ):
+        errors.append("archived locked script identity failed")
+    if (
+        current_provenance.get("locked_script_sha256") != archived_locked_sha256
+        or current_provenance.get("target_positive_rows") != 1233
+        or current_provenance.get("test_rows") != 209826
+        or current_provenance.get("test_positives") != 200
+        or current_provenance.get("group_overlap") != 0
+        or not current_provenance.get("strict_temporal_order")
+        or current_target.get("tolerance_positive_rows")
+        != {"0": 1213, "30": 1233, "60": 1233, "300": 1233}
+        or not current_target.get("released_set_comparison_scope", {}).get(
+            "thirty_second_upper_bound_set_identity"
+        )
+        or abs(
+            current_metrics.get("primary_24_field_average_precision", 0.0)
+            - 0.5544703157128473
+        )
+        > 1e-12
+        or abs(current_rolling.get("fold_1", 0.0) - 0.6806052652360635)
+        > 1e-12
+        or abs(current_rolling.get("fold_2", 0.0) - 0.6294241062093112)
+        > 1e-12
+        or abs(current_rolling.get("fold_3", 0.0) - 0.5544703157128473)
+        > 1e-12
+    ):
+        errors.append("current-host locked reproduction invariant failed")
+
     closure_provenance = closure_json.get("provenance", {})
     if closure_provenance.get("canonical_target_positive_rows") != 1233:
         errors.append("closure target count invariant failed")
@@ -387,6 +453,81 @@ def main() -> int:
         or onehot_representation.get("test_unknown_category_cells_total") != 57
     ):
         errors.append("one-hot representation or metric invariant failed")
+
+    reviewer_provenance = reviewer_sensitivity_json.get("provenance", {})
+    reviewer_group_test = reviewer_sensitivity_json.get("group_size_audit", {}).get(
+        "test", {}
+    )
+    reviewer_models = {
+        row.get("analysis"): row
+        for row in reviewer_sensitivity_json.get("model_sensitivities", [])
+    }
+    if (
+        reviewer_provenance.get("canonical_target_positive_rows") != 1233
+        or reviewer_provenance.get("canonical_split_test_rows") != 209826
+        or reviewer_provenance.get("canonical_split_test_positives") != 200
+        or reviewer_group_test.get("groups") != 209444
+        or reviewer_group_test.get("maximum_rows_per_group") != 3
+    ):
+        errors.append("reviewer-sensitivity target, split, or group invariant failed")
+    reviewer_expected = {
+        "xgboost_direct_outcome_excluded_balanced": (0.5299396823410899, 0.68),
+        "onehot_linear_balanced": (0.011838744984669162, 0.08),
+        "xgboost_direct_outcome_excluded_nonzero_id_only": (
+            0.5566248010547111,
+            0.68,
+        ),
+    }
+    for analysis, (expected_ap, expected_p100) in reviewer_expected.items():
+        row = reviewer_models.get(analysis, {})
+        if (
+            abs(row.get("row_average_precision", 0.0) - expected_ap) > 1e-12
+            or abs(row.get("top100_precision", 0.0) - expected_p100) > 1e-12
+        ):
+            errors.append(f"reviewer-sensitivity metric invariant failed: {analysis}")
+    permutation = reviewer_sensitivity_json.get("fixed_score_label_permutation", {})
+    permutation_interval = permutation.get("null_percentile_95", [])
+    if (
+        permutation.get("repetitions") != 500
+        or len(permutation_interval) != 2
+        or abs(permutation_interval[0] - 0.0008596084825148372) > 1e-12
+        or abs(permutation_interval[1] - 0.0012563822592652637) > 1e-12
+    ):
+        errors.append("fixed-score permutation invariant failed")
+    bootstrap_expected = {
+        "10": (0.0044708970126988885, 0.08801843167804696),
+        "20": (-0.026377810137202997, 0.12014634154613808),
+        "40": (-0.027730643322031772, 0.11873962394102099),
+        "80": (-0.022836921644905177, 0.111901923871959),
+    }
+    bootstrap = reviewer_sensitivity_json.get("bootstrap_block_count_sensitivity", {})
+    for blocks, expected in bootstrap_expected.items():
+        interval = bootstrap.get(blocks, {}).get(
+            "paired_ap_difference_no_outcome_minus_hard_proxy", {}
+        ).get("percentile_95", [])
+        if (
+            len(interval) != 2
+            or abs(interval[0] - expected[0]) > 1e-12
+            or abs(interval[1] - expected[1]) > 1e-12
+        ):
+            errors.append(f"bootstrap block-count invariant failed: {blocks}")
+    tie_records = {
+        (row.get("feature_set"), int(row.get("budget", -1))): row
+        for row in tie_json.get("records", [])
+    }
+    reference_ties_clean = all(
+        not tie_records.get(("no_outcome", budget), {}).get("boundary_splits_tie", True)
+        for budget in (50, 100, 250, 500, 1000)
+    )
+    exposure_500 = tie_records.get(("hard_proxy", 500), {})
+    if (
+        len(tie_records) != 10
+        or not reference_ties_clean
+        or exposure_500.get("groups_equal_boundary_score") != 16
+        or not exposure_500.get("boundary_splits_tie")
+        or exposure_500.get("tie_agnostic_precision_range") != [0.296, 0.296]
+    ):
+        errors.append("fixed-budget score-tie invariant failed")
     public_round2_sha256, _ = manifest_identity(
         results / "reviewer_major_round2_results.json"
     )
@@ -466,6 +607,7 @@ def main() -> int:
         f"metrics={len(metric_json)} topk={len(topk_json)} "
         f"round2_metrics={len(round2_metric_json)} "
         f"onehot_metrics={len(onehot_metric_csv)} "
+        f"reviewer_models={len(reviewer_models)} tie_records={len(tie_records)} "
         f"manifest_files={len(manifest['files'])}"
     )
     return 0

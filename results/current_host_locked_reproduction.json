@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "status": "RECORDED_CURRENT_HOST_LOCKED_REPRODUCTION",
+  "privacy": "aggregate_only_no_identifiers_addresses_event_names_absolute_timestamps_row_labels_predictions_or_group_hashes",
+  "source_run": "2026-07-25 locked-script current-host reproduction",
+  "provenance": {
+    "traffic_sha256": "bd51c9a249b13220dd5c1b3d4c6e52d19178c0ee7bf85fac1cae110d445b4fe4",
+    "threat_sha256": "9df84bc33c7cf090b05b015f7aafb98a4354cc5a4f3f8938fde77ff6cd8ae00f",
+    "locked_script_path": "code/archive/strict_temporal_exposure_uncertainty_pipeline_locked_20260717.py",
+    "locked_script_sha256": "94742674c8e5a5757a65879b5a540bd5885520aa395d21e36386d12a5cb3a20e",
+    "forward_script_path": "code/strict_temporal_exposure_uncertainty_pipeline.py",
+    "logical_cpu": 8,
+    "xgboost_n_jobs": -1,
+    "target_positive_rows": 1233,
+    "test_rows": 209826,
+    "test_positives": 200,
+    "group_overlap": 0,
+    "strict_temporal_order": true
+  },
+  "target_acceptance": {
+    "tolerance_positive_rows": {
+      "0": 1213,
+      "30": 1233,
+      "60": 1233,
+      "300": 1233
+    },
+    "released_set_comparison_scope": {
+      "thirty_second_upper_bound_set_identity": true,
+      "evidence_artifact": "results/reviewer_major_round2_results.json",
+      "other_tolerances": "Counts are released for 0, 60, and 300 seconds; full accepted-row set identity is not claimed for those tolerances."
+    }
+  },
+  "metrics": {
+    "primary_24_field_average_precision": 0.5544703157128473,
+    "exposure_only_average_precision": 0.48837930011607095,
+    "rolling_origin_average_precision": {
+      "fold_1": 0.6806052652360635,
+      "fold_2": 0.6294241062093112,
+      "fold_3": 0.5544703157128473
+    }
+  },
+  "interpretation": "The locked reference and a separate closure refit that reuses the canonical target, split, and preprocessing implementation agree on the current execution environment; this is not an independent implementation replication.",
+  "record_boundary": "Values are copied from validated aggregate outputs; this public record does not rerun fitting, resampling, or metric computation."
+}
