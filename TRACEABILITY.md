@@ -2,7 +2,8 @@
 
 ## Source runs
 
-The public artifacts are exported from six internal aggregate runs:
+The public artifacts are exported from six internal aggregate runs and one
+externally sourced controlled benchmark:
 
 ```text
 2026-07-17 strict-temporal corrected same-session exposure-uncertainty run
@@ -11,6 +12,7 @@ The public artifacts are exported from six internal aggregate runs:
 2026-07-25 major-trigger construct-closure run
 2026-07-25 reviewer-major round-2 audit run
 2026-07-25 one-hot XGBoost representation-sensitivity run
+2026-08-10 AIT controlled-linkage benchmark across eight testbed scenarios
 ```
 
 The source records are not copied verbatim because their manifests and JSON
@@ -45,6 +47,13 @@ dependency versions, or input SHA-256 values.
 | Exact fixed-budget score-tie checks | `results/topk_tie_audit.json` |
 | Training-only one-hot representation result and unknown-category counts | `results/onehot_xgboost_sensitivity_results.json` |
 | One-hot XGBoost aggregate metric row | `results/onehot_xgboost_sensitivity_metrics.csv` |
+| AIT scenario-level reference feasibility | `results/ait_controlled_benchmark/reference_feasibility.csv` |
+| AIT baseline metrics and bootstrap intervals | `results/ait_controlled_benchmark/baseline_metrics.csv`, `results/ait_controlled_benchmark/baseline_bootstrap_ci.csv` |
+| AIT one-factor and reuse-by-window summaries | `results/ait_controlled_benchmark/factor_seed_summary.csv`, `results/ait_controlled_benchmark/reuse_x_window_summary.csv` |
+| AIT independent recomputation, deterministic rerun, and circularity audits | `results/ait_controlled_benchmark/validation/` |
+| AIT human-readable controlled-result summary | `results/ait_controlled_benchmark/RESULT_SUMMARY.md` |
+| AIT acquisition links and source checksums | `data/ait_controlled_benchmark/README.md` |
+| AIT controlled-benchmark implementation | `code/ait_controlled_benchmark/src/` |
 | Exact historical producing script | `code/archive/strict_temporal_exposure_uncertainty_pipeline_locked_20260717.py` |
 | Forward corrected target, strict split, exposure, and uncertainty implementation | `code/strict_temporal_exposure_uncertainty_pipeline.py` |
 | Construct-closure implementation | `code/major_trigger_closure.py` |
@@ -62,3 +71,9 @@ The package is aggregate-only. Session identifiers and identifier hashes are
 explicitly excluded even when salted. Publication permission covers anonymized,
 aggregate application, category, and policy-pocket labels; it does not authorize
 row-level mappings or identifier-level derivatives.
+
+The AIT archive is publicly licensed, but the curated package still excludes
+its raw and expanded row-level records. The AIT results remain a separate
+controlled evidence stream and are not pooled with private-firewall metrics.
+
+<!-- Date/time: 2026-08-10 04:03 +03:00 | Tool: Codex | Model: GPT-5 | Operation ID: fw3-comcom-ait-integration-public-repo-20260810 -->

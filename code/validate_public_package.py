@@ -82,6 +82,16 @@ def main() -> int:
         root / "code" / "topk_tie_audit.py",
         root / "code" / "onehot_xgboost_sensitivity.py",
         root / "code" / "make_corrected_figures.py",
+        root / "code" / "update_public_manifest.py",
+        root / "code" / "ait_controlled_benchmark" / "README.md",
+        root / "code" / "ait_controlled_benchmark" / "src" / "linkage_preflight.py",
+        root / "code" / "ait_controlled_benchmark" / "src" / "run_factor_sweep.py",
+        root / "code" / "ait_controlled_benchmark" / "src" / "summarize_results.py",
+        root / "code" / "ait_controlled_benchmark" / "src" / "validate_results.py",
+        root / "code" / "ait_controlled_benchmark" / "src" / "audit_leakage_circularity.py",
+        root / "code" / "ait_controlled_benchmark" / "src" / "compare_deterministic_rerun.py",
+        root / "code" / "ait_controlled_benchmark" / "tests" / "test_matching.py",
+        root / "data" / "ait_controlled_benchmark" / "README.md",
         root / "requirements-model.lock.txt",
         results / "current_host_locked_reproduction.json",
         results / "corrected_linkage_results.json",
@@ -101,6 +111,15 @@ def main() -> int:
         results / "topk_tie_audit.json",
         results / "onehot_xgboost_sensitivity_results.json",
         results / "onehot_xgboost_sensitivity_metrics.csv",
+        results / "ait_controlled_benchmark" / "RESULT_SUMMARY.md",
+        results / "ait_controlled_benchmark" / "reference_feasibility.csv",
+        results / "ait_controlled_benchmark" / "baseline_metrics.csv",
+        results / "ait_controlled_benchmark" / "baseline_bootstrap_ci.csv",
+        results / "ait_controlled_benchmark" / "factor_seed_summary.csv",
+        results / "ait_controlled_benchmark" / "reuse_x_window_summary.csv",
+        results / "ait_controlled_benchmark" / "validation" / "independent_recompute_report.json",
+        results / "ait_controlled_benchmark" / "validation" / "deterministic_rerun_report.json",
+        results / "ait_controlled_benchmark" / "validation" / "leakage_circularity_audit.json",
         results / "PUBLIC_MANIFEST.json",
     ]
     for path in required:
@@ -113,8 +132,8 @@ def main() -> int:
 
     citation_text = (root / "CITATION.cff").read_text(encoding="utf-8")
     expected_citation_title = (
-        'title: "The Echo in the Traffic: Auditing Identifier Reuse and '
-        'Export-Window Asymmetry in Firewall Cross-Log Linkage"'
+        'title: "The Identifier Echo: Auditing Firewall Telemetry Linkage '
+        'under Reuse and Export-Window Asymmetry"'
     )
     if expected_citation_title not in citation_text:
         errors.append("CITATION.cff title is not aligned with the manuscript")
@@ -164,6 +183,22 @@ def main() -> int:
     tie_json = json.loads(
         (results / "topk_tie_audit.json").read_text(encoding="utf-8")
     )
+    ait_validation_dir = results / "ait_controlled_benchmark" / "validation"
+    ait_recompute_json = json.loads(
+        (ait_validation_dir / "independent_recompute_report.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    ait_rerun_json = json.loads(
+        (ait_validation_dir / "deterministic_rerun_report.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    ait_circularity_json = json.loads(
+        (ait_validation_dir / "leakage_circularity_audit.json").read_text(
+            encoding="utf-8"
+        )
+    )
     all_keys = (
         set(flatten_keys(public_json))
         | set(flatten_keys(current_host_json))
@@ -172,6 +207,9 @@ def main() -> int:
         | set(flatten_keys(onehot_json))
         | set(flatten_keys(reviewer_sensitivity_json))
         | set(flatten_keys(tie_json))
+        | set(flatten_keys(ait_recompute_json))
+        | set(flatten_keys(ait_rerun_json))
+        | set(flatten_keys(ait_circularity_json))
     )
     leaked_keys = sorted(
         key
@@ -560,6 +598,48 @@ def main() -> int:
     if data_csv:
         errors.extend(f"row-like data file present: {path.relative_to(root)}" for path in data_csv)
 
+    raw_suffixes = {".zip", ".gz", ".jsonl", ".parquet", ".xlsx"}
+    raw_like = [
+        path
+        for path in root.rglob("*")
+        if path.is_file() and ".git" not in path.parts and path.suffix.lower() in raw_suffixes
+    ]
+    if raw_like:
+        errors.extend(
+            f"raw or row-level artifact present: {path.relative_to(root)}"
+            for path in raw_like
+        )
+
+    with (results / "ait_controlled_benchmark" / "reference_feasibility.csv").open(
+        encoding="utf-8", newline=""
+    ) as handle:
+        feasibility_rows = list(csv.DictReader(handle))
+    pooled_feasibility = next(
+        (row for row in feasibility_rows if row["scenario"] == "POOLED"), None
+    )
+    if (
+        len(feasibility_rows) != 9
+        or pooled_feasibility is None
+        or int(pooled_feasibility["eligible_alerts"]) != 306635
+        or int(pooled_feasibility["unique_exact"]) != 133248
+        or int(pooled_feasibility["ambiguous_exact"]) != 41274
+        or int(pooled_feasibility["zero_candidate"]) != 132113
+        or abs(float(pooled_feasibility["unique_reference_coverage"]) - 0.4345) > 1e-12
+    ):
+        errors.append("AIT reference-feasibility invariant failed")
+    if (
+        ait_recompute_json.get("status") != "PASS"
+        or ait_recompute_json.get("metric_formula_rows_recomputed") != 8136
+        or ait_recompute_json.get("failure_count") != 0
+        or ait_rerun_json.get("status") != "PASS"
+        or len(ait_rerun_json.get("comparisons", {})) != 9
+        or not all(
+            item.get("equal") for item in ait_rerun_json.get("comparisons", {}).values()
+        )
+        or ait_circularity_json.get("status") != "PASS_WITH_DECLARED_LIMITATION"
+    ):
+        errors.append("AIT validation-evidence invariant failed")
+
     manifest = json.loads((results / "PUBLIC_MANIFEST.json").read_text(encoding="utf-8"))
     if manifest.get("text_identity") != (
         "SHA-256 and byte counts use LF-normalized bytes for text files"
@@ -608,6 +688,7 @@ def main() -> int:
         f"round2_metrics={len(round2_metric_json)} "
         f"onehot_metrics={len(onehot_metric_csv)} "
         f"reviewer_models={len(reviewer_models)} tie_records={len(tie_records)} "
+        f"ait_feasibility_rows={len(feasibility_rows)} "
         f"manifest_files={len(manifest['files'])}"
     )
     return 0

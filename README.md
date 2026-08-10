@@ -1,8 +1,7 @@
-# The Echo in the Traffic: Auditing Identifier Reuse and Export-Window Asymmetry in Firewall Cross-Log Linkage
+# The Identifier Echo: Auditing Firewall Telemetry Linkage under Reuse and Export-Window Asymmetry
 
-Aggregate audit package for the manuscript **“The Echo in the Traffic:
-Auditing Identifier Reuse and Export-Window Asymmetry in Firewall Cross-Log
-Linkage.”**
+Aggregate audit package for the manuscript **“The Identifier Echo: Auditing
+Firewall Telemetry Linkage under Reuse and Export-Window Asymmetry.”**
 
 This repository represents the corrected same-session study. It does not retain
 the predecessor cross-window numeric-identifier task as current evidence. See
@@ -33,6 +32,14 @@ exposure measurements. Ambiguous-target scenarios, event-composition checks,
 entity overlap, and circular full-refit controls delimit the within-window
 association.
 
+A separate controlled benchmark uses eight externally sourced AIT testbed
+scenarios to perturb resolved flow-alert references. It tests identifier reuse,
+missing identifiers, leading and trailing export retention, timestamp jitter,
+and candidate multiplicity. Because tuple and timing fields are used to resolve
+the reference pairs, this benchmark is mechanism evidence rather than
+independent operational validation; its results are never pooled with the
+private-firewall study.
+
 ## Canonical aggregate results
 
 | Quantity | Value |
@@ -57,6 +64,23 @@ association.
 | Prior-host 24-field reference AP | 0.559456 |
 | Circular full-refit AP range | 0.000910-0.001051 |
 | Circular full-refit P@100 | 0 in all three controls |
+
+## AIT controlled-benchmark results
+
+| Quantity | Value |
+|---|---:|
+| Eligible Suricata alerts / testbed scenarios | 306,635 / 8 |
+| Unique exact reference pairs | 133,248 (43.45%) |
+| Ambiguous / zero-candidate alerts | 41,274 / 132,113 |
+| 25% reuse, identifier-only precision / F1 | 0.6951 / 0.8201 |
+| 25% reuse, identifier-only false-link rate | 0.3049 |
+| 25% reuse, audited precision / recall / F1 | 1.0000 / 1.0000 / 1.0000 |
+| 25% missingness, audited recall / F1 | 0.7502 / 0.8572 |
+| 50% missingness, audited recall / F1 | 0.5005 / 0.6672 |
+| 25% leading retention, audited recall / F1 | 0.2583 / 0.4106 |
+| 25% trailing retention, audited recall / F1 | 0.2520 / 0.4026 |
+| Metric rows independently recomputed | 8,136, zero discrepancies |
+| Deterministic artifacts reproduced byte-for-byte | 9 / 9 |
 
 The locked reference script and a separate closure refit that reuses the
 canonical target, split, and preprocessing implementation reproduce AP
@@ -92,7 +116,14 @@ code/
   make_corrected_figures.py
   fig_style.py
   validate_public_package.py
+  update_public_manifest.py
+  ait_controlled_benchmark/
+    README.md
+    src/
+    tests/
 data/processed/
+  README.md
+data/ait_controlled_benchmark/
   README.md
 results/
   current_host_locked_reproduction.json
@@ -114,6 +145,14 @@ results/
   topk_tie_audit.json
   onehot_xgboost_sensitivity_results.json
   onehot_xgboost_sensitivity_metrics.csv
+  ait_controlled_benchmark/
+    RESULT_SUMMARY.md
+    reference_feasibility.csv
+    baseline_metrics.csv
+    baseline_bootstrap_ci.csv
+    factor_seed_summary.csv
+    reuse_x_window_summary.csv
+    validation/
   PUBLIC_MANIFEST.json
 CORRECTION_NOTICE.md
 TRACEABILITY.md
@@ -212,6 +251,12 @@ The archived reviewer-sensitivity precision-recall curve is not distributed.
 Its optional figure is generated only when an authorized aggregate curve is
 passed with `--sensitivity-pr`.
 
+Reproduce the AIT controlled benchmark in a separate scratch directory using
+the official downloads, checksums, layout, and commands documented in
+[`code/ait_controlled_benchmark/README.md`](code/ait_controlled_benchmark/README.md).
+The raw archives are not required to inspect the curated aggregate results and
+are deliberately excluded from this repository.
+
 Validate the curated package before release:
 
 ```powershell
@@ -227,6 +272,12 @@ addresses, hostnames, usernames, session identifiers, session hashes, group
 hashes, absolute timestamps, row-level labels, predictions, category values,
 category-order fingerprints, and sensitive deployment details.
 
+The public AIT source archives are also not mirrored because they total about
+370 MB. Their official Zenodo record links, publisher MD5 values, and locally
+verified SHA-256 values are listed in
+[`data/ait_controlled_benchmark/README.md`](data/ait_controlled_benchmark/README.md).
+Only aggregate benchmark outputs and validation reports are committed.
+
 Input SHA-256 values are retained so an authorized same-data reproduction can
 confirm file identity without publishing the files themselves. The retained
 event and entity evidence consists only of privacy-screened counts,
@@ -236,3 +287,5 @@ concentration measures, overlap fractions, and metrics.
 
 Citation metadata are in [CITATION.cff](CITATION.cff). Code and curated aggregate
 artifacts are provided under the [MIT License](LICENSE).
+
+<!-- Date/time: 2026-08-10 04:03 +03:00 | Tool: Codex | Model: GPT-5 | Operation ID: fw3-comcom-ait-integration-public-repo-20260810 -->

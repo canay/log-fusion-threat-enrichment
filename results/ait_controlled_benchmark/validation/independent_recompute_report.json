@@ -1,0 +1,28 @@
+{
+  "conditions": 226,
+  "deterministic_artifact_hashes_checked": 8,
+  "failure_count": 0,
+  "failures": [],
+  "interaction_cells": 40,
+  "macro_metric_rows": 904,
+  "methods": [
+    "identifier_only",
+    "identifier_time_tuple_audit",
+    "identifier_window",
+    "time_tuple_only"
+  ],
+  "metric_formula_rows_recomputed": 8136,
+  "pooled_metric_rows": 904,
+  "scenario_metric_rows": 7232,
+  "scenarios": [
+    "fox",
+    "harrison",
+    "russellmitchell",
+    "santos",
+    "shaw",
+    "wardbeck",
+    "wheeler",
+    "wilson"
+  ],
+  "status": "PASS"
+}

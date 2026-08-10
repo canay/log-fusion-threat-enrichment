@@ -1,0 +1,51 @@
+{
+  "comparison_type": "byte-level SHA-256 equality after independent full recomputation",
+  "comparisons": {
+    "baseline_bootstrap_ci.csv": {
+      "equal": true,
+      "first_sha256": "80a3fad63e2203fd01230351fc9138fd5267a9c20e86601a72039c68d4f066d9",
+      "rerun_sha256": "80a3fad63e2203fd01230351fc9138fd5267a9c20e86601a72039c68d4f066d9"
+    },
+    "baseline_metrics.csv": {
+      "equal": true,
+      "first_sha256": "28805b226e88184e07b8aa020f3128064c08fdd28bcbbdd957fcd1e9b9f7e0b0",
+      "rerun_sha256": "28805b226e88184e07b8aa020f3128064c08fdd28bcbbdd957fcd1e9b9f7e0b0"
+    },
+    "condition_macro_metrics.csv": {
+      "equal": true,
+      "first_sha256": "a216d2129d917b10e29b33346fc80ded78e5266e515e567fcc6b9c311b6c9f66",
+      "rerun_sha256": "a216d2129d917b10e29b33346fc80ded78e5266e515e567fcc6b9c311b6c9f66"
+    },
+    "condition_pooled_metrics.csv": {
+      "equal": true,
+      "first_sha256": "98cbccd5bf7b238f32efb7b26d09c3173d826f20d50a3a84ced716a7282faa68",
+      "rerun_sha256": "98cbccd5bf7b238f32efb7b26d09c3173d826f20d50a3a84ced716a7282faa68"
+    },
+    "condition_realizations.csv": {
+      "equal": true,
+      "first_sha256": "eee9fb1d24cd3fc7a24c05dca5e987fb24d876ae3f804bacffe0b283dc82c898",
+      "rerun_sha256": "eee9fb1d24cd3fc7a24c05dca5e987fb24d876ae3f804bacffe0b283dc82c898"
+    },
+    "condition_scenario_metrics.csv": {
+      "equal": true,
+      "first_sha256": "e9246d201be088717eaf398324c104e6cdf4e3477ca058a01ac7ebbb20745939",
+      "rerun_sha256": "e9246d201be088717eaf398324c104e6cdf4e3477ca058a01ac7ebbb20745939"
+    },
+    "deterministic_core.json": {
+      "equal": true,
+      "first_sha256": "4f30ee33920ac57eb35e9b72c229ea03246b952a8f2dca15a9b677c6b3dd8293",
+      "rerun_sha256": "4f30ee33920ac57eb35e9b72c229ea03246b952a8f2dca15a9b677c6b3dd8293"
+    },
+    "factor_seed_summary.csv": {
+      "equal": true,
+      "first_sha256": "cbf3ce1dfba59efa7964d98f0165befea873139b9efa53097ac530d7f63b15ef",
+      "rerun_sha256": "cbf3ce1dfba59efa7964d98f0165befea873139b9efa53097ac530d7f63b15ef"
+    },
+    "reuse_x_window_summary.csv": {
+      "equal": true,
+      "first_sha256": "f2b341a401253efa1e45e11edc8659a9c25680d33a2be15962b37df34084689d",
+      "rerun_sha256": "f2b341a401253efa1e45e11edc8659a9c25680d33a2be15962b37df34084689d"
+    }
+  },
+  "status": "PASS"
+}

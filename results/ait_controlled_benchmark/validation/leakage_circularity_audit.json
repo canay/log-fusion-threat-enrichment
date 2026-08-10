@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "attack_phase_labels_not_used_for_identity": true,
+    "bulk_extraction_not_performed": true,
+    "download_set_authorized": true,
+    "network_under_400m": true,
+    "reverse_direction_not_reference": true,
+    "route_a_unique_exact_only": true,
+    "runner_does_not_open_labels_csv": true,
+    "verified_suricata_eve_only": true,
+    "wazuh_aminer_not_threat_input": true
+  },
+  "downloaded_names_seen_in_manifest": [
+    "ait_ads.zip",
+    "fox_netflows.zip",
+    "harrison_netflows.zip",
+    "labels.csv",
+    "russellmitchell_netflows.zip",
+    "santos_netflows.zip",
+    "shaw_netflows.zip",
+    "wardbeck_netflows.zip",
+    "wheeler_netflows.zip",
+    "wilson_netflows.zip"
+  ],
+  "forbidden_claims": [
+    "independent operational validation",
+    "independent ground-truth validation of time/tuple linkage",
+    "pooled prevalence or pooled performance with the private firewall domain"
+  ],
+  "ground_truth_circularity_assessment": "DECLARED LIMITATION: Route A reference pairs are selected by directed exact protocol/5-tuple and alert-time-in-flow. Consequently, time_tuple_only and identifier_time_tuple_audit reuse reference-construction fields and are not independent estimates of general linkage accuracy. Their results are valid only as controlled perturbation/rejection behavior on the resolved unique set. Identifier perturbation comparisons remain controlled, not operational validation.",
+  "label_leakage_assessment": "PASS: attack-phase and NDS label fields were not used to define linkage identity, perturbations, predictors, or metrics.",
+  "permitted_claim": "Externally sourced controlled/testbed benchmark of linkage behavior under predeclared identifier, export-window, time, and multiplicity perturbations.",
+  "proxy_assessment": "The synthetic session identifier is generated only after the unique reference pair is fixed. It is a controlled identity channel, not an attack-label proxy.",
+  "status": "PASS_WITH_DECLARED_LIMITATION"
+}
