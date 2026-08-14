@@ -70,7 +70,7 @@ private-firewall study.
 | Quantity | Value |
 |---|---:|
 | Eligible Suricata alerts / testbed scenarios | 306,635 / 8 |
-| Unique exact reference pairs | 133,248 (43.45%) |
+| Unique exact reference pairs | 133,248 (43.46%) |
 | Ambiguous / zero-candidate alerts | 41,274 / 132,113 |
 | 25% reuse, identifier-only precision / F1 | 0.6951 / 0.8201 |
 | 25% reuse, identifier-only false-link rate | 0.3049 |

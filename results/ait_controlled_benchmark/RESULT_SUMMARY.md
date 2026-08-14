@@ -2,7 +2,7 @@
 
 Eight AIT testbed scenarios yielded 306,635 eligible Suricata alerts and
 133,248 unique directed protocol/5-tuple/time-contained reference pairs
-(43.45% unique-reference coverage). Ambiguous and zero-candidate alerts were
+(43.46% unique-reference coverage). Ambiguous and zero-candidate alerts were
 excluded fail-closed rather than forced into the reference set.
 
 ## Selected pooled results
