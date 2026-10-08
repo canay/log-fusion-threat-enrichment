@@ -1,7 +1,11 @@
-# The Identifier Echo: Auditing Firewall Telemetry Linkage under Reuse and Export-Window Asymmetry
+# Silent Mixed-Record Linkage in Network Security Telemetry: Packet-Truth Evaluation of Flow and Alert Correlation Under Observability Contracts
 
-Aggregate audit package for the manuscript **“The Identifier Echo: Auditing
-Firewall Telemetry Linkage under Reuse and Export-Window Asymmetry.”**
+Aggregate audit package for the manuscript **“Silent Mixed-Record Linkage in
+Network Security Telemetry: Packet-Truth Evaluation of Flow and Alert
+Correlation Under Observability Contracts.”** The repository currently carries
+the enterprise-firewall audit and the public-testbed (AIT) stress test; the
+constructed observability-contract benchmark will be archived here before
+publication.
 
 This repository represents the corrected same-session study. It does not retain
 the predecessor cross-window numeric-identifier task as current evidence. See

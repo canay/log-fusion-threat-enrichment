@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this aggregate audit package, please cite the associated manuscript."
-title: "The Identifier Echo: Auditing Firewall Telemetry Linkage under Reuse and Export-Window Asymmetry"
+title: "Silent Mixed-Record Linkage in Network Security Telemetry: Packet-Truth Evaluation of Flow and Alert Correlation Under Observability Contracts"
 type: software
 authors:
   - family-names: "Canay"

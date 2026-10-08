@@ -132,8 +132,9 @@ def main() -> int:
 
     citation_text = (root / "CITATION.cff").read_text(encoding="utf-8")
     expected_citation_title = (
-        'title: "The Identifier Echo: Auditing Firewall Telemetry Linkage '
-        'under Reuse and Export-Window Asymmetry"'
+        'title: "Silent Mixed-Record Linkage in Network Security Telemetry: '
+        'Packet-Truth Evaluation of Flow and Alert Correlation Under '
+        'Observability Contracts"'
     )
     if expected_citation_title not in citation_text:
         errors.append("CITATION.cff title is not aligned with the manuscript")

@@ -41,8 +41,8 @@
     },
     {
       "path": "CITATION.cff",
-      "sha256": "563ef102e9782c3465629db4ee5faa009f17496eefc55ddd86b3b7b0b4c05d91",
-      "bytes": 634
+      "sha256": "892d1885c3409d525d1716c10069237f37cbb4c43bbdf9d85569a2d8390acb0d",
+      "bytes": 680
     },
     {
       "path": "CORRECTION_NOTICE.md",
@@ -56,8 +56,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "5d132eb8ec0048c5374e3e4861a00426006247ecfe6d0ac16cea64a00981f905",
-      "bytes": 11511
+      "sha256": "ddd547650901db5bf5bc2778e0ec26c7432482b920cd4713a52f20710b1f1f09",
+      "bytes": 11799
     },
     {
       "path": "TRACEABILITY.md",
@@ -161,8 +161,8 @@
     },
     {
       "path": "code/validate_public_package.py",
-      "sha256": "1dd2fe76ee0fa78fab417c4c6c0914b70dac9fe518c6fd03bc603d73fa9cd927",
-      "bytes": 30164
+      "sha256": "a8ac7ca615b2a9412f54b6a3510ac9fb2147c1a98f8e260a1a4df5c52b5cae2d",
+      "bytes": 30221
     },
     {
       "path": "data/ait_controlled_benchmark/README.md",
