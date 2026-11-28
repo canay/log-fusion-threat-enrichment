@@ -1,0 +1,4902 @@
+{
+ "frozen_psv": [
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "351EBA44E54AF370F4838290BB883204969ACEDB0B95271ABF3F6BC01B685F99"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "C45830C82EC1C540565E5D241CE6D9A8CA1E8E465A5D402ACE3E906366731ED3"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260901/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "2E5911A989C24E9748794D067288C82AEB49B08EA65B99559D88BF76BE59F3CB"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260901/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "73DC5505A1E6F9134F12756B826C1840B18A011BD9B1B0C1187C2FF71AD831F5"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260901/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "6B27A038E2C41819D4B42343A6D0605E737781C535949471277FEC29E27F12BE"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260901/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "623547905AE6A96E7F42038692705975F18E178EFBF6FCEEB6BE2D574D79FC2C"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260901/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "696B7AC8C0D7A742A38379E01A38A0DBD7839941D73D90D0D900886065A1312D"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260901/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "13DDCFD6755534D072383B6AB449F80D33039C1F528D7E5BB5343926FABF2123"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260901/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "B1CC43CE04D7111EE350281C68E86DE9C0B3F761511ACFC204FE345B807ACA75"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260901/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "4E9A49AC4C2989197C201270BBAE347A5EF1E2EFBE75149BF3142AF0041DD9D4"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "2626B0F13F81C6B783364C2D60C80D8A6D7D5ACAC8851773CC91943C274325C2"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "6C77779270A28E62922A61560CDC9A7E8CFEE7240D4541F49B978ED095A4AA57"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "FA6C579BC3A51D1E1BACA790FFCD8DA2399C55399C009A56A0A5F366DC655BFA"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "40E014F0B7AF3AD8CA63D57DC7F082202E904DC6D10CF4E90B0BCA1092DEE55E"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "52B2A0E4959CA203DC5F669A0CA4E79CFC05929C2FB1DB8E897730C4F34B5FD7"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "0A447F0E09E6F5FCA0745FBD53B01668B0A1CC44A50ABC7CE042376EB7718341"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260901/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "E91D206A77DEC207AA44FA9B8E46BE9B44288376B325138003AA1D8C1E15275B"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260901/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "D97BCB43E2849023958F5EF263DAA7322252255EC7D97422E19B4336D9F24185"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "B67B7682F2F445434C697FFAF22540BCB652596B7FECD55C2D5B70FD56852116"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "C615C6B83EE4529DAB2FC3494540D40C9DF57F35A284BEE8DBF98A839E92D2D0"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260901/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "26B6C06DD8E4D56D331DA844F79D81AF8B9DC7BD1E5FCA954ADCEA9D2BF2B479"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260901/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "72EE14D2438588F877A2EEE6C13C1F278C491926E6EDCF5E543754744710E37D"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260901,
+   "sha256": "EB88DD595C0B5E960DD119C31382481B56362B716D95DA3D9AE938ABEACB0320"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260901/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260901,
+   "sha256": "282FABF9CA25EAF65B0268256648F3DACFDE8DB581C0F51BE9144E27BD7FD714"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "5863EAEBF627F1A0EB2ED48373BB66A816A8FEA3CE305BB61D9FCD7DB706906A"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "93CDCAA387C95F14AE85FA8ADA0C4D3953E2D43D2B002346AB048ECCD937977A"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260902/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "DC82018673BEC916F1BFE9131FA2225C19D3E94360E8D650F43CF98ECF9632A5"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260902/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "0776CCD3DF2BFA52AA2151B943AD3FAC641BA3BC3F284FC8152527744E939273"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260902/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "94CD5E25BBCA925D7E53BE0BC1FDD14D612D718C857B74634A80FDC0ACA1BC31"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260902/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "C53D78A8495DC8ED762D61C7D9B8A0B471A18E42B43A3FABFAA4C16624DC0E9A"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260902/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "2B780D0A5A4A75CEA14F3114194BBA2FDC8485F7A1DF350224CD819E99603017"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260902/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "A57BD28045F5F93E132F88A9C85C3C9865970AB8B7E95AFAD3FE6E015B1DDFB3"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260902/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "C796BEBCBCE624812F7D3D4EAE4A36F3A93FA2222641F5F70E50CA4C7B35DAF1"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260902/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "C3D58CAB088F7A7D8BFF299328F083AC9D694B72343598A032450E703879E09B"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "78B09721795F1760E1C0B3F2EFB73AA93DF3AD15A7E1B5BCD74100CFD2FF4190"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "FA4D1225870CE7DD56A4990ABB69FA5AD377AEBA26FAAFB76F43C8AC8C48FE52"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "9180DEB9B1B7B348E06F139928EC3C8BF1E776288EFBD9F68394DEA3A346CFD9"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "E1B076AFB65B899C72F096714ADB00E3249AEB25ED34698E4EDA917A998320A1"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "B222E0F542B343CD2AF63D743B710B3E8FE62C90081FCBB5BE6F9FBDD0ABA34B"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "A4B6D4E3AB9087712F639342479446DA2D7EAD5A9589267E3D373374B3329624"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260902/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "B039FF39A8224EBF0F8FF38F9AEFBC741105451FBEC589017CCE298EDAE66AE9"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260902/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "C32640F854D7C12B40CC617945987E53EB0B9560AF80F4F1BE8F3A25FEADB581"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "7FBC1519759F94313072D78B41B1E527A36A2F5207AB0A2B30DC951DD602AAA1"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "8F43D37CB75B151BB70CC4B6371535F18FA20F76244087547710681F3BDDFE01"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260902/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "A53B664BFFA2785679EA5A76750EAE4BE5012FCD432C1D6A2CDB2DE271660200"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260902/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "36E876655CEF48250ADA8B09960F56644592852ECE339038CE52C7C78B35DE89"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260902,
+   "sha256": "B1627EFE3EFCAAEC6E51A2405DC439831568E1C2FADCEA6BFDAEC889C2015E90"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260902/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260902,
+   "sha256": "BBA7768ED9ADF7A56B5E8110302294E67DC492E4FBB0B217367305A528773746"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "727E6BBF8D6F9BE3CB5A7ABE6701BDB670595832C21EA373CB7BAAE902DEB506"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "33E9B53A58CE9A3BF399008A96ED7D57474E51263E961713161B9D3883D00DA0"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260903/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "9A0F68688AB98E596DB0AEFA72B69E08D2F308EB20CC32000C961E7F0E4BEB4F"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260903/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "B264C1C34571C5BC6A066D246081046C4C0068DE558DC513993E9483B0FECF8F"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260903/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "FE970381A9E5C23BDF92A3140A6F7C8E9A0AD5024DB6E1FC96433DE240CA3BC4"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260903/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "B9F6ED399B6218EB2852451941A622D43C19A9CF389DA83BAC649FFF251E5744"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260903/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "8B6E37F9ADA861EB039FE312E60A2D29CC15D8B17EF29204A36D97B7A492D7E3"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260903/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "E5AD3CDAF93AB7D7C85CA0D3444330D92DEED91A3F615C4E5C74CA91472C441B"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260903/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "6A5F5EA111CE22A27F60583ECD2867F0E0FD5FA05AFD85A2033C6DF3A11DE0E3"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260903/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "2677C849C68DBA26E290CAF2A009A378284696F8882592D81621A3DEAAFA906D"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "B89C8752DBE7F6E22C8B73B9DEF48E193B7DB3A113771921229A75DA370066B5"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "295F359758B87A596B7545B475ABAD85A96AD05ADF8C87C4227DF41DF895CF6C"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "45093AA7AF3B56CC7FE1281DCD857E998337BE64EF83FB44F76F61B9D40080FA"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "F1410C9CE14E94FAE75635B4D77D6DD7EC7164DFD5B63937D85EC8279ECA3EF4"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "18D07E576F0C93A726CA73CB5908AAC07C2CA776D96F2794161B4183029B93A3"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "F16602408C55A081D8DE4A957B4C21CB4C64F43467415728F0591DA3CAFBDE2B"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260903/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "F73C932AC0181D6922C4A2BCEA330D1153F10EC7D68C80269740427898628D1B"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260903/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "5B92CFE8B3E8C7310400F9F66DE13BC191D4DD6A4F0B49DB3B3737AD82606E9B"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "BDBA3324ABCCBF2622670954242ABB320E7A50F44429B883FADF51F163BDB765"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "D92BD9D8B36A8C4C88100BAED1A95E3045297EC0F2000EE43742A85B47FE8268"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260903/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "3C05A70B1495AE6C37D7AC207F480D830D54D527DA0F580149F555814F449DA2"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260903/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "FFE2A88E5AF49528BAB3D4EE903EB3A5FF128F5B11103832E7657D2D791B0F81"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260903,
+   "sha256": "A4854FBCE0B26C3EC14B21ADBBADFF96DF71E37ADACD557D67B543784E7A2D9D"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260903/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260903,
+   "sha256": "BEB604FC971F4BEE93E7FD97E7964DA7858D4EC01A787EB68FA5F1F6CDEACB0F"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "646502520470F2DD689C9F1DCBCDB668A4A1D399AA7375747C187919AD77C0B1"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "3160E9A800A8264A3F31F4AB6448B37D0C0684BD5C63C15B133B8F1522FFF129"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260904/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "80112D0D0888360267A375D13CC5CAD3879785CD6E2F4240C5906D0369B5D398"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260904/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "B44B7C00771CAF3064AC09D20DB73A53FB9BC2B0A6ABFCBE48E90D480CEE06C2"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260904/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "2B569CF26C9D07103DB9284AC23B6781E84479D941E928EA92ED91BE9DA2BF9E"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260904/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "A4E3ECA767BAB3FCB9547AB6A8B8978DB9B924CD4F7D917141207A279E414E54"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260904/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "07C042B5F72351A231258A2E45B11FE11F42FFCB87B649D7E50B1A0A6730615F"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260904/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "A9BECE1D11303234383E574CD0DDFDF03B8FA93EBB4F714C32FBCCC15BF8BEC4"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260904/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "0DD17C4BFC9426727CD191CE303E5DD9BACEDA2302356B4DC65762C5DC1B8518"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260904/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "F487DF29018A32A23942E4D71927604040C3055598B32D2EA3802AC2B88D381C"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "22FDC239A2CAAD8954615FA43098E463F2BB38B80D9D58512314384403B0B8B4"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "63C6C4A4162AF45A5567F8B049338A36493121780C80643674E2480EF33346FC"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "D079EDB515AB698D007EEE84DB72820782CF6A09B738B089FFCB10422FAA8B08"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "0B6FF75866EBE7A777BC25D8292077063283081D133FDA8BC4CC1C4426304FA2"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "A961CF44A2B03959CCC74E666DC027157A0AAB254E73045BC8A07F9A8F3F7EF5"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "8E29CFE937FAEA8630549229D808F3FA33945F6184FA10528A45EFBE01A4155F"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260904/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "CF12239205806362AF7B9B5ACBF97D70D7BC843C2244155C9FBE15C02892F7DC"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260904/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "DBB4DE05A2F59D9A5E4499258B22B0051BCB8434FDBB71CC4F7E64D4A17924C9"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "1ED450EECD94AA642195EC611F1DF989BD27176053D03E0A8A24D89B6D3B5634"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "A39C39CCD9BEE00CF845A578810C1F7287578680894987FBFA6C71F568F002D1"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260904/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "51F7D3A9FD41EB8D652F32C5CE9AF07B9B3A97B4887628483AECACF0EDD961DE"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260904/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "A006FB00E0B9F60C61D0BFE05200DDCD3A1BFDC0676B0417A52B10B64B865A13"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260904,
+   "sha256": "0B9CAA0511E8B456B3E69FA3BADEE8789316A874D76B4DFA2CCECCF62AF3ACCC"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260904/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260904,
+   "sha256": "57254B665E5B217C19DFE2A0D41738BEB20DE19D57EC031199ECE7FD97F65CF7"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "EAC30FD59C2232C4C0463DF61863E0F5C96FBCA19586868FBB9A989CCB209C1E"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "DE81C679119DB3F6C32FE8628397EB2C5BBA73385A8F4D95E78ED3DBC7A6880A"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260905/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "460B86A162590F205016FAD9D59417A292F39138DBC682265160025F7FAFD300"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260905/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "25D0D6914D597981F6C8677AFC672FD4F719C267401D3BF73475C0A07264BCC3"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260905/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "BCEDDE716D62A3D6F3E7BDA89E4D30D3D10FD7AC0EBFFDFF3952D681119C98C0"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260905/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "66218B38181E1D4B1FA0561153804D672361F6BFFE49E7563A54E414FE1A896F"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260905/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "D67EAB6ECD81178CFC590A9F2E3957FA8222DDF2A36A2E982A6A7980366C7035"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260905/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "D43EA0A8FB08A3F8DD56415FD348197CD13CD4BEB7A519C02ABD713E9EC88C1D"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260905/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "620B13F7296F7C82C0A5E81AE2D4AC2CDC28EF1F6E4548CF9A1CC24CFF47209F"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260905/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "5BEB2B225C00753DCF04F3235660D6681E2035D73687D2FE9385CD26CAEEAE71"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "68374FE356765910E553A7A071D6CC48EA2104352E410BB9BFF739F7DF494BE6"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "FD783C21B7FC8C304FFC80F19641DEC52978C60BFDE11165F7563F9F8987D74E"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "65220BF0764B29F35512C72A11A1EE63D836263BC4BE70FE02863300C454363F"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "9B1D32C2ACCBED67B442F744DD39EDB636435DDFB82EBD5A70FFD6D9A6DFED13"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "DDAFFFDB2BBBFE87D28C849B731210EA545F558EAB2B1B7A3781168E45C809FF"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "52FF7D843C193F1A037BD5C4C69B72735B73F7705228ACB4823A9AC3701A955E"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260905/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "303C5627CD632E6A2E7C69AB760DEFEA375D309BEA1AD06E711A9EFF6074DE2A"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260905/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "560BC2019B9BF01C7D0391688291CA4142BE15773304315772B969D250145FC8"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "7B9289F6449DCE178AC5BF3982D0CC215070654EBA5143EF4AE523AE5D624FCA"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "77C48D4551D8B32A5ED7317A53CCD5815979EE68ECB6B29B487A005B504F08D9"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260905/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "9AA33DE580033B5A0252F741E7F7E050653AC21A3B34BE97262707CE917AAEC6"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260905/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "52BF2EC595621AD8D94EFDC873F826EC7B9318CFA2FFC4831D9D8D749B91E70A"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260905,
+   "sha256": "AE3971685989B31FCB93F843D3761008C4E347C03891B8CEFB61DE4EA28776FF"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260905/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260905,
+   "sha256": "E55EA0E0DF2037F912F8FBEF5E82CD15F716D50AE24267D966A9E0B0398417B5"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "19EFACB13830B944D7C66227866425BB92EA42B50FE3A4226ACADEBE00DD46C6"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "81202EF3FA77ED4C0DF59615C766F9C933317013B6E74968754C61879DE482F2"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260906/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "3C1F79CE504C7E65F754EBACD89F535280ED8F593E9CE135F58CFE89E4501E5C"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260906/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "CD1D91B6074D35E9BC0D7D24BB3E18CF2F4EB0203D3AB3CC3D10E0673B50123A"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260906/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "FC8757221F173BDCED0477C02F7004DECC0C61A57F4CF5EEF393BA5DEA2BEA0F"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260906/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "110E6884970A81D84EDFBEB21D21E651CB65E76641C1037FFD918921364BD871"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260906/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "D8CC8CE5D0D9B49C57ED6B31EEE120B8B78DF17B7824C578297FDFDF2E2E0FD7"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260906/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "D6CB419328F82714E8A4DA5AA8AB09D3D6F8F324F6707835364D3C59CF65E343"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260906/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "BC1CC5C8974AA971DB92DB4790A0F1C6A419B0A1FBAFD25FD83B375FEC1190D1"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260906/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "9F06478D97DA37119E6E5304A33300C7C60EE51BB06F9B8F8DF6526A7D1EAA17"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "65622C60B76A6CE2DBCEED2F6EFE6F836E3005C5BAEF99C107785A1B1E6E4259"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "BE6F3A7E764749E93FDB7E7338891871187C26AF96BB271852B098DBDA827982"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "A3C578C4459B64930C03552AAB6B47BE8107BFB84EA2D9548AA8173AEEE59EBB"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "2523123F507ED8C0F3B829F93DB3A44226BA7F38B4D1507EB3D0F7884096A362"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "55D73AF962B678D92E771EC388F3277F2276DA214CB180432E50D6E749078215"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "FED1AFED19E6C68B0B11148854258335D6F4A7DB563E9F4FFE653F03ECB51C18"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260906/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "EC957910936F394523B3C50A456F10C30D7F508A968FDB47869819355BECDF6E"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260906/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "C8300DA565146FB1C297B97D1AED31EAE80AE1D25E1308C63E139AFEE5B33D63"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "FCF31D1A079A641ECBD9099674BEE8FD30E14A7D22667E13079EDD59053F7594"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "BA4C1D64CC216C2182D93793A3618E4A050A16E9813835DA33A59A593D104E0B"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260906/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "768C7DA9398F078B036A54220AE0AA0271F20BD89FC3B53EDF3049451027566A"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260906/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "22D5C943DA8EF1F906890355FB18C3B38E7D1165F9B651468F0736E1409A3143"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260906,
+   "sha256": "BE245EA103A7673391F9D24D35A076E4EAC13B906CB51DE28284332DE9B48414"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260906/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260906,
+   "sha256": "3E591712D6EFD0437F9E63B23C80B6E224585B46A6029B9A3F40A1DA771242E8"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "63BF2392F0E03B2EA63AB9377721094020D684EF18385DDB0937E7C3B624FA97"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "CA8A50C0CCF719B67364E350B6DB695C1D2621CA4FD88EB9F669A8BF44AE6F3D"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260907/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "8F806155754C22D86D9AD1FDBB1F7481060390A5EBEA71F94A6A76FDEBBCDACC"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260907/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "11DD9FFC067BED2F0483725F5690083FB8CF0EF017631DCB61A4C68033E029B6"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260907/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "77AFE3C8479047109DA2E37B362F3D420CC787E0F44701A845155B5C7EB0A9F2"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260907/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "F8F9A4CEE87BDA30A2FD7F9AA90DE08D9CF3610B3AB0DC67AB0CAC74962EA7C1"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260907/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "4CEEE4559B2618C0C015C1BD222B0AF154C66F82562B54EA4A0D5277464A2ABF"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260907/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "26E109B629739EF19B393226C22DBCFF2A20C2B4C153CB2C44A6C5AD88599261"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260907/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "680A782B04D933FF095641B77F7CAA83E480A9DA2D70B88A958E6F4B30E28B83"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260907/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "38606B4EA416E04F26F8257A1B22486BC87226A1AA1DD5A88ED78042314A080B"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "AA56FF547526FE06B5D38F11AE2B44250738707392284DA7C9D2ABB6BFA3003D"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "F2424FD97B8EEB67798ABA2C3FA6824FAED861D949579D48C72E4D0A325EC65C"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "3A1EE3C809928AE2EF9B159224AA3705E10BA8FCAA0424A83496416165463BEE"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "C6829476E805F8D9790C3FEB9ED2287E1A8CA1416EA030F61F1FB6CBD51DA025"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "67A1BD4F0588EF914D765E85D643B81A70D798DF934130E95F5762B54314DAB4"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "CDF73DD53DFB0A5E043B0AC837BB2414F5612639A3E59CAACA0E4D4FBEED6DDA"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260907/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "0EC8705A10727C57984ABD417250B9D7FA7988540E0C02450C225BFBD80C9B0E"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260907/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "F2D36BFA50D13AD10F2636691A497E8518E6A301A99E0E39A3BB4DF85BAA5461"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "68BE4456F287987DF4F6B524FFA49A0A5723A4A5ABEF877A75206D1FC1A50BA0"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "E7C39D9039BB3A5A60B3AA0DFCF985E0B6CEBBD5660CD316160BA97D07B3BD9A"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260907/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "6E0AB575CE204B871C05BCE7945FAFF74E1DF9E665DFAF4E8F78BDE04D372FFD"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260907/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "486E635A249943DCB00C1F7E1BCC4529CDBBBCB031947175F18B8B1B8D900F76"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260907,
+   "sha256": "253924457F7C2732C1AE8E593D5DD3A29D6463A763E49CCE6116CA11BD435D56"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260907/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260907,
+   "sha256": "E128E92404CE0D18988D8EB23C171F8168BBD9AF3E1CBE6C71CBFA5D8A62EA04"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "6331D8664077DC08DB0F5EF175C1B379BB78FC168CE70E7DDB44D085DBE1E777"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "EE1FCC22AE5E741C5AA8ABB8929578444A1CD6F0559DF17F3CB063E0A2250E38"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260908/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "3E42EDAEBDD467806A855E295A0202091D1B4C7AA93F7C296B916FFEF8998195"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260908/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "6CC0C84C07478F17ED71B0F69BD57B11DCE9D96B3D3BFDE4B18D3D6CD7DDC860"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260908/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "2169E343C034B667A3DA4FD102924F955AECCC706478457A04C1D90BA37757DF"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260908/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "3B750833EABF9E440D2FD3665BF6FC8F05B37DE20D932BC09542309B1BF5BBD0"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260908/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "6F7BB33BB85683582CCAF1E4A9EE462108F59110077C94C0E9CCE566100FF0C2"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260908/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "F91CB09B9BC273D884688E53AA96C8C61E2440408E54ECE066766CC2DCE74219"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260908/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "E1A2AD29039E9455948274D444CB5788D8C075C4794AB235015A74C7E9826760"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260908/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "7E35418350853CA1D08294256811BB92FE4C5C18EAC6B52A75277777BAEA2166"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "3956D49CCFF3BD0B344AAE7ADAF718CBAC7E5EF20BC9A6FD7CBB0D90FFCF851B"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "220FA482BDB5EE85CB2C1AC6DF8F8AA2A7B94C5D3284A2C8A7B09A860B6023C7"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "A18C58DBA051D362D4FDC2BCD5B4B183AA16B37706585785007A6BA0AE0C3DC6"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "A0FB0F9B13EBBA7912CDDD4BD613CF2DA39085DAD3DD55E9D639EDFE9B543BCD"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "EC3DA0A6AE091863A9BA0E08BE3C4BE2FBA09C5251CA6D70007F8A11ABE4F6A5"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "497C4AE950C6EB29AE90416D222FC311F0A033B92D520AB427DB6E428ECE5060"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260908/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "206AB909ED2C3CE2625A359260B11D27E97744036316B07CFC52D1453A741692"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260908/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "4DEF106748A0D81EA2948215282D83A2337016823A11EC4420877EBA4075A50F"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "4858EEADC17F007E8C191FBB64EF6E8AB20F098705811A1B6C4270BD53032198"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "3A5C368129BA09ACBCB1F2DB1599EE79889C1E5FE084F5F40FE6A42D37FB282B"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260908/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "53A4866925B5751766563FF2108A7C6EA4CA69DB8BB776BAC2DE3912E6D607FD"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260908/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "9F1EA71E53547A75EB465302882E8B6CDCBE2B4E8F8F89EF4FA4ED08C1331E8C"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260908,
+   "sha256": "B0051496BA527A7C900E47A773C8110BDEA5DE3923C82D818CB223CE85666F3A"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260908/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260908,
+   "sha256": "7369DD4F936ED24E44BADABAC69611E27876E0E5E80258940CC75B353DAC235D"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "A5C8A63FEF9F0BB4DAC7B04CEA19A6ADF61EBC9F88A5658A8D01850AC44D6CAE"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "AEBCB7EAE4126A8C99EF8A8679B4FFBAFF2AF3096D9E8FA00D61A5A77005D5D2"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260909/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "6312C4492A776BE2961730B4887E174D0588356C65A82951F73CE8900A2984DD"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260909/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "9CE1FEB85218703F3CAEC9821ECF3FD00F8645433E30497B58E677667AB1EF48"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260909/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "819AB1A03F61A9C100558117A80B6FAF7CB7C94DBF28B255AE6D1159038B100C"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260909/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "CB23516C2AB349CFBA4BDDCC7EF37BB3212AE69E56C33086AF802C56D67C08C7"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260909/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "9E4E97C55D4110A04B1BE6A9BB5ACFF85CC57F9BC78D0A5D2BA499E42FFA01CA"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260909/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "AC2F28D59F750C584460F8465A5943F8F7259A8ADC700037A956BA9B0EAC5A85"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260909/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "F8570B65869415F806D7DB98C96563A99A17D5454B428280A0876287EECD9F59"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260909/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "B418D886AB5641CB458157842619D63132B9791CCA6A30D835A81245A8A37F57"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "AF8C5F6599E28A44568A87BE54278EBCA308DFC9D6AB94454F2111895E033C37"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "2D43C0B0EB0A84099E44C3D16768E04153D6AD08BAE949F3828B15AA2F75324B"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "4A304AF226C0D2C609ADAA76A01E704DC4BE3CCC37FCFB7DB9F372C9B7DEBA3A"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "29A0087331794C2C15168003F689A9F16EFA9A933691704F06BC69FC8E32E155"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "B7D7CA8EE941D02BC39A246EB328655B85D5BA4341BD101DF540E484A5E0B529"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "2694EA78C83571C8C991E590F017BB40FDE9E60CC82C54DBFD817055B04CAFBC"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260909/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "F50ACA9C84C4B3C0E95A63BD171990485B56A1A27509235C2ECA85A8C00006C9"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260909/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "E4245F825EC0B4A7F5A17FBDF2C96B4647950F1AF7A56368BD51FC5DDE7DE1BE"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "302390B9A42894ABE86730FF6C745D5974263662CB89C84F552732DC89AC28CF"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "7DF649A72A1A2D415B7C8D0976649982E20285BD00C5664CDE2FF043E5E3C0AE"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260909/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "6232DF6202AA33890AAA2204FA277BC18C68FA001DA953F002EFFC414B74A7C3"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260909/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "9300E38D28BB77D423FC57E59BA00CE1870EE5FDF83367AA04F566B54C830E04"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260909,
+   "sha256": "8305D2FE850B2D42AC62C821966C5D1D6AAAB203D0FE3FAB0CA91A866112B017"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260909/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260909,
+   "sha256": "C417F59DB82E33A013880179CE330AD90218F6E619813872FA26293D36EA8F96"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "CE0DD4C0D62096DD1AD151476A393BC4FBCDD50E8E42955462709D3486B2BA79"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "2D99D896906313F4353D41626DA3E35C790F41071EF1EA5178B69ED014BF540E"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260910/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "2F0623C92022DA93B4413C6C9F72BECD8FDCC879A0AA4CDF9CA246E4DAA85C2D"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260910/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "1A70CF6504DDD0C6F22D3576B9F4041B7490426E67E9B7F11E56D15DAC340B57"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260910/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "74F3E042A24F1D388368E761F9594AAC71AABD18305067D7A386A6BD79CA0F58"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260910/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "628949E9CD9CA680165EF5902111B2DA02610ED3A6D1B0AEA5C3790252D49E70"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260910/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "B8726977F7766D07DAC81ED437EC86A27E83D3E4C8B5615D5E48D0834F8CD6BF"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260910/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "D114EAE06402C029E55EA733FCB8EEA888145CB1A36FB6307FE0E4DBEED4A2D8"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260910/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "BE0EC3999DBF58C54ABBAE04EE2F39AAB3BBCA69EDA9760724ADE5AAB43E9C92"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260910/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "9839B5E95124A5091E9AF1CB7AAE3DF6F16FAFBB61497FCE0451B3FE3D66B987"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "A9D2F06AA74D2B924A3CED248C52505779FC358434552E03C748FEE9F70F8778"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "4D1DFFF8632849F0EC710B38CFDC88B5DA34A7956EBED3E6CC1BCA2FDBA3FA3F"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "85FFDECF510F0B32B1175877FD5D1554C453D8325615E0CF58F5F598521A0149"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "39E085CAD0C171A8E1D0B47290B189FC5182198AA266CEB5D58DE2058366BDC1"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "55EF6DAF5C66771DEA7D2787306571523F2ABDDB2A1C4D1651F90CD8F7020401"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "2ADF8D8C3C826D6CE129FC6EE1A501D720266E2FFD3AE05B1399C881B52675DD"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260910/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "515FA9636EF025D861F6B3F0F3E6791C1EFB56BDDAAB0D96ECBEB950AEDF4B62"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260910/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "435827558E627C3FAF882ED73F821F869040CC6D35565AC0B198A2EA9AC5D3F4"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "61E66BE4878CB2BAE9904882129E39D796A1C8676DF23F04DE24F56FA91B4DC8"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "61BAF6982D789085E26661A6361C86DA685C11DEC818C4293DF43B82B930ABFA"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260910/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "14712B111379DD16F26328B465228F33678790020CCC4A0C910F739980E5C9C3"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260910/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "B5327F3736C439D2301A1AA8EF7B8608897549F5513EADD4E07377016B88112A"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260910,
+   "sha256": "62482FB60DF46E35135A1533A80C552C90FD6D28E7CDDE2D10D1E78E581B7C13"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260910/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260910,
+   "sha256": "06E0DB94501763D53176FFDA38C562080D7818D8595A54733ABDEFE6A99F8FDA"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "08601E29942105FBBDAF8139873E17E1589A5D9D2FE4AA1A715348FE7927F811"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "7AB29811B7CD883BEC33CF4EE2170C3B302297B13B8A81B35A6BA9941B46778E"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260911/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "12F0BEDCABDC1D47B20B902B41BF7E19A9B3035BB2D9BF76D942663015C8BD2A"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260911/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "E0D952E39DB499F484C295EE22C898679B0B997DFB37E92B9CB1538F7865B4FF"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260911/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "A31C3074BBE056175D998965A81234E43DF932E419BA7FD2F39AAB417293348A"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260911/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "68616638204EC8D6E6D0844D20CAC92BA2A6BF4FD4E45B8F928B11D87EA8964C"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260911/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "87BE6B8ACD2A2545F2C6790CC51E9BB32FDE89B3629999ABACFDAA295D7D0D14"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260911/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "84193DDDBBF860574203B2B172BECE3912C2DEE3A9452D052E81D9BB705FAAA1"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260911/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "6A4533E34BF60F459133FFD1342D6CF25BF45327EB845C81A4EE87BD6C199FD7"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260911/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "83D89A3008938CB266ACAA701D821499A44FFF1483112444DDB6983D8ED82201"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "9417CDCE9D6BA717416FEC9A131CC3598869050F5D5F380A59329C26148CD7CA"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "FE410E7C277AAD1F88F410075650F34B239604A10ACEDA6A870732D73DA3995F"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "B6BF743732402CFF5212ADD29F7AABB5890491EF3CDA5A8C16922CC046E31838"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "AEEE5F673E0308C666F318CF88C09A8C62D7B29EBF12F335D304DE4867866BDE"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "6E7C343DB3FFF5A8CDC2C7D9D2A80C35D96A9A9C2513CA88F4E0F8F2061FE3EB"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "C6404156FB266E839354AE7B7714F226B1E6BCFA1B6BB2D0C52920FFB2441091"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260911/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "DEAAC85A5C8A51EBB5423C1433FD1924859B308F709CE2FAA9278A74F69CF798"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260911/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "ED3F5D7E69D348B08144CD0C49303994FD88187CA150CDF4C78C8B1E5F6CC861"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "0D6D7FCE48149C740016267B81D8D5D326293EA59AA1B70BE2DCD029C3EB4A60"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "A0F0D362CD5E7DFA98ACE94F26DD1E7B8F503557D68D6526FE0314EEA94C7D12"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260911/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "E451225B00022C455FC9ABD25C150A57B42856D02FC2F5275F07C3863E5E134A"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260911/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "7450534EAD80B9074A1AB109CF1DC8F0C25B58816851702294F60D0B8B4F9666"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260911,
+   "sha256": "B2C825D689ADD03168C66FFD2C794ED91962534144143947C43E1D00CF7F2074"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260911/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260911,
+   "sha256": "CB5826153630EB9004AECB51C12A0DCAA9FA6F18CD562BE0341F9A60D99A2B84"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/clock_calibrated/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "69912B87AC1B80CC401556298748F0F5C5D345B927155BF5972CC2EF5245276A"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/clock_calibrated/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "781C5C290887E82D5303BD0D92B66C381824AE684F1B30399572280BFE8F20B9"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260912/clock_understated_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "866FD6EFF908880C13AA863356F64F848996CD486CB2499985CA2A607AEF618C"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260912/clock_understated_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "7D9930D16F4A0B223341FBFE200DE6B79F1C5FF4FD827987B72E6601E77E9721"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260912/combined_stress/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "F90BFE4C6AA1BF2F93390090C53FF73842436B6C8B1E59F4D30459597F4882AB"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260912/combined_stress/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "AEF197601333F6464B1BF7182EABFF2007662BA15D74F141CC7CD4BF1F259835"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260912/export_boundary_displacement/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "94403F751DC7EC36DF1328084C6E0AF20D4762270CCD5B573EBDEB9B264709B3"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 9072,
+   "path": "in/r3run/raw/20260912/export_boundary_displacement/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "552D93AA044CD04408D2180C73E7A7B703469DAE609E1AB370EE20F54229EFCF"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260912/export_window_omission/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "33EB195FD2B1CEA3FC339555715A09AAEE0C85B2B90D6AC84F9EE42273861961"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260912/export_window_omission/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "4901C1FC300C410AEC99AF94519D26D1FF1FE54DBEA5089FDA1690EEF94E7B27"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/nat_false_fresh_collision/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "D5238A0928FD2FF3A3840E035E79A66C939DAB8C86A0531357FC0775A9D34927"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/nat_false_fresh_collision/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "5D75BD9CC5FBEF8E6749CA1DC4485A689AFCF19D02C16489058CB7D6D42158AA"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/nat_fresh/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "4CAC13C76B6976E9DECDEECBB08E0A767963710752E6555798ADF1E48E247300"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/nat_fresh/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "F2529E79F29E977D8F9FF62D9B1F6BA0AEDB289F4C1B388D2C3531A1741D1807"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/nat_known_stale/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "D416C1FBF6BE0EF5FC81D1AE19FF3104BA7F17863E9FCEF82AB6E4E18E0E337F"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/nat_known_stale/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "0FD41AB35FD862825EC4F22CBB340C2E9CA0EEBD114F9CC0D20746EE0DB5DC37"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260912/reuse_gap/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "82A277D2289094E59F55A9CD4C4858BB0CB7DA0887A94921120D7A1663A48AFC"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 6048,
+   "path": "in/r3run/raw/20260912/reuse_gap/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "18801E07BD3100CC46A1FD01D14A680C8C492193B454F22A3AB45640DB085F6A"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/sessionization_tcp_termination_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "89A99F2EC2033F0D88A79ACCC5916412A783DF294468C7FED65379204A1D20D6"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/sessionization_tcp_termination_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "DD32E1CA0B5781045B816E372D7574177F89F0B0783D229FBB8584D20460A1B5"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260912/sessionization_udp_directionality_surface/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "C447F23DBF601DDC7104380603389EDD91D17634785979BC9D398E664E9BFC21"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 10584,
+   "path": "in/r3run/raw/20260912/sessionization_udp_directionality_surface/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "2E1DDE26AEF080DA0803333B773DA474185DA57E18EE8E2D06500E37B36AE9D9"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/unique_control/f1/nfdump_private.psv",
+   "pipeline": "F1",
+   "seed": 20260912,
+   "sha256": "F48E1B6B11D2A489F2581195B551460D41D782587D8C84AEC2BE7B332B0AB599"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 12096,
+   "path": "in/r3run/raw/20260912/unique_control/f2/nfdump_private.psv",
+   "pipeline": "F2",
+   "seed": 20260912,
+   "sha256": "219E368ECD5B2B9ABC0E5846355A756E454F66509E71EA7FCDC265A7B4A18AB8"
+  }
+ ],
+ "pcaps": [
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/clock_calibrated/threat.pcap",
+   "seed": 20260901,
+   "sha256": "EAB6FA65439024F1A5716A659BB5CA6C4DF06BE6B38FD9D796BBB1AC4372F662",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/clock_calibrated/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "4FD4871B8D9EDBB8DB1776AD24E02F50987B461CEE14EDFDA3E3927E0E1FCE35",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/clock_understated_collision/threat.pcap",
+   "seed": 20260901,
+   "sha256": "60F9325ED3B2138F7C6CD2EC8656404139804626A8279634B64864AD4A5F2A63",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/clock_understated_collision/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "51E8FF949B26EB76FD57FFBD23B6CE56A307F669CE45C5A4B9D4CC785E9604D1",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260901/combined_stress/threat.pcap",
+   "seed": 20260901,
+   "sha256": "50405869CC474AED3DD368789EB7BDF3F217E877644EB935B9A57C40E435CA83",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260901/combined_stress/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "C38D747669C5DEF710F99DB27B9F3EA31E7B675FC3E81CFB274394AF64675611",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260901/export_boundary_displacement/threat.pcap",
+   "seed": 20260901,
+   "sha256": "2503B8C514130707FDFF54A5CB6B906A45FFF29775BE901524B8F85E2727CB55",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260901/export_boundary_displacement/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "9B3CB8C0457A4CB4D45A1EDE90DBA1CCD68300BC459007096ACFED9F1267581B",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/export_window_omission/threat.pcap",
+   "seed": 20260901,
+   "sha256": "6A336F141C7290834942A0442A8D12E1E205A7956BC9BFD36CA24722B788EF64",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260901/export_window_omission/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "4F7EA271BF79279467048D783444BEA08330D15425FD7B797B4ECD9A9749CAA1",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260901,
+   "sha256": "797C357C7DBF782AC2ECC3ACD3882D90786065C7111E99757FB88DBAAED9542B",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "33167FFC86D7B1A642C42A9E3C3EC13889909DFBA231CA4CF0986A63C237DF65",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/nat_fresh/threat.pcap",
+   "seed": 20260901,
+   "sha256": "19E9DA7840F82F8D11AED182DE2FFE97419787E364744137B8C4C1F7E57F0932",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/nat_fresh/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "003DF8FEC0A51C3404675F6BB5E9973893876032B50667FC0685FAE41E6BEA83",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/nat_known_stale/threat.pcap",
+   "seed": 20260901,
+   "sha256": "4046D97A1055E49B22CDAC74C9E0F5D673E2DAEF1E747B885A4531C5FC58B7CC",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/nat_known_stale/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "101292EF4A15D4F34AD33BD377A25607CF7A3FC67D2698FC0145445A6A06901B",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/reuse_gap/threat.pcap",
+   "seed": 20260901,
+   "sha256": "71F7BA8E8AB9145FE1277977BC914221DDBBE224012BCBC067F1624871E558F3",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/reuse_gap/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "71F7BA8E8AB9145FE1277977BC914221DDBBE224012BCBC067F1624871E558F3",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260901/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260901,
+   "sha256": "C9DF8FF3DF25B577EBB1B95BACC73955D1E9E4227DAF3A7CC9674049A9396905",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260901/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "C9DF8FF3DF25B577EBB1B95BACC73955D1E9E4227DAF3A7CC9674049A9396905",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260901/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260901,
+   "sha256": "175B5E93271806B12DE8AFF2ACDFF255E3BE1A81CF70B66C61DAA5FB5D74C2AD",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260901/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "175B5E93271806B12DE8AFF2ACDFF255E3BE1A81CF70B66C61DAA5FB5D74C2AD",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/unique_control/threat.pcap",
+   "seed": 20260901,
+   "sha256": "FF4F4F54DC67F748BA998740F30D87D7373B33322795A1F7908740CB8A8F6753",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260901/unique_control/traffic.pcap",
+   "seed": 20260901,
+   "sha256": "FF4F4F54DC67F748BA998740F30D87D7373B33322795A1F7908740CB8A8F6753",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/clock_calibrated/threat.pcap",
+   "seed": 20260902,
+   "sha256": "04AA4CF258DDDCB49CB84A1F87F33945296107C0437022E0F780A840F215FBE5",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/clock_calibrated/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "2FCF495AD118BE7F553723AD76CDD975EA342CEB2792EEB391E9E245EF32A90C",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/clock_understated_collision/threat.pcap",
+   "seed": 20260902,
+   "sha256": "C9DF61A160E8444C096E4266E04A4DE2F26D7D64D80416836E40E14359CB5568",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/clock_understated_collision/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "76291A01CBEAF4DD36DB5E9478BF8238241C8AA5E2F04859C36F18664781B9B3",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260902/combined_stress/threat.pcap",
+   "seed": 20260902,
+   "sha256": "03899324AAF56B1D55F1E4A6BB9C632E242F46C2A82E67772D362DDFFBA38816",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260902/combined_stress/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "17CD6EC90C52EFE624D7D8D65A50BCC5C7A2B9D04802175213E38BFC91997811",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260902/export_boundary_displacement/threat.pcap",
+   "seed": 20260902,
+   "sha256": "D9B958273375E77BC12B325838755CDE2B4161D92B03D70645AD683B48DC43A0",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260902/export_boundary_displacement/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "6E1EBDFE2DC604B7EFA421C6F81A88B3E9F316D7983C58AAA437348F35EDD242",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/export_window_omission/threat.pcap",
+   "seed": 20260902,
+   "sha256": "457B56ABA617CB676D57232AC6C5BB1C7FACF8BAA5982E74CB2B3C6315A14286",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260902/export_window_omission/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "3D95726438CDE7DB46B25CEB106C96EF0CE8B05EDEF096C0D6A411437C724589",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260902,
+   "sha256": "94E2022051AB12022572D7B30C4A4D7D23E3F7FC3E005BFDEB89A322F13A11D4",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "6BC84C31964A8BABAFFFC4E73F787C856C1E74E38A332BB1B566834FACE2FAF5",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/nat_fresh/threat.pcap",
+   "seed": 20260902,
+   "sha256": "947E43E0235BCCD55EB015CE6E5FF1BB279C6350AFDA002B03D9D9BFEF92F0C6",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/nat_fresh/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "A71EF2DB290BA86D038114B241C90B149B0214FABC74253876ADB5BCFB237E9B",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/nat_known_stale/threat.pcap",
+   "seed": 20260902,
+   "sha256": "057A2632875DBD783830B181939FC8D1E40256E86623BAC5C12E6B5AEEE1C2B9",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/nat_known_stale/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "A5E94048B73B12FCACF011AED02827B81B7E7D65F2ADC30C95E4E41C0FE62EA9",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/reuse_gap/threat.pcap",
+   "seed": 20260902,
+   "sha256": "666E480B9DE3A4FF89DB91FA7D89BC181509261A3D6428BF1C1489E47CC6297E",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/reuse_gap/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "666E480B9DE3A4FF89DB91FA7D89BC181509261A3D6428BF1C1489E47CC6297E",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260902/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260902,
+   "sha256": "585AE1E125FEEAA68E523A497F555BF5EA411E056BB9098091C2F7CF5DA0EEC6",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260902/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "585AE1E125FEEAA68E523A497F555BF5EA411E056BB9098091C2F7CF5DA0EEC6",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260902/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260902,
+   "sha256": "C47F96F98B7BD5840C9A82DFB175984D3B365BDDFAE06BE28E7980D2913D3AEE",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260902/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "C47F96F98B7BD5840C9A82DFB175984D3B365BDDFAE06BE28E7980D2913D3AEE",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/unique_control/threat.pcap",
+   "seed": 20260902,
+   "sha256": "37CDEDBC0E481858230B56C17DCD6BA5D928A97D255F27B50583BC29AE09F51A",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260902/unique_control/traffic.pcap",
+   "seed": 20260902,
+   "sha256": "37CDEDBC0E481858230B56C17DCD6BA5D928A97D255F27B50583BC29AE09F51A",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/clock_calibrated/threat.pcap",
+   "seed": 20260903,
+   "sha256": "9E3BAA7D86205544795662B8C0E047A55467BEED62DD21C492F266A9E7A593D6",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/clock_calibrated/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "8C2CE6732D595CA34F8E65F3478F8335D4C3EA3131037B9551A35D4D3A137B40",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/clock_understated_collision/threat.pcap",
+   "seed": 20260903,
+   "sha256": "139997E09791799F3E6E45E816CC065D803CAF6E8BFFC6C100E966284FA3ACD4",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/clock_understated_collision/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "295304AD8B7ECB3501FC89DC0B1EC46867EAC1BC879D36DCA5C68F37FC1ED6DD",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260903/combined_stress/threat.pcap",
+   "seed": 20260903,
+   "sha256": "017DB4CF150D7E56E84B4B22C9DE86202A2A26A52C96DE714206184DE4C5DC94",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260903/combined_stress/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "F9C9BA0FF2B41BF71975B391EF9320D03F3A35B847118605F732C8137ABE9386",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260903/export_boundary_displacement/threat.pcap",
+   "seed": 20260903,
+   "sha256": "05C5D4239C1F8E2FD26B7B4A9E8E5F77F48DF9BD472D67187B6C8D86E8178242",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260903/export_boundary_displacement/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "8E9D300A3C1BDEE7FA705A32BFB319BD387D7B0164CA3F7191897DCC811C002C",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/export_window_omission/threat.pcap",
+   "seed": 20260903,
+   "sha256": "6B5369F81447CBE5CFF34269A48B3B97FE60DF9453C25BED9B9EC3FCD5CB5A75",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260903/export_window_omission/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "C8950BD67684EEA78EC3E7BB477B2C121AD656859CB62E75DAD16475D99389CF",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260903,
+   "sha256": "161D7F44C298C3CADAC765EC535798E3F60B5FB6C151689BAF4415CCA8CA41EC",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "FEBCC6ABB7270DD0269EBE149BF9708CDFFC5542867428054514AC54352EBEE9",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/nat_fresh/threat.pcap",
+   "seed": 20260903,
+   "sha256": "21357A903B5609BE2B37124A39F61447BB0A86AE521569E925070D5ABA098424",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/nat_fresh/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "152D134C7F2DFDF2CE04A0E7886BD7058AF2ECC1FCCDE0B00769F188F47AE9F4",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/nat_known_stale/threat.pcap",
+   "seed": 20260903,
+   "sha256": "BF57172B5E0CE8162712ABFC4A68E6350002B1C3891DFB5E81C94CFA87CE0742",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/nat_known_stale/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "A548D82AA5F8B1AE879B5E56E1D01885A223609EF738D3F661A02E96B7BC24AB",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/reuse_gap/threat.pcap",
+   "seed": 20260903,
+   "sha256": "95672F7D79AFE51D7AB9407299FB8DC184FDD0F135F3A3A9788F3A4C5CA9C4F1",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/reuse_gap/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "95672F7D79AFE51D7AB9407299FB8DC184FDD0F135F3A3A9788F3A4C5CA9C4F1",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260903/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260903,
+   "sha256": "554E4F5C430E0D4166F6F9AD251960AD0158D571CFFDA0084F91D16C5D072AC1",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260903/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "554E4F5C430E0D4166F6F9AD251960AD0158D571CFFDA0084F91D16C5D072AC1",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260903/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260903,
+   "sha256": "966F11571692D6B97D6EF91535FB89F86FAF1F69EE27A116BEF33321918D9F59",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260903/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "966F11571692D6B97D6EF91535FB89F86FAF1F69EE27A116BEF33321918D9F59",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/unique_control/threat.pcap",
+   "seed": 20260903,
+   "sha256": "11A987CF8940FF361FD718DF357B0CFE05B5032060510B9E81F72932A9F84556",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260903/unique_control/traffic.pcap",
+   "seed": 20260903,
+   "sha256": "11A987CF8940FF361FD718DF357B0CFE05B5032060510B9E81F72932A9F84556",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/clock_calibrated/threat.pcap",
+   "seed": 20260904,
+   "sha256": "B9D58D76E219775FE2E14440FDA07E56F3CA4957D8FCE6C24F7E7434CA87A488",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/clock_calibrated/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "ED15A9F7D96D034099BB0E388D3622BF2A7EBA2F0A21595BD46F50B6BDCFAA38",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/clock_understated_collision/threat.pcap",
+   "seed": 20260904,
+   "sha256": "32F554D785CE7FA105691760956AB6D4EE90CAED7182646786CEBEC520D0DEB9",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/clock_understated_collision/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "2FD5A12E29DCE184377E7D020301FDA6AFF09F504ECA890B5514DD4E5421E676",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260904/combined_stress/threat.pcap",
+   "seed": 20260904,
+   "sha256": "E5E1505F71DD55FD637DCFEBDAFCD77C33977CF38F3EA68FE47BF96696C7BB05",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260904/combined_stress/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "62C3E9E0E49F0B66CF18612F84DD27B2F0AE4492CB3FE98A3A375D35E9BCC58B",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260904/export_boundary_displacement/threat.pcap",
+   "seed": 20260904,
+   "sha256": "DDCC445E8FCD54A36608EBE7EE44BDA045B3E31EAD85B33AF1C1554F2E74B02C",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260904/export_boundary_displacement/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "470E3A3DE4156108D8446383F2BECA6C7D74092772D76A83CEE045D315565767",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/export_window_omission/threat.pcap",
+   "seed": 20260904,
+   "sha256": "E4CA45D7DBE1A188D447CC85C14C1672434785FA3F010A44EC110FB2DCD565C7",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260904/export_window_omission/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "0BCCB1A8B01955A6CECCD103C62DCFA88160E3993FA9BA0FC5CA83C486D2456D",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260904,
+   "sha256": "0CD58F7AD1E28C25ECFCE3425C340532A15E257CE94ACF62BCB07C770BED231F",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "D46EEF98F0807F467708511B6A3C6F4889195B15C51A275792BF1B19FE052295",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/nat_fresh/threat.pcap",
+   "seed": 20260904,
+   "sha256": "E230A5152FD6A5E26D94F771C9876110F040FC3862D12DB4D70B42F8DF0BF13B",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/nat_fresh/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "FAD938F7A4744AAC8A25276AFC4E1BCF2A9A2D3459585A5D34CD1183D07D71E0",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/nat_known_stale/threat.pcap",
+   "seed": 20260904,
+   "sha256": "60FFF3D27382A21C5A64E3460FFAAF8F8042A7688B5912C97372A16EFE7FFD59",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/nat_known_stale/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "8B397B748565A67E560A7B3C18E285BE51835E9DFA4BBDF82DA8C9CFDCC9F709",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/reuse_gap/threat.pcap",
+   "seed": 20260904,
+   "sha256": "70615B76461F6360F4C3876A41BF03383094510ED4A302592B588806C2B60295",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/reuse_gap/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "70615B76461F6360F4C3876A41BF03383094510ED4A302592B588806C2B60295",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260904/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260904,
+   "sha256": "E7CE981534DC10FAF15B9FC18CD27079B950DD78165DCB6F119F003D65BC4089",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260904/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "E7CE981534DC10FAF15B9FC18CD27079B950DD78165DCB6F119F003D65BC4089",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260904/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260904,
+   "sha256": "8A1BA914F40D0BD2891700693F1EC7A2B3EC506BA525EB3A369AFD3268CB3C02",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260904/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "8A1BA914F40D0BD2891700693F1EC7A2B3EC506BA525EB3A369AFD3268CB3C02",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/unique_control/threat.pcap",
+   "seed": 20260904,
+   "sha256": "05B9FF5D8498A6BF94111CDF16EF1245F2B5C01377028835C57AFFFB715EE381",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260904/unique_control/traffic.pcap",
+   "seed": 20260904,
+   "sha256": "05B9FF5D8498A6BF94111CDF16EF1245F2B5C01377028835C57AFFFB715EE381",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/clock_calibrated/threat.pcap",
+   "seed": 20260905,
+   "sha256": "CE1B58FA1A5B07FBD6342AAE6C69F1B28DCF3A4AC068019BA6960991AC40B6B2",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/clock_calibrated/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "CBED16973FEFB1D401891DCEA58823F580DF15BE5EF968D9B6DF64D23DB9ACE7",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/clock_understated_collision/threat.pcap",
+   "seed": 20260905,
+   "sha256": "74AF6E948B1DF744C45D7AE6FE553F5414C347FFE8538B18DE5DE3BFAD142455",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/clock_understated_collision/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "150B4B71293BB7CB051B53471FEBA4F1E60683567910CDBF9D8155E3F3EF3D41",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260905/combined_stress/threat.pcap",
+   "seed": 20260905,
+   "sha256": "AD9213C132B44B59E8AB417155298031EE0E1324CA483AE1946311F73BCF4D4D",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260905/combined_stress/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "C0C61C81B61B817D18C255AB2CDC36CAD16A2511C92B71CA5FCCA666CE134F7B",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260905/export_boundary_displacement/threat.pcap",
+   "seed": 20260905,
+   "sha256": "FE35BB4990FB6540BAAA2A2ACA940E142BBEBFB6457EABFF01A5B5B5E4EC0A17",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260905/export_boundary_displacement/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "888C26821464CBDF6B87B49C4851761DB00D71C38D2B73DC3B710F71B8446BC6",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/export_window_omission/threat.pcap",
+   "seed": 20260905,
+   "sha256": "22865C1ABB9B40D7ABB71F8BA4C6E9BCEEFED52F0754BD333239EECDFC4F8CC2",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260905/export_window_omission/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "0FCB8D3C5691B58CAF9FDA1EBE0BB1ACB2292E6389448A7FFB30DB79B926ED24",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260905,
+   "sha256": "279A61AE8713F07CCBEE5257FB95EA5F43F40D962E37CC9D6FEEE65E2728888A",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "991B8E4341E8838FC3386397FB29CAEB00F05D7A965A4306DF67C4ECBA0E272D",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/nat_fresh/threat.pcap",
+   "seed": 20260905,
+   "sha256": "B6A9DF68FE218DE754C61E9E7DB002F4222E636BED902E273234157CAD0C9F40",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/nat_fresh/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "98AA405E44845A38491D696F6A8E0AEA563CE90F3250BCB66C010C935FB6831D",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/nat_known_stale/threat.pcap",
+   "seed": 20260905,
+   "sha256": "F595CF15476A95FC7C5824CFCF4983F2A13991357A424709C05F79D5F2BB4559",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/nat_known_stale/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "4AD90D114EAE456DAD36029E92FFD2A4E89FCB8AAF64E979236CA98ED8E55248",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/reuse_gap/threat.pcap",
+   "seed": 20260905,
+   "sha256": "E1B1AE65C9EDD5B210EC0717D62B16B1A3779239E9B4CC47E180808EC69B3A29",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/reuse_gap/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "E1B1AE65C9EDD5B210EC0717D62B16B1A3779239E9B4CC47E180808EC69B3A29",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260905/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260905,
+   "sha256": "70C894075245456D287FF3E6EE7A3908901EC639702414371080C81A78E44E1E",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260905/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "70C894075245456D287FF3E6EE7A3908901EC639702414371080C81A78E44E1E",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260905/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260905,
+   "sha256": "0C01E58952771510F5F36A6F353A2AABABB602E1FCBF6F4256060F350436F3D7",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260905/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "0C01E58952771510F5F36A6F353A2AABABB602E1FCBF6F4256060F350436F3D7",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/unique_control/threat.pcap",
+   "seed": 20260905,
+   "sha256": "387E2DDC46B598EB2D3C190C7E6835C15514617425797333B622D5605CF47FCE",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260905/unique_control/traffic.pcap",
+   "seed": 20260905,
+   "sha256": "387E2DDC46B598EB2D3C190C7E6835C15514617425797333B622D5605CF47FCE",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/clock_calibrated/threat.pcap",
+   "seed": 20260906,
+   "sha256": "CB887A6EA6D356FC689957D12257BAE4D88135EE48D80BAFFFEE2596C23EC3B9",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/clock_calibrated/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "6D03A91CB941312F5D2BA6A9E76DB2D58A2E1356F456F30EFA8B568370819850",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/clock_understated_collision/threat.pcap",
+   "seed": 20260906,
+   "sha256": "95EF659AD89F686DCA82CF3F74C8440BAA7E609276FDB10C1BA19761937A756C",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/clock_understated_collision/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "41BB6E11FFDC4A27393277B39F40ABBD841C6F7040873782C09E43B8AC73D292",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260906/combined_stress/threat.pcap",
+   "seed": 20260906,
+   "sha256": "D029AD41619936C9AB8D6CCD8192F992A312BDB5376F9A30DCE5F9B3CA4D5058",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260906/combined_stress/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "F5A30533E912A0B7CF76111A79736A11C5CA33E91A21BC91FF07FD2F37D82575",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260906/export_boundary_displacement/threat.pcap",
+   "seed": 20260906,
+   "sha256": "AAFA280AEE81AE36ABA1D487E602A28B16661B3124A7601547A0626BC5DC0D2B",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260906/export_boundary_displacement/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "C6F13A9A3498761C59262605B5BC78A6FC46DD83AA95B25F6D3A77375FF0ADA3",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/export_window_omission/threat.pcap",
+   "seed": 20260906,
+   "sha256": "98364333B959C4A4454D750D18A264A4FD5AD8FA3B8458D7D8C204145FDEDA4B",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260906/export_window_omission/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "F9B4C63FCE8E77E7E5EBEE3704994E7A1112FD046B30BD31FB029E9A863F0106",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260906,
+   "sha256": "E3CFEE0629C04ED89DF61829D77FA36337D4363965F13533C4FF09654F7470CD",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "C492F203DEBDD03B689B643EB2DC2C0ECDD167CE23D2020625D97374CAD07520",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/nat_fresh/threat.pcap",
+   "seed": 20260906,
+   "sha256": "DF05EE7640D580A553A76D9570BED6DA7B0C6B6F47D913ACB82F4667D2E26E81",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/nat_fresh/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "690A14F02653030C68D283B80932EC213B520B3BEDA9987126C9187B849C4451",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/nat_known_stale/threat.pcap",
+   "seed": 20260906,
+   "sha256": "DEB2D555D6666153648AD28B0DEDAB853E1AE4544D895EF9A737568AF6401C72",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/nat_known_stale/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "97B1F4EF7C25B1CEFD943B6344725D38E88533B565AFDC089CD3848132B90819",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/reuse_gap/threat.pcap",
+   "seed": 20260906,
+   "sha256": "C728DB384FD07F74A323E73FC36EB3CB918AE3962938F9A44893F297E928C318",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/reuse_gap/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "C728DB384FD07F74A323E73FC36EB3CB918AE3962938F9A44893F297E928C318",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260906/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260906,
+   "sha256": "5C25C13326EE684C1B7ACCBFB12DED85FDE69B470E223CD8310ED40B8C3FB527",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260906/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "5C25C13326EE684C1B7ACCBFB12DED85FDE69B470E223CD8310ED40B8C3FB527",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260906/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260906,
+   "sha256": "B69662765B4146313DEFC3721C5A80648A379ED841D57C8AC888196B2FE774BE",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260906/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "B69662765B4146313DEFC3721C5A80648A379ED841D57C8AC888196B2FE774BE",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/unique_control/threat.pcap",
+   "seed": 20260906,
+   "sha256": "169169B1D77DECE74E7C20AB78255D24635388C78DFD19AD1B0196DC763BBCD2",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260906/unique_control/traffic.pcap",
+   "seed": 20260906,
+   "sha256": "169169B1D77DECE74E7C20AB78255D24635388C78DFD19AD1B0196DC763BBCD2",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/clock_calibrated/threat.pcap",
+   "seed": 20260907,
+   "sha256": "7FE636CBA237535780C0D15931A017CB1FD9072A7B0029556BBC77D7F8D3B4A5",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/clock_calibrated/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "0A682A845A5802CA60D4A46CEB14C7238BCEC4C81E9963CDD1F978D206C223F2",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/clock_understated_collision/threat.pcap",
+   "seed": 20260907,
+   "sha256": "DE62AF078191D77EF9304C65089030EE9CBF6E505A6A4ADB560ABA7B9719C06A",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/clock_understated_collision/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "FDB1791BAF880A9901F8053D54C76D3C23BDFFB62801877A4305B0764BEB0299",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260907/combined_stress/threat.pcap",
+   "seed": 20260907,
+   "sha256": "E9457502DB4EC56CAC5803DE01D02DFE2DFF3964A97B0C5B561D23C3D5348DEA",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260907/combined_stress/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "38A7F7631FAEF05FD948ADF080D3BE84CE837C9D275AEEAAF9543B33F43CB6DF",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260907/export_boundary_displacement/threat.pcap",
+   "seed": 20260907,
+   "sha256": "CFED423EA12FF8B0F7AA7FFDFE91D9506F56B9CB9320E34F0DF9B5D4FEEE59B2",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260907/export_boundary_displacement/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "56C363B2EA41CF2666DFC48442120E8A84C1675D82FC4A97E5A5D604F35D4461",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/export_window_omission/threat.pcap",
+   "seed": 20260907,
+   "sha256": "D7B87390B8D154A2A39A92A5E8C037C7CF8AAB149253C9F014C7EBCE034D000A",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260907/export_window_omission/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "35A7E6FB4EA44A0374B2420B01D4F114FD4196AA6979CBFD663FB8A9B55A9916",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260907,
+   "sha256": "C7837F79FC0742FDAEF279F7A25A540963857F14D0D99BA0F8DEFF7027FE877E",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "A1CCB5CC70D0F58DCDE756E41B9DDDA0B3054B59471496C83018C0D864463A7D",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/nat_fresh/threat.pcap",
+   "seed": 20260907,
+   "sha256": "F10D987F1EFE307C028BD34460807B54083431AAB770CD987EFC9A426CCEA971",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/nat_fresh/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "3611202A7C2DF98B17241C30A9E274897F389BD6CF40B4E397EB2A671FFCFE77",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/nat_known_stale/threat.pcap",
+   "seed": 20260907,
+   "sha256": "B9BCA4E0D0EFAF27D8E365C4919331025C8491DEDF579D4A96930920F06CDAF8",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/nat_known_stale/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "ADFBE182D35BD8F36ABC3C64D8950AF65AD11632BE05179735BE98D972D78474",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/reuse_gap/threat.pcap",
+   "seed": 20260907,
+   "sha256": "EB276A7A21574E97B2AB0C98815BF5FC5AB49160418E64EC38BDB509BBC8C1E5",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/reuse_gap/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "EB276A7A21574E97B2AB0C98815BF5FC5AB49160418E64EC38BDB509BBC8C1E5",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260907/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260907,
+   "sha256": "9675D44FF4CC9A34DA03DE14919E263DBBBD37FE79FEAA32DB9996468FA7638C",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260907/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "9675D44FF4CC9A34DA03DE14919E263DBBBD37FE79FEAA32DB9996468FA7638C",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260907/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260907,
+   "sha256": "13D1B9FA92495CD01A9892DE7C143C6448B7655E11E87761A6E4793036ED52C5",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260907/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "13D1B9FA92495CD01A9892DE7C143C6448B7655E11E87761A6E4793036ED52C5",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/unique_control/threat.pcap",
+   "seed": 20260907,
+   "sha256": "C456ED41B62E66FFF5418E1293E41B2F0C71971B2555B8D39DC27915E4061A73",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260907/unique_control/traffic.pcap",
+   "seed": 20260907,
+   "sha256": "C456ED41B62E66FFF5418E1293E41B2F0C71971B2555B8D39DC27915E4061A73",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/clock_calibrated/threat.pcap",
+   "seed": 20260908,
+   "sha256": "F07E6A2E45CBD1CCC54606F6F2B4450D815C4059C33C04CC64F315266237F56C",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/clock_calibrated/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "86EEBCD36EAD826B359EB65AD13572C391799179289E4388A9589A1A95FEAEC0",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/clock_understated_collision/threat.pcap",
+   "seed": 20260908,
+   "sha256": "C8102F81B9AE1FE646C6FEF2D6B3B648E740812CAA9F4F0D90479EF1B5923DA9",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/clock_understated_collision/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "AA8CC301F0E519B886E99D1B37F8C731B27E61F7F71BB12A278E118D5C20ACE5",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260908/combined_stress/threat.pcap",
+   "seed": 20260908,
+   "sha256": "34BC782032C5450B7CF0021AD72F2D9B2C144F8CE1FEE831481123D40CD110B8",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260908/combined_stress/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "BD264FFEA305A3B6A486E7F7ACAB382340C1831B558A53F99BD942086730E624",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260908/export_boundary_displacement/threat.pcap",
+   "seed": 20260908,
+   "sha256": "D1CD0AFB3C32B934E76108669D068FF81A3006C9BE2EEF83A0E82FC5431D53E2",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260908/export_boundary_displacement/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "C35D1C63C787FC12245DDF60C01191DEB7031340E8855BA11C56219E2014B70B",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/export_window_omission/threat.pcap",
+   "seed": 20260908,
+   "sha256": "AFD3990DC0E28E37AEE936C5B015FE03F329DC49708E4F898C20768CAD712E8A",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260908/export_window_omission/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "76CDFF9587195431679012E422E177D2DB508E81B9764AB4709799F1F2B67393",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260908,
+   "sha256": "F427F1D75FD123655B3F3A60F750C4EF7E1A9DA8DBC5BBC53ED88D32282BD982",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "6EF6376D4A56CF2CC306F7B9DB32DB7D1D004BDCC8F3D765A944E187B3136FC4",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/nat_fresh/threat.pcap",
+   "seed": 20260908,
+   "sha256": "FDCFF089823C58910228B944D19C140EBE1B40B50EBDC5F5860D2E825E0C5FE9",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/nat_fresh/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "2485C2B171A2534672A1290AF3AE000EC8CFA29AE4CDC5BF3865644406891686",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/nat_known_stale/threat.pcap",
+   "seed": 20260908,
+   "sha256": "7001D0075F276280BF4CD8E77DBE81C8AAD650C9D2550392923104BA137FD338",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/nat_known_stale/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "905B3AD8A9B369B47D5523E73ECF2ED462E34402A599D93C66F61FB132B19AD3",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/reuse_gap/threat.pcap",
+   "seed": 20260908,
+   "sha256": "5D1CDBCAB7ECC8B86339B35C97708FA9C72FCE99A08F310F0F1BF39509CCA474",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/reuse_gap/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "5D1CDBCAB7ECC8B86339B35C97708FA9C72FCE99A08F310F0F1BF39509CCA474",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260908/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260908,
+   "sha256": "824E4486D7ACD096859F74F73D05636E46966A00751127BA28DAD843E2FF592F",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260908/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "824E4486D7ACD096859F74F73D05636E46966A00751127BA28DAD843E2FF592F",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260908/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260908,
+   "sha256": "CAD688CC6F97D75E56A908F945C0ABAD62CA8062124015AAA7BC0CFEFEEB6B9D",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260908/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "CAD688CC6F97D75E56A908F945C0ABAD62CA8062124015AAA7BC0CFEFEEB6B9D",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/unique_control/threat.pcap",
+   "seed": 20260908,
+   "sha256": "780DBEA98BDA5A1D64CF54DE5E0C2FC7729C2BD1696FA53DFCFEE2F1B75B9347",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260908/unique_control/traffic.pcap",
+   "seed": 20260908,
+   "sha256": "780DBEA98BDA5A1D64CF54DE5E0C2FC7729C2BD1696FA53DFCFEE2F1B75B9347",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/clock_calibrated/threat.pcap",
+   "seed": 20260909,
+   "sha256": "FF26092990659AD9FE7CDD9DB1696E336D5A0A0CF5773A82E251A7FD6226B1B4",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/clock_calibrated/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "4DBCFB21F1B92683C2C80F9DF54A9485EC6FB16D3BBE76B61FA8954A0634BAF6",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/clock_understated_collision/threat.pcap",
+   "seed": 20260909,
+   "sha256": "FCD58A1DA4BD70A3B2D4E0437B38CADA0ED487427162F2D609283A0654801E6F",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/clock_understated_collision/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "B3A9192125262AE54EE8F544F213C9326ADB9376A47D2E3B76211F47BC7B23C2",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260909/combined_stress/threat.pcap",
+   "seed": 20260909,
+   "sha256": "6F6C0FA63583634961322B8972966C2180EABBF9C767CA6082F1BC784D67DC53",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260909/combined_stress/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "428E7AA068AE053F1A68F681CFE5A29A8B0C1ADE7D1967B04BDC60FE9E415670",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260909/export_boundary_displacement/threat.pcap",
+   "seed": 20260909,
+   "sha256": "9D9D5FD671DA0DE1737EE27526F71442EDE152476029426594818D3084EECB99",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260909/export_boundary_displacement/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "89DBE9E95AC347DA1C2030D898D1FB9D615AE3297E0A9A165910F8FA18BE49E7",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/export_window_omission/threat.pcap",
+   "seed": 20260909,
+   "sha256": "3F1DDD642BA8CC05ABBD81B54C2A5E18D142A3B322B2CAECFA093EA43D8717DA",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260909/export_window_omission/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "6E122235C3DEB5A46327153FFF984E73933D8650950C13B6369AE241CD997515",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260909,
+   "sha256": "185F394EEBCE1949F5BB6123AF727E52389826F1F762C0A4818B3F45C2ECDC6E",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "6E7920A427E3F1B0042C3A30E06DB5A18D17887A0FB45D45BBE9B7636ABE9810",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/nat_fresh/threat.pcap",
+   "seed": 20260909,
+   "sha256": "64ADC66A0BD15BB22383B890F45687433C069FA114807D98B3C09D79ADD0C125",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/nat_fresh/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "7B127521CD3354575B3A442E0C30D66F9FD30544AF01B68E3D2AEFA75D4BD423",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/nat_known_stale/threat.pcap",
+   "seed": 20260909,
+   "sha256": "2BC14B339033298D50D524618FE36748870FC9AC6E37F82B6FF30FB271B7FB9C",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/nat_known_stale/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "C3494BC54FB034EA42CCE470EB2DCE2CD5C77C48816877E0851C0F648BEFEFC7",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/reuse_gap/threat.pcap",
+   "seed": 20260909,
+   "sha256": "0741BBEC0DA2C2886EFDDB3D6B17BBE1F9BB43E03474DD360FBD5A718DD85166",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/reuse_gap/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "0741BBEC0DA2C2886EFDDB3D6B17BBE1F9BB43E03474DD360FBD5A718DD85166",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260909/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260909,
+   "sha256": "4A5AF178E1C878C52DD160BCFE58DFD0B4D462FB621571F4EB2E8A3DBF3C0471",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260909/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "4A5AF178E1C878C52DD160BCFE58DFD0B4D462FB621571F4EB2E8A3DBF3C0471",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260909/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260909,
+   "sha256": "108501D0CFE899820110EA12BB5FDB5395C43DC38D946DBCB4DAD0A613AAF7BB",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260909/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "108501D0CFE899820110EA12BB5FDB5395C43DC38D946DBCB4DAD0A613AAF7BB",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/unique_control/threat.pcap",
+   "seed": 20260909,
+   "sha256": "1B5BA726D9685E7078F385D76023B54ACABA3A762204B64BFB8CFB6C6BD3C19D",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260909/unique_control/traffic.pcap",
+   "seed": 20260909,
+   "sha256": "1B5BA726D9685E7078F385D76023B54ACABA3A762204B64BFB8CFB6C6BD3C19D",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/clock_calibrated/threat.pcap",
+   "seed": 20260910,
+   "sha256": "4EC670374BCF5F4AAE421CB3EBFCC6579920462248B7FD9E857F0B7969D9BDE7",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/clock_calibrated/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "08DE7F771E6AE4493CD933337AC5AD2F1D94A00EB17FC326D56846B9150B31EF",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/clock_understated_collision/threat.pcap",
+   "seed": 20260910,
+   "sha256": "27926FA24BBFCC91A5A020E3F4E6903D3F1DF5E6B4BEA6EC445527B0D2364F94",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/clock_understated_collision/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "DDBD711C00B618239B900C7D9B4C993BBE645E54C246E86BEB719C8B03DE3508",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260910/combined_stress/threat.pcap",
+   "seed": 20260910,
+   "sha256": "7AFEBC4D14014DF0F2CFB08FC6B37E5ECD4593F0DCEC93450CC79EA2355CC066",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260910/combined_stress/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "1CCF6E575BC0DAD944CE02F7071D5F8462C0BBEC164E07C42C6FD63EAA2E0508",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260910/export_boundary_displacement/threat.pcap",
+   "seed": 20260910,
+   "sha256": "49E3EB0191771EBBF45105816E605D1DCA8103ECDB64822CE2CB8B4753FA2ED8",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260910/export_boundary_displacement/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "D39CE94540B2F1AC40D769D04D9A0E4C11121D4DDB7E22106E3B479049016269",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/export_window_omission/threat.pcap",
+   "seed": 20260910,
+   "sha256": "FCF82590430225BCFBDD683CCA9EF925F835E83234A877DACDEF647813C976DF",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260910/export_window_omission/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "062FA6622977B71E54887109AC1511EF3179C0B0736E5E1F37EB3FEDC94D0E4A",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260910,
+   "sha256": "E3A4E925BC96FDA7BB2D24CC521DDECBBA8BB603B2122C32B0A7EF9509B0830D",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "6F685A8A8C61556F0F7F7098DD2E4B816009A9C79ACF9A0915B86A3ADF30E7B3",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/nat_fresh/threat.pcap",
+   "seed": 20260910,
+   "sha256": "9D36E47ED9F4141A20FE3BEBFF757AA139579432293A843955DA79FF4918D478",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/nat_fresh/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "256CCB251970DB6ECADE3C4E909D294B5C74984980CDCA321E3DB1B2798D5F06",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/nat_known_stale/threat.pcap",
+   "seed": 20260910,
+   "sha256": "D94CDB6E98DBCE9C57A6B5D62F2DBB1DC567B1BCC9B857084864DE9D10F3B138",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/nat_known_stale/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "631BFCA05C29CDD53BC578E8D14648DA8C7ED8CD2C1BCBB9F87FF6E098243832",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/reuse_gap/threat.pcap",
+   "seed": 20260910,
+   "sha256": "AD5C08558BDA37C6AA0F47226485B67D631996D5BD39A90452B177E81661E39E",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/reuse_gap/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "AD5C08558BDA37C6AA0F47226485B67D631996D5BD39A90452B177E81661E39E",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260910/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260910,
+   "sha256": "C6AB7F2CA0D358A3250E0853245A78FDE1013F38B5A43AFD72ED7A97C5019271",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260910/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "C6AB7F2CA0D358A3250E0853245A78FDE1013F38B5A43AFD72ED7A97C5019271",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260910/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260910,
+   "sha256": "E7C721C309E1D9A70BAEDDB6ADEE42FD51E80F941FB47C0D4E813BADA18B2C01",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260910/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "E7C721C309E1D9A70BAEDDB6ADEE42FD51E80F941FB47C0D4E813BADA18B2C01",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/unique_control/threat.pcap",
+   "seed": 20260910,
+   "sha256": "955618AAC68947FB08D224550713297E9362D52BCA6E090ED84D16F6A626E543",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260910/unique_control/traffic.pcap",
+   "seed": 20260910,
+   "sha256": "955618AAC68947FB08D224550713297E9362D52BCA6E090ED84D16F6A626E543",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/clock_calibrated/threat.pcap",
+   "seed": 20260911,
+   "sha256": "4B34F42C86E78AD7BB0A21D7D1FA7897FD00B980553B88386E268D36D2BCD6DB",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/clock_calibrated/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "9BA2B40C3146DC2ED1C6591725C8C2B694C35E69ABD3B54B71CC0B6B45F58A59",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/clock_understated_collision/threat.pcap",
+   "seed": 20260911,
+   "sha256": "987CAFF98F9E1EFC968EAA1FBAE6E42948E4C4F8CEA0F10C823E10B015F0696B",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/clock_understated_collision/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "FD557B89CCC83963DE40A268CF32028C84870AE4C092A315168E6B9CF999EE80",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260911/combined_stress/threat.pcap",
+   "seed": 20260911,
+   "sha256": "1B34A3C999B5F62F1828A960FAE509E3A014990909AC425574E5A9C57A08B800",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260911/combined_stress/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "7F11DA8DDCA1161CC39623820A7245A614D8A1708FCA950644CCF3FA9155A084",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260911/export_boundary_displacement/threat.pcap",
+   "seed": 20260911,
+   "sha256": "83A4055AA7C969836E2B802492A38291DC4F9D61BA95A3026B4BD319735B6E6A",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260911/export_boundary_displacement/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "709322E9D91A6298487645327B0F72ED6BAA13FDB9DF08D47E5F445686B29AD0",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/export_window_omission/threat.pcap",
+   "seed": 20260911,
+   "sha256": "B26EA3862B44DCB5389A273CA2C97A8D1E327E43C77CA7123B19F1C85C4189DF",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260911/export_window_omission/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "C9E09FCDA8B8019D23E2823BE6D511855B03E97B1236BD1E6CDCB9CD0CB75534",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260911,
+   "sha256": "E8B3B3E304B12387B55B359958F8A6361D5003D2F15F280E153F0BADF4322F08",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "71A57FFBF903F7B9C17215739E4E6C1529948A4EADF4AC9DA16C16C53EB47B02",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/nat_fresh/threat.pcap",
+   "seed": 20260911,
+   "sha256": "3FA6D0286667D8941F57716C8591538041533DB9095147F65DEA28A63021E937",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/nat_fresh/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "4E8C2045938860186DE06B4BC716B4692D6FA2A62410230198C64B2A7D3BC01E",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/nat_known_stale/threat.pcap",
+   "seed": 20260911,
+   "sha256": "1F32F2AFD4D3B1B643155666970B2E86E46A635468460970C4D043BB21758028",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/nat_known_stale/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "8E3E9AC4F65B888062024765AFA259ACA45EB99145B2EB746665560307E68A17",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/reuse_gap/threat.pcap",
+   "seed": 20260911,
+   "sha256": "1BA2057E15AFFB91735699D7D393A5E65E7C57C4749CB59F0B2FCF34DF133424",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/reuse_gap/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "1BA2057E15AFFB91735699D7D393A5E65E7C57C4749CB59F0B2FCF34DF133424",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260911/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260911,
+   "sha256": "30BF2315DB4895920FA8EDD4F21067F570A11EEDCF7AC71EB06DD5E27EBB7DF8",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260911/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "30BF2315DB4895920FA8EDD4F21067F570A11EEDCF7AC71EB06DD5E27EBB7DF8",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260911/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260911,
+   "sha256": "C4296DD1406DEA2D145D80660CF95928542E3B087756CE9386635A9B33D3BE9B",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260911/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "C4296DD1406DEA2D145D80660CF95928542E3B087756CE9386635A9B33D3BE9B",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/unique_control/threat.pcap",
+   "seed": 20260911,
+   "sha256": "EA881B8D0ED2B37B5CD8614E80451F0E696F8DA94D275D42E8A532C2AE4F44BD",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260911/unique_control/traffic.pcap",
+   "seed": 20260911,
+   "sha256": "EA881B8D0ED2B37B5CD8614E80451F0E696F8DA94D275D42E8A532C2AE4F44BD",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/clock_calibrated/threat.pcap",
+   "seed": 20260912,
+   "sha256": "82C235815A0ED6AA80F2C313A2BCE5291308047C965E55E15EDE9B44E3275211",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_calibrated",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/clock_calibrated/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "D757603E97E64500C167C403EA1BC184F6C714ADF5006A30E2F50F6D9404608A",
+   "surface": "traffic"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/clock_understated_collision/threat.pcap",
+   "seed": 20260912,
+   "sha256": "80E86D03DAFAF2CAEDE38A3C71467DFDE4D586DFAB759ADED2D578D18A83D32E",
+   "surface": "threat"
+  },
+  {
+   "arm": "clock_understated_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/clock_understated_collision/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "3BE37AFDFAEB210EB53C3BEBA20E7ADB8DDF97CA16436FD413825076A8BF97A9",
+   "surface": "traffic"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 51960,
+   "packets": 672,
+   "path": "in/corpus/inputs/pcap/20260912/combined_stress/threat.pcap",
+   "seed": 20260912,
+   "sha256": "8E8068FB4B4579B47ECE8CA8E58CFA48D0651EA5A05C4E9731CD63C2ED528C29",
+   "surface": "threat"
+  },
+  {
+   "arm": "combined_stress",
+   "bytes": 35970,
+   "packets": 462,
+   "path": "in/corpus/inputs/pcap/20260912/combined_stress/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "C72DF222F5643A3CA7107828DC04570A92C620A507B60CD79604B3A59E08AE32",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260912/export_boundary_displacement/threat.pcap",
+   "seed": 20260912,
+   "sha256": "A9248849229AEBEA84FE554BB64D41D75C7F72866FC8A11EC333FC57B8D31393",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_boundary_displacement",
+   "bytes": 41088,
+   "packets": 528,
+   "path": "in/corpus/inputs/pcap/20260912/export_boundary_displacement/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "885BA80678815005CDB80885889DC6B103DD3EE586DF74E39DD0BFF618222724",
+   "surface": "traffic"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/export_window_omission/threat.pcap",
+   "seed": 20260912,
+   "sha256": "D949BE62BF6494843F7F9D9FD2F55062717193FC1B4C905D5D420E604935C91F",
+   "surface": "threat"
+  },
+  {
+   "arm": "export_window_omission",
+   "bytes": 15120,
+   "packets": 192,
+   "path": "in/corpus/inputs/pcap/20260912/export_window_omission/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "F48BA68AFB94365998450277B97CFBB7490F1AA1B80A847F84E6FF16BCA2CE22",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/nat_false_fresh_collision/threat.pcap",
+   "seed": 20260912,
+   "sha256": "52634A4FDC372A7E3F82082B6238E2B55CBA5F0D9BC9D1A863DCAE9C61B234FD",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/nat_false_fresh_collision/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "71E6A12169A09A495FE4B0E03CD13D5B29479F779E5DB23CB4C481FCB41EC533",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/nat_fresh/threat.pcap",
+   "seed": 20260912,
+   "sha256": "81560E0C7834AF5A846EFE87410A8DA3C47844A2A8D28A00F82B166176B958ED",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_fresh",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/nat_fresh/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "F53BDEC950FE00E09882C59B961BC8C7C503A69ED2F677C8DA66C1F03AB46BA5",
+   "surface": "traffic"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/nat_known_stale/threat.pcap",
+   "seed": 20260912,
+   "sha256": "FFAF3CB4C2BAD15F9C1981F53A887F87A6FBAC2FC2461DE4E3B63C564139194D",
+   "surface": "threat"
+  },
+  {
+   "arm": "nat_known_stale",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/nat_known_stale/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "62A843BF1AE7E703CBA3F0CB639784D1913A0A7A0616AB419B58BB492290B28F",
+   "surface": "traffic"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/reuse_gap/threat.pcap",
+   "seed": 20260912,
+   "sha256": "031A14D302994D076A8EEE2D14D5A6CC59F271731E103ABEC9391F2F6368E506",
+   "surface": "threat"
+  },
+  {
+   "arm": "reuse_gap",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/reuse_gap/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "031A14D302994D076A8EEE2D14D5A6CC59F271731E103ABEC9391F2F6368E506",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260912/sessionization_tcp_termination_surface/threat.pcap",
+   "seed": 20260912,
+   "sha256": "C12088DCC578F63EF97742458647F7BB18E4007C020D0474BDDD2779E03815C6",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_tcp_termination_surface",
+   "bytes": 23496,
+   "packets": 288,
+   "path": "in/corpus/inputs/pcap/20260912/sessionization_tcp_termination_surface/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "C12088DCC578F63EF97742458647F7BB18E4007C020D0474BDDD2779E03815C6",
+   "surface": "traffic"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260912/sessionization_udp_directionality_surface/threat.pcap",
+   "seed": 20260912,
+   "sha256": "FE78DE61DA016BCE66E3AAEAAD2AD58BA78B409AAF5F56410F939D3D8F8EF717",
+   "surface": "threat"
+  },
+  {
+   "arm": "sessionization_udp_directionality_surface",
+   "bytes": 26364,
+   "packets": 264,
+   "path": "in/corpus/inputs/pcap/20260912/sessionization_udp_directionality_surface/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "FE78DE61DA016BCE66E3AAEAAD2AD58BA78B409AAF5F56410F939D3D8F8EF717",
+   "surface": "traffic"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/unique_control/threat.pcap",
+   "seed": 20260912,
+   "sha256": "94ED489144CBDD3746CD8080DF3BAFFE350EF86A9ADFC57CB240A2545C8A739A",
+   "surface": "threat"
+  },
+  {
+   "arm": "unique_control",
+   "bytes": 30216,
+   "packets": 384,
+   "path": "in/corpus/inputs/pcap/20260912/unique_control/traffic.pcap",
+   "seed": 20260912,
+   "sha256": "94ED489144CBDD3746CD8080DF3BAFFE350EF86A9ADFC57CB240A2545C8A739A",
+   "surface": "traffic"
+  }
+ ]
+}

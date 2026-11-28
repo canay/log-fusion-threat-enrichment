@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "status": "PREREGISTERED_PENDING_PRE_RUN_REVIEW_AUTHORIZATION",
+  "full_compute_authority": false,
+  "manuscript_evidence": false,
+  "operation_id": "fw3-observability-contract-full-benchmark-20260826",
+  "design_revision": "r3-surface-breadth",
+  "seeds": [
+    20260901,
+    20260902,
+    20260903,
+    20260904,
+    20260905,
+    20260906,
+    20260907,
+    20260908,
+    20260909,
+    20260910,
+    20260911,
+    20260912
+  ],
+  "arms": [
+    "unique_control",
+    "reuse_gap",
+    "export_boundary_displacement",
+    "export_window_omission",
+    "clock_calibrated",
+    "clock_understated_collision",
+    "nat_fresh",
+    "nat_known_stale",
+    "nat_false_fresh_collision",
+    "combined_stress",
+    "sessionization_udp_directionality_surface",
+    "sessionization_tcp_termination_surface"
+  ],
+  "dropped_confirmatory_arms": [
+    "export_active_split"
+  ],
+  "threat_sessions_per_pool": 24,
+  "benign_sessions_per_pool": 24,
+  "linkage_rules": [
+    "tuple_unique",
+    "nearest_time",
+    "declared_contract",
+    "guarded_contract"
+  ],
+  "threat_engines": ["T1", "T2"],
+  "traffic_pipelines": ["F1", "F2"],
+  "expected_pools": 144,
+  "expected_pcaps": 288,
+  "expected_engine_invocations": 576,
+  "expected_decision_rows": 55296,
+  "expected_unique_target_pairs": 3456,
+  "candidate_tolerance_s": 0.25,
+  "record_surface_abs_tolerance_s": 0.001,
+  "numeric_relative_tolerance": 0.0,
+  "core_factor_values": {
+    "base_epoch": 1609459200.0,
+    "base_epoch_jitter_s": 27.0,
+    "safe_epoch_phase_s": [8.0, 18.0],
+    "slot_spacing_s": 120.0,
+    "reuse_gap_support_s": [0.5, 0.9, 1.1, 1.5],
+    "active_gap_support_s": [0.5, 0.9, 1.1, 1.5],
+    "calibrated_clock_bound_s": 1.0,
+    "calibrated_shift_support_s": [0.1, 0.2, 0.8, 0.9],
+    "understated_clock_bound_s": 0.25,
+    "understated_shift_bands_s": [[0.05, 0.14], [0.15, 0.24], [0.26, 0.45], [0.46, 0.75]],
+    "displacement_shift_range_s": [0.15, 2.60],
+    "boundary_decoy_presence": [false, true],
+    "boundary_decoy_offset_range_s": [-0.20, 0.20],
+    "boundary_tcp_active_gap_range_s": [0.18, 0.55],
+    "window_omission_fraction": 1.0,
+    "combined_crop_fraction_support": [0.25, 0.50, 0.75, 1.0],
+    "nat_mapping_validity_relative_s": [-5.0, 15.0],
+    "nat_fresh_content": "correct",
+    "nat_known_stale_content": ["correct", "wrong_collision"],
+    "nat_false_fresh_content": "wrong_collision",
+    "feed_process": {
+      "public_states": ["FRESH_ATTESTED", "KNOWN_INCOMPLETE"],
+      "private_strata": ["FRESH_ATTESTED", "KNOWN_INCOMPLETE_UNKNOWN", "KNOWN_INCOMPLETE_CONTENT_CORRECT"],
+      "incomplete_count_per_pool": [2, 5],
+      "require_unknown_and_content_correct_per_pool": true
+    }
+  },
+  "sessionization_surface_factors": {
+    "sessions_per_level_per_seed": 6,
+    "udp_reverse_tail_levels_s": {
+      "none": [0.0, 0.0],
+      "subthreshold": [0.05, 0.15],
+      "threshold_crossing": [0.20, 0.35],
+      "suprathreshold": [0.40, 1.20]
+    },
+    "tcp_termination_levels": [
+      "fin_forward_last",
+      "fin_reverse_tail",
+      "rst_reverse_tail",
+      "eof_without_fin"
+    ],
+    "target_pairs_per_surface_arm": 288,
+    "target_pairs_per_level": 72,
+    "f1_profile": {
+      "nfpcapd_active_timeout_s": 1,
+      "nfpcapd_inactive_timeout_s": 60,
+      "nfdump_time_window_s": 60
+    },
+    "f2_profile": {
+      "softflowd_timeout_spec": "maxlife=1",
+      "ipfix_version": 10,
+      "timestamp_mode": "milli"
+    }
+  },
+  "engine_image_ids_required": {
+    "T1": "sha256:aed2b2f53b52cfd04741b2a5d98a567e16173b50745f693c21bb56edec9c8f4c",
+    "T2": "sha256:ca6a3fad1e7765a8cf9f20a1f5e2cc3698dcda3ac10901a979b296e50601f99e",
+    "F1": "sha256:7aad67640d8743c5526da24d428e7e6731f07a7472235a4c4c8581feb94c6c32",
+    "F2": "sha256:5b21fa2fcd0138ba0c6ee0870162942756a1df9b7fa098ba5469e99b56212f20"
+  },
+  "primary_endpoints": [
+    "unsafe_acceptance_all",
+    "correct_singleton_coverage_resolvable",
+    "unsafe_among_accepted",
+    "pair_level_record_surface_divergence",
+    "pair_level_outcome_divergence"
+  ],
+  "inferential_plan": {
+    "primary_unit": "unique generator-side target traffic pair",
+    "cluster": "seed",
+    "rule_engine_rows": "within-pair repeated measurements, not independent observations",
+    "estimation": "exact counts plus descriptive 10000-replicate seed-cluster bootstrap intervals for non-deterministic endpoints",
+    "confirmatory_weight": "exact counts and exact Clopper-Pearson bounds only; cluster bootstrap is descriptive because there are 12 seed clusters",
+    "outcome_null_equivalence_margin": 0.05,
+    "outcome_null_confidence": 0.95,
+    "outcome_null_interval": "one-sided exact Clopper-Pearson at the unique-pair level",
+    "outcome_null_cluster_sensitivity": "equivalence only if the full and every leave-one-seed-out one-sided upper bound are below 0.05",
+    "equivalence_scope": "per surface level only",
+    "cross_level_equivalence": "prohibited for two or more levels unless a simultaneity-adjusted bound is pre-registered and closes; no such cross-level claim is authorized by this plan",
+    "two_level_loso_bonferroni_zero_event_upper_bound": 0.05435884717012196,
+    "one_event_upper_bound_per_72_pair_level": 0.0641985427052436,
+    "one_event_upper_bound_leave_one_seed_out_66": 0.0698699461908631,
+    "one_event_cliff": "one or more divergent pairs in a level fails the 0.05 margin under both full and leave-one-seed-out analysis",
+    "post_observation_mutation_prohibited": ["equivalence_margin", "surface_level_granularity", "pooling_scope", "inferential_unit"],
+    "margin_rationale": "0.05 is a conventional design margin, not an operationally risk-derived safety threshold; closing it is not a safety guarantee",
+    "zero_event_upper_bound_per_72_pair_level": 0.04075368623063991,
+    "zero_event_upper_bound_leave_one_seed_out_66": 0.044375172618184355,
+    "multiplicity": "no confirmatory p-values for construction-defined controls; all arm/rule/engine tables reported without selective suppression"
+  },
+  "resource_gate": {
+    "host": "VPS workflow host only",
+    "minimum_available_bytes_before_launch": 10737418240,
+    "derived_minimum_bytes": 5585504162,
+    "derived_floor_formula": "ceil(2 * ((13808033 + 5010981) / 25 * 144) + 5 GiB)",
+    "measured_image_acquisition_consumed_kib": 1404808,
+    "container_memory_limit": "4g",
+    "container_cpu_limit": 2,
+    "require_image_inclusive_floor": true,
+    "require_cgroup_memory_peak": true,
+    "require_bounded_liveness_heartbeat": true,
+    "require_single_revision": true,
+    "allow_raw_substitution": false,
+    "per_invocation_timeout_s": 600,
+    "total_wall_clock_ceiling_s": 10800,
+    "targeted_measured_wall_time_s": 152.32105445861816,
+    "linear_scaled_wall_time_s": 877.3692736816406,
+    "abort_policy": "abort on any invocation timeout, total ceiling, resource gate, heartbeat, image-ID, or provenance failure; preserve the aborted attempt; do not splice or reuse its raw outputs",
+    "relaunch_policy": "at most one relaunch from invocation 1 after root-cause correction under a newly issued frozen hash bundle; the prior aborted attempt remains disclosed"
+  },
+  "prelaunch_gates": [
+    "independent pre-run review verdict AUTHORIZE_FULL_COMPUTE",
+    "generator determinism and leakage self-test PASS",
+    "all source/config/rule/harness hashes frozen before invocation 1",
+    "numeric comparison audit PASS with rel_tol=0.0 everywhere",
+    "engine image IDs exactly match the registered IDs",
+    "storage and cgroup resource gates PASS",
+    "single-revision 576-invocation plan with zero substitution",
+    "no manuscript integration before primary and independent validators PASS",
+    "all core and surface factor counts match this plan exactly"
+  ],
+  "claim_boundaries": [
+    "measurement benchmark, not a new linkage algorithm or theorem",
+    "no operational prevalence or product/version superiority",
+    "F1/F2 effects are configuration- and scenario-family-conditional",
+    "zero observed divergence is not equivalence unless the registered bound closes for that single surface level",
+    "no equivalence statement may span two or more surface levels under this plan",
+    "the 0.05 margin is conventional and not an operational safety guarantee",
+    "report unique pairs as the inferential unit, never expanded decision rows",
+    "design constants and threshold straddles are not empirical findings"
+  ]
+}

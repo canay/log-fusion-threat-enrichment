@@ -1,0 +1,12 @@
+{
+  "criterion": "deterministic global-max permutation null; fail only for unusually high order coupling",
+  "event_groups": 288,
+  "max_event_order_abs_rho": 0.1,
+  "max_traffic_order_abs_rho": 0.099877916440586,
+  "monte_carlo_p_value": 1.0,
+  "null_exceedances": 2000,
+  "observed_global_max_abs_rho": 0.1,
+  "replicates": 2000,
+  "status": "PASS",
+  "traffic_groups": 288
+}

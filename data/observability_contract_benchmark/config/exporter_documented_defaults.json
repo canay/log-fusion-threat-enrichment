@@ -1,0 +1,79 @@
+{
+ "note": "documented claims, not measured effective values (3.3)",
+ "source_dir": null,
+ "source_lines": "not stated: no source directory was given at step 0",
+ "tools": {
+  "nfpcapd_help": {
+   "default_lines": [
+    {
+     "line": 7,
+     "text": "-b num\tset socket buffer size in MB. (default 20MB)"
+    },
+    {
+     "line": 8,
+     "text": "-B num\tset the node cache size. (default 524288)"
+    },
+    {
+     "line": 9,
+     "text": "-s snaplen\tset the snapshot length - default 1522"
+    },
+    {
+     "line": 10,
+     "text": "-e active,inactive\tset the active,inactive flow expire time (s) - default 300,60"
+    },
+    {
+     "line": 12,
+     "text": "-w flowdir \tset the flow output directory. (no default) "
+    },
+    {
+     "line": 14,
+     "text": "-H host[/port]\tSend flows to host or IP address/port. Default port 9995."
+    },
+    {
+     "line": 18,
+     "text": "-I Ident\tset the ident string for stat file. (default 'none')"
+    }
+   ],
+   "help_sha256": "4CFF99CD8F2D576112B51F4C585D41CF8514818BF9860D377D333EB11E6C1003",
+   "help_text": "usage nfpcapd [options] [\"pcap filter\"]\n-h\t\tthis text you see right here\n-u userid\tChange user to username\n-g groupid\tChange group to groupname\n-i interface\tread packets from interface\n-r pcapfile\tread packets from file\n-b num\tset socket buffer size in MB. (default 20MB)\n-B num\tset the node cache size. (default 524288)\n-s snaplen\tset the snapshot length - default 1522\n-e active,inactive\tset the active,inactive flow expire time (s) - default 300,60\n-o options \tAdd flow options, separated with ','. Available: 'fat', 'payload'\n-w flowdir \tset the flow output directory. (no default) \n-C <file>\tRead optional config file.\n-H host[/port]\tSend flows to host or IP address/port. Default port 9995.\n-m socket\t\tEnable metric exporter on socket.\n-p pcapdir \tset the pcapdir directory. (optional) \n-S subdir\tSub directory format. see nfcapd(1) for format\n-I Ident\tset the ident string for stat file. (default 'none')\n-P pidfile\tset the PID file\n-t time frame\tset the time window to rotate pcap/nfcapd file\n-z=lzo\t\tLZO compress flows in output file.\n-z=lz4\t\tLZ4 compress flows in output file.\n-z=bz2\t\tBZIP2 compress flows in output file.\n-v\t\tverbose logging.\n-D\t\tdetach from terminal (daemonize)\n"
+  },
+  "softflowd_help": {
+   "default_lines": [
+    {
+     "line": 6,
+     "text": "  -m max_flows            Specify maximum number of flows to track (default 8192)"
+    },
+    {
+     "line": 9,
+     "text": "                          (default: /var/run/softflowd.pid)"
+    },
+    {
+     "line": 11,
+     "text": "                          (default: /var/run/softflowd.ctl)"
+    },
+    {
+     "line": 15,
+     "text": "  -T full|port|proto|ip|  Set flow tracking level (default: full)"
+    },
+    {
+     "line": 40,
+     "text": "Valid timeout names and default values:"
+    },
+    {
+     "line": 41,
+     "text": "  tcp     (default   3600)  tcp.rst (default    120)  tcp.fin (default    300)"
+    },
+    {
+     "line": 42,
+     "text": "  udp     (default    300)  icmp    (default    300)  general (default   3600)"
+    },
+    {
+     "line": 43,
+     "text": "  maxlife (default 604800)  expint  (default     60)"
+    }
+   ],
+   "help_sha256": "0C676B5B4930CB6049797344A1CB9F57D03BDFB3E3CCEC7C3EE87AE127D8A426",
+   "help_text": "Usage: softflowd [options] [bpf_program]\nThis is softflowd version 1.1.1. Valid commandline options:\n  -i [idx:]interface      Specify interface to listen on\n  -r pcap_file            Specify packet capture file to read\n  -t timeout=time         Specify named timeout\n  -m max_flows            Specify maximum number of flows to track (default 8192)\n  -n host:port            Send Cisco NetFlow(tm)-compatible packets to host:port\n  -p pidfile              Record pid in specified file\n                          (default: /var/run/softflowd.pid)\n  -c socketfile           Location of control socket\n                          (default: /var/run/softflowd.ctl)\n  -v 1|5|9|10|psamp       NetFlow export packet version\n                          10 means IPFIX and psamp means PSAMP (packet sampling)\n  -L hoplimit             Set TTL/hoplimit for export datagrams\n  -T full|port|proto|ip|  Set flow tracking level (default: full)\n     vlan                 (\"vlan\" tracking means \"full\" tracking with vlanid)\n     ether                (\"ether\" tracking means \"vlan\" tracking with ether header)\n  -H                      Specify MAC Address to determine direction (requires -T ether)\n  -6                      Track IPv6 flows, regardless of whether selected \n                          NetFlow export protocol supports it\n  -d                      Don't daemonise (run in foreground)\n  -D                      Debug mode: foreground + verbosity + track v6 flows\n  -P udp|tcp|sctp         Specify transport layer protocol for exporting packets\n  -A sec|milli|micro|nano Specify absolute time format form exporting records\n  -s sampling_rate        Specify periodical sampling rate (denominator)\n  -B bytes                Libpcap buffer size in bytes\n  -b                      Bidirectional mode in IPFIX (-b work with -v 10)\n  -a                      Adjusting time for reading pcap file (-a work with -r)\n  -C capture_length       Specify length for packet capture (snaplen)\n  -l                      Load balancing mode for multiple destinations\n  -R receive_port         Specify port number for PSAMP receive mode\n  -N                      Disable promiscuous mode\n  -S send_interface_name  Specify send interface name\n  -x                      Specify number of MPLS labels\n  -I                      Specify seconds for reinitialize boot time\n  -g                      Gauge cpu clock for benchmark\n  -e                      Specify Exporter IP (IPv4 or IPv6) address\n  -h                      Display this help\n\nValid timeout names and default values:\n  tcp     (default   3600)  tcp.rst (default    120)  tcp.fin (default    300)\n  udp     (default    300)  icmp    (default    300)  general (default   3600)\n  maxlife (default 604800)  expint  (default     60)\n\n"
+  }
+ }
+}

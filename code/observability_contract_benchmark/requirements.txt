@@ -1,0 +1,9 @@
+# Python 3.12.
+# The generator, the four rules, the evaluator, the bootstrap and the validators
+# use the Python standard library only.
+# Matched-coverage comparison: versions of the run environment of 2026-11-01.
+numpy==2.1.3
+scipy==1.14.1
+scikit-learn==1.5.2
+# Figure source (Figure 2): the version used to redraw the figure for this release.
+matplotlib==3.11.1

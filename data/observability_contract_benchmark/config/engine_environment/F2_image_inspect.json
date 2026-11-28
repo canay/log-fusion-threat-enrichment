@@ -1,0 +1,69 @@
+[
+    {
+        "Id": "sha256:e4ddf0dad095dce818dc1849c077e2aced76be6ba30119f1c724e8610b492861",
+        "RepoTags": [
+            "fw3/softflowd-nfdump-full-r3-stable-probe:commit-222999d",
+            "fw3/softflowd-nfdump-r23:commit-222999d"
+        ],
+        "RepoDigests": [
+            "fw3/softflowd-nfdump-full-r3-stable-probe@sha256:e4ddf0dad095dce818dc1849c077e2aced76be6ba30119f1c724e8610b492861",
+            "fw3/softflowd-nfdump-r23@sha256:e4ddf0dad095dce818dc1849c077e2aced76be6ba30119f1c724e8610b492861"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-08-26T22:38:50.396715528+03:00",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "DEBIAN_FRONTEND=noninteractive",
+                "TZ=UTC"
+            ],
+            "Labels": {
+                "org.opencontainers.image.version": "24.04"
+            }
+        },
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Size": 58030222,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:646eea22414270d74b0c9e9d6d3b9550701ae62e658a099825d4d15045a3630b",
+                "sha256:900640ae83ffdf7767f726820aafea26e667d98125173fe1e3ae2ac0277ca4b5",
+                "sha256:fcac3425541425896d86b0b1bc8e45038da4175441767378a3b5ce3c4997a2c3",
+                "sha256:4774ee81e172c864ffd028211c72f0c27a24ebbadfad1e6d7fa68d1cb19d76ab",
+                "sha256:0bb0d16ec79a9e017d8b875d7c120a38c40fe7d0b90fd58082fa7881e06ec356"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-08-27T23:17:40.02090906Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:e4ddf0dad095dce818dc1849c077e2aced76be6ba30119f1c724e8610b492861",
+            "size": 1243,
+            "annotations": {
+                "config.digest": "sha256:95ce279b8aa550545c6ea1a202e26b28d7cfdb980e5ef755db92d3dab7e656ca"
+            }
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "0jafm9u4koi4015dj1a7zav9c",
+                    "CreatedAt": "2026-08-28T00:44:00.303396617+03:00"
+                },
+                {
+                    "Ref": "iw37e6dizci15fg8aud7327kf",
+                    "CreatedAt": "2026-08-27T18:45:11.425321657+03:00"
+                },
+                {
+                    "Ref": "lyorqqf8sj9hbpfgn89opg7ng",
+                    "CreatedAt": "2026-08-28T02:17:40.03194676+03:00"
+                },
+                {
+                    "Ref": "xadzxyhb5bobfu8zapl6mnlvx",
+                    "CreatedAt": "2026-08-27T18:45:10.83547414+03:00"
+                }
+            ]
+        }
+    }
+]

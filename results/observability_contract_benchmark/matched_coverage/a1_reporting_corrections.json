@@ -1,0 +1,395 @@
+{
+ "a1_6_holm_family_of_4": [
+  {
+   "arm": "reuse_gap",
+   "engine": "T1",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   },
+   "pipeline": "F1",
+   "raw_p": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   }
+  },
+  {
+   "arm": "reuse_gap",
+   "engine": "T1",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   },
+   "pipeline": "F2",
+   "raw_p": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   }
+  },
+  {
+   "arm": "reuse_gap",
+   "engine": "T2",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   },
+   "pipeline": "F1",
+   "raw_p": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   }
+  },
+  {
+   "arm": "reuse_gap",
+   "engine": "T2",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   },
+   "pipeline": "F2",
+   "raw_p": {
+    "L1": null,
+    "L2": null,
+    "L4": null,
+    "L5": null
+   }
+  },
+  {
+   "arm": "clock_understated_collision",
+   "engine": "T1",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": null
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": null
+   },
+   "pipeline": "F1",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": null
+   }
+  },
+  {
+   "arm": "clock_understated_collision",
+   "engine": "T1",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": null
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": null
+   },
+   "pipeline": "F2",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": null
+   }
+  },
+  {
+   "arm": "clock_understated_collision",
+   "engine": "T2",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": null
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": null
+   },
+   "pipeline": "F1",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": null
+   }
+  },
+  {
+   "arm": "clock_understated_collision",
+   "engine": "T2",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": null
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": null
+   },
+   "pipeline": "F2",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": null
+   }
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "engine": "T1",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.0625,
+    "L4": null,
+    "L5": 0.0625
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": 0.125
+   },
+   "pipeline": "F1",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": 0.03125
+   }
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "engine": "T1",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.0625,
+    "L4": null,
+    "L5": 0.0625
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": 0.125
+   },
+   "pipeline": "F2",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": 0.03125
+   }
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "engine": "T2",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.0625,
+    "L4": null,
+    "L5": 0.0625
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": 0.125
+   },
+   "pipeline": "F1",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": 0.03125
+   }
+  },
+  {
+   "arm": "nat_false_fresh_collision",
+   "engine": "T2",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.0625,
+    "L4": null,
+    "L5": 0.0625
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": 0.125
+   },
+   "pipeline": "F2",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": 0.03125
+   }
+  },
+  {
+   "arm": "combined_stress",
+   "engine": "T1",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.0625,
+    "L4": null,
+    "L5": 0.0625
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": 0.125
+   },
+   "pipeline": "F1",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": 0.03125
+   }
+  },
+  {
+   "arm": "combined_stress",
+   "engine": "T1",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.0625,
+    "L4": null,
+    "L5": 0.0625
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": 0.125
+   },
+   "pipeline": "F2",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": 0.03125
+   }
+  },
+  {
+   "arm": "combined_stress",
+   "engine": "T2",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.0625,
+    "L4": null,
+    "L5": 0.0625
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": 0.125
+   },
+   "pipeline": "F1",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": 0.03125
+   }
+  },
+  {
+   "arm": "combined_stress",
+   "engine": "T2",
+   "frozen_output_holm_over_computed_tests": {
+    "L1": null,
+    "L2": 0.0625,
+    "L4": null,
+    "L5": 0.0625
+   },
+   "holm_adjusted_family_of_4": {
+    "L1": null,
+    "L2": 0.125,
+    "L4": null,
+    "L5": 0.125
+   },
+   "pipeline": "F2",
+   "raw_p": {
+    "L1": null,
+    "L2": 0.03125,
+    "L4": null,
+    "L5": 0.03125
+   }
+  }
+ ],
+ "frozen_results_sha256": "BE45958A464708B4EDBA04406C16AAD432D9A56789A390C37261D4B3E5BCF563",
+ "protocol_items": [
+  "A1.6.2 Holm over the family fixed at step 0",
+  "A1.5.3 not_supported sentence for every counterexample"
+ ],
+ "rq3_closing_clause": "the headline is narrowed to the four rules.",
+ "rq3_not_supported_instances": [
+  "Comparator L4 reduced silent unsafe acceptance by 144 of 144 pairs in nat_false_fresh_collision (T1/F1) at matched coverage",
+  "Comparator L4 reduced silent unsafe acceptance by 144 of 144 pairs in nat_false_fresh_collision (T1/F2) at matched coverage",
+  "Comparator L4 reduced silent unsafe acceptance by 144 of 144 pairs in nat_false_fresh_collision (T2/F1) at matched coverage",
+  "Comparator L4 reduced silent unsafe acceptance by 144 of 144 pairs in nat_false_fresh_collision (T2/F2) at matched coverage",
+  "Comparator L5 reduced silent unsafe acceptance by 22 of 144 pairs in nat_false_fresh_collision (T1/F1) at matched coverage",
+  "Comparator L5 reduced silent unsafe acceptance by 22 of 144 pairs in nat_false_fresh_collision (T1/F2) at matched coverage",
+  "Comparator L5 reduced silent unsafe acceptance by 22 of 144 pairs in nat_false_fresh_collision (T2/F1) at matched coverage",
+  "Comparator L5 reduced silent unsafe acceptance by 22 of 144 pairs in nat_false_fresh_collision (T2/F2) at matched coverage",
+  "Comparator L4 reduced silent unsafe acceptance by 144 of 144 pairs in combined_stress (T1/F1) at matched coverage",
+  "Comparator L4 reduced silent unsafe acceptance by 144 of 144 pairs in combined_stress (T1/F2) at matched coverage",
+  "Comparator L4 reduced silent unsafe acceptance by 144 of 144 pairs in combined_stress (T2/F1) at matched coverage",
+  "Comparator L4 reduced silent unsafe acceptance by 144 of 144 pairs in combined_stress (T2/F2) at matched coverage",
+  "Comparator L5 reduced silent unsafe acceptance by 112 of 144 pairs in combined_stress (T1/F2) at matched coverage",
+  "Comparator L5 reduced silent unsafe acceptance by 112 of 144 pairs in combined_stress (T2/F2) at matched coverage"
+ ],
+ "why": "post-result reporting defects in r1_eval.py found by the executor: (1) holm() used the number of computed p-values as m; the family is fixed at step 0 (L1, L2, L4, L5) and is never reduced after results; (2) the RQ3 sentence instantiated only the first counterexample. Neither changes a label."
+}

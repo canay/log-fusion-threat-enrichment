@@ -1,0 +1,64 @@
+{
+  "additive_block": {
+    "adjudication_sha256": "0533538DF8EA037CF7C5714CD3ECFAA16533643760CB676320A6F4A7008EBBED",
+    "adjudicator_sha256": "F61DE70F20EB588FE72B16414F7BB9950A77A92F3B31E8689908A775C325064C",
+    "basis": "schema-aware-leakage-basis",
+    "canonical_scientific_record": "frozen FAIL plus its authorized adjudication",
+    "central_guard_verify_output": "PASS",
+    "independent_review_authorization_stdout_sha256": "B36914A8575B2111BA3E0677F57AE2D07AE02D8CACC88A12AC70780C6408307C",
+    "independent_review_authorization_terminal_sha256": "04056E9A73EB5A611E7E242F68015763E6F9D3CF9D5ACF439B626C107D2FEEA1",
+    "independent_review_verdict": "AUTHORIZE_SCHEMA_AWARE_LEAKAGE_ADJUDICATION",
+    "community_id_recomputation_basis": "The independent review reproduced all three flagged Community-ID v1 Base64 payloads from public 5-tuples.",
+    "date_time": "2026-08-28 03:20 +03:00",
+    "functional_csv_header_control": "The independent review exercised the CSV-header detection path on synthetic arm and seed headers.",
+    "known_scope_limits": [
+      "The structured scanner does not classify forbidden field names appearing only as values.",
+      "The structured scanner does not detect private identifiers embedded without lexical boundaries.",
+      "Both residual dimensions remain covered by the preserved whole-file superset scan; its only six hits are individually explained Community-ID payload substrings."
+    ],
+    "label": "NON_CANONICAL_POST_ADJUDICATION_ALIAS",
+    "manuscript_evidence": false,
+
+    "operation_id": "fw3-postrun-evidence-closure-20260828",
+    "original_fail_sha256": "0B5B88E71782D997E6D99513476BD5F803FDEB236C235C82CBD0F98FE1533070",
+    "original_public_leakage": false,
+    "original_status": "FAIL"
+
+  },
+  "additive_root_path": "_post_adjudication",
+  "alias_sha256": "ED4AE0EA22327BF64F8AC7253B20A9CC69905169979C17D1A5783EA2E06F0760",
+  "canonical_and_frozen_byte_identical": true,
+  "canonical_sha256_after": "0B5B88E71782D997E6D99513476BD5F803FDEB236C235C82CBD0F98FE1533070",
+  "canonical_sha256_before": "0B5B88E71782D997E6D99513476BD5F803FDEB236C235C82CBD0F98FE1533070",
+  "changed_existing_paths": [
+    {
+      "after": true,
+      "before": false,
+      "path": "checks.public_leakage"
+    },
+    {
+      "after": "PASS",
+      "before": "FAIL",
+      "path": "status"
+    }
+  ],
+  "date_time": "2026-08-28 03:20 +03:00",
+  "frozen_sha256_after": "0B5B88E71782D997E6D99513476BD5F803FDEB236C235C82CBD0F98FE1533070",
+  "frozen_sha256_before": "0B5B88E71782D997E6D99513476BD5F803FDEB236C235C82CBD0F98FE1533070",
+  "label": "NON_CANONICAL_POST_ADJUDICATION_ALIAS",
+  "leakage_findings_retained_verbatim": true,
+  "manuscript_evidence": false,
+
+  "operation_id": "fw3-postrun-evidence-closure-20260828",
+  "output_hashes_verification": {
+    "entry_count": 731,
+    "manifest_sha256": "9B997DA4F9A90E46F7AE1E938253CE0C14E646CD00D0032E1A8A975A586CEF8A",
+    "mismatches": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "public_inputs_file_count": 720,
+  "public_inputs_tree_sha256": "4AA3E3E53DFCF92400F17A3A5FD1A2762FF0AB77455A5FAC3ACDAAA43FE0A02E",
+  "status": "PASS"
+
+}

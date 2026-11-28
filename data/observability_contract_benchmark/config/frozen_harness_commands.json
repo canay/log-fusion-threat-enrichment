@@ -1,0 +1,278 @@
+{
+ "harness": "<project>/<runs>/default_profile_arm/inputs/r3env/harness/run_full_r3_relaunch2_phased.sh",
+ "lines": [
+  {
+   "line": 19,
+   "text": "t1_tag=jasonish/suricata:7.0.17"
+  },
+  {
+   "line": 20,
+   "text": "t2_tag=jasonish/suricata:8.0.6"
+  },
+  {
+   "line": 21,
+   "text": "f1_tag=fw3/nfdump-r22:ubuntu24.04"
+  },
+  {
+   "line": 22,
+   "text": "f2_tag=fw3/softflowd-nfdump-r23:commit-222999d"
+  },
+  {
+   "line": 141,
+   "text": "  docker ps -a --filter name=fw3r3_ -q | xargs -r docker rm -f >/dev/null 2>&1"
+  },
+  {
+   "line": 197,
+   "text": "  label=\"$1\"; action=\"$2\"; before=\"$3\"; after=\"$4\"; image_id=\"$5\""
+  },
+  {
+   "line": 198,
+   "text": "  printf '%s|%s|%s|%s|%s|%s\\n' \"$(date --iso-8601=seconds)\" \"$label\" \"$action\" \"$before\" \"$after\" \"$image_id\" >>\"$attempt/env/image_acquisition.psv\""
+  },
+  {
+   "line": 213,
+   "text": "  timeout --signal=TERM --kill-after=30s \"${per_invocation_timeout_s}s\" docker run --cidfile \"$cidfile\" --name \"$name\" \"$@\" >\"$log\" 2>&1 &"
+  },
+  {
+   "line": 225,
+   "text": "    active_compute_pid=$(docker inspect --format '{{.State.Pid}}' \"$cid\" 2>/dev/null || true)"
+  },
+  {
+   "line": 231,
+   "text": "      \"/sys/fs/cgroup/system.slice/docker-${cid}.scope/memory.peak\" \\"
+  },
+  {
+   "line": 232,
+   "text": "      \"/sys/fs/cgroup/docker/${cid}/memory.peak\"; do"
+  },
+  {
+   "line": 260,
+   "text": "  docker inspect \"$name\" >\"$inspect\" 2>/dev/null || true"
+  },
+  {
+   "line": 261,
+   "text": "  docker rm -f \"$name\" >/dev/null 2>&1 || true"
+  },
+  {
+   "line": 277,
+   "text": "  seed=\"$1\"; arm=\"$2\"; engine=\"$3\"; image_id=\"$4\"; command_text=\"$5\""
+  },
+  {
+   "line": 278,
+   "text": "  python3 - \"$input\" \"$attempt\" \"$seed\" \"$arm\" \"$engine\" \"$image_id\" \"$command_text\" \"$0\" <<'PY' >>\"$attempt/env/invocation_bindings.ndjson\""
+  },
+  {
+   "line": 281,
+   "text": "seed, arm, engine, image_id, command_text = int(sys.argv[3]), sys.argv[4], sys.argv[5], sys.argv[6], sys.argv[7]"
+  },
+  {
+   "line": 292,
+   "text": "    \"T1\": input_root / \"configs/official_engine_images_r22.json\","
+  },
+  {
+   "line": 293,
+   "text": "    \"T2\": input_root / \"configs/official_engine_images_r22.json\","
+  },
+  {
+   "line": 294,
+   "text": "    \"F1\": input_root / \"docker/nfdump.Dockerfile\","
+  },
+  {
+   "line": 295,
+   "text": "    \"F2\": input_root / \"docker/softflowd-nfdump.Dockerfile\","
+  },
+  {
+   "line": 314,
+   "text": "    \"seed\": seed, \"arm\": arm, \"engine\": engine, \"image_id\": image_id,"
+  },
+  {
+   "line": 338,
+   "text": "printf 'timestamp|label|action|available_kb_before|available_kb_after|image_id\\n' >\"$attempt/env/image_acquisition.psv\""
+  },
+  {
+   "line": 399,
+   "text": "    print(f\"{row['seed']}\\t{row['arm']}\\t{row['pool_id']}\\t{row['threat_pcap']}\\t{row['traffic_pcap']}\\t{row['contract']}\\t{row['nfpcapd_active_timeout_s']}\\t{row['nfpcapd_inactive_timeout_s']}\\t{row['softflowd_timeout_spec']}\")"
+  },
+  {
+   "line": 408,
+   "text": "  run_host_phase \"$engine/pull\" bash -lc \"docker pull '$tag' >'$attempt/env/${engine}_pull.log' 2>&1\""
+  },
+  {
+   "line": 409,
+   "text": "  image_id=$(docker image inspect --format '{{.Id}}' \"$tag\")"
+  },
+  {
+   "line": 410,
+   "text": "  test \"$image_id\" = \"$expected\""
+  },
+  {
+   "line": 412,
+   "text": "  record_acquisition \"$engine\" pull \"$before\" \"$after\" \"$image_id\""
+  },
+  {
+   "line": 413,
+   "text": "  docker image inspect \"$image_id\" >\"$attempt/env/${engine}_image_inspect.json\""
+  },
+  {
+   "line": 414,
+   "text": "  docker run --rm --network none \"$image_id\" -V >\"$attempt/env/${engine}_version.txt\" 2>&1"
+  },
+  {
+   "line": 419,
+   "text": "run_host_phase F1/build bash -lc \"docker build --pull=false --provenance=false --sbom=false -f '$input/docker/nfdump.Dockerfile' -t '$f1_tag' '$input/docker' >'$attempt/env/F1_build.log' 2>&1\""
+  },
+  {
+   "line": 420,
+   "text": "f1_id=$(docker image inspect --format '{{.Id}}' \"$f1_tag\")"
+  },
+  {
+   "line": 424,
+   "text": "docker image inspect \"$f1_id\" >\"$attempt/env/F1_image_inspect.json\""
+  },
+  {
+   "line": 425,
+   "text": "docker run --rm --network none \"$f1_id\" nfdump -V >\"$attempt/env/F1_version.txt\" 2>&1"
+  },
+  {
+   "line": 429,
+   "text": "run_host_phase F2/build bash -lc \"docker build --pull=false --provenance=false --sbom=false --build-arg SOFTFLOWD_COMMIT=222999df35407b834c8549549e5878875d8ca8f4 -f '$input/docker/softflowd-nfdump.Dockerfile' -t '$f2_tag' '$input/docker' >'$attempt/env/F2_build.log' 2>&1\""
+  },
+  {
+   "line": 430,
+   "text": "f2_id=$(docker image inspect --format '{{.Id}}' \"$f2_tag\")"
+  },
+  {
+   "line": 434,
+   "text": "docker image inspect \"$f2_id\" >\"$attempt/env/F2_image_inspect.json\""
+  },
+  {
+   "line": 435,
+   "text": "docker run --rm --network none \"$f2_id\" nfdump -V >\"$attempt/env/F2_nfdump_version.txt\" 2>&1"
+  },
+  {
+   "line": 436,
+   "text": "docker run --rm --network none \"$f2_id\" softflowd -h >\"$attempt/env/F2_softflowd_help.txt\" 2>&1 || true"
+  },
+  {
+   "line": 440,
+   "text": "for threat_spec in \"T1|$t1_expected|suricata_7\" \"T2|$t2_expected|suricata_8\"; do"
+  },
+  {
+   "line": 441,
+   "text": "  IFS='|' read -r engine image_id folder <<<\"$threat_spec\""
+  },
+  {
+   "line": 444,
+   "text": "    --cpus=2 --memory=4g --pids-limit=512 --network none -e TZ=UTC -v \"$root:/work\" --entrypoint sh \"$image_id\" -lc \\"
+  },
+  {
+   "line": 445,
+   "text": "    'suricata \"$@\"; rc=$?; sleep 0.5; exit \"$rc\"' -- \\"
+  },
+  {
+   "line": 455,
+   "text": "  \"nfpcapd -r '/work/input_revision10_full_r3_relaunch2/local_full_r3/corpus_revision1/$smoke_traffic' -w '/work/full_run/attempt22_full_r3_single_revision_relaunch2/smoke/f1/flows' -e '$smoke_active,$smoke_inactive' -t 60 && nfdump -R '/work/full_run/attempt22_full_r3_single_revision_relaunch2/smoke/f1/flows' -N -q -o 'fmt:%tsr|%ter|%sa|%da|%sp|%dp|%pr|%ipkt|%ibyt|%opkt|%obyt|%fl' >'/work/full_run/attempt22_full_r3_single_revision_relaunch2/smoke/f1/nfdump_private.psv'\""
+  },
+  {
+   "line": 458,
+   "text": "  \"set -eu; nfcapd -w '/work/full_run/attempt22_full_r3_single_revision_relaunch2/smoke/f2/flows' -p 9912 -t 60 >'/work/full_run/attempt22_full_r3_single_revision_relaunch2/smoke/f2/nfcapd.log' 2>&1 & collector=\\$!; sleep 1; softflowd -r '/work/input_revision10_full_r3_relaunch2/local_full_r3/corpus_revision1/$smoke_traffic' -n '127.0.0.1:9912' -v 10 -m 100000 -A milli -t '$smoke_soft' >'/work/full_run/attempt22_full_r3_single_revision_relaunch2/smoke/f2/softflowd.log' 2>&1; sleep 1; kill -TERM \\\"\\$collector\\\" || true; wait \\\"\\$collector\\\" || true; nfdump -R '/work/full_run/attempt22_full_r3_single_revision_relaunch2/smoke/f2/flows' -N -q -o 'fmt:%tsr|%ter|%sa|%da|%sp|%dp|%pr|%ipkt|%ibyt|%opkt|%obyt|%fl' >'/work/full_run/attempt22_full_r3_single_revision_relaunch2/smoke/f2/nfdump_private.psv'\""
+  },
+  {
+   "line": 465,
+   "text": "    root / \"smoke/suricata_7/eve.json\","
+  },
+  {
+   "line": 466,
+   "text": "    root / \"smoke/suricata_8/eve.json\","
+  },
+  {
+   "line": 467,
+   "text": "    root / \"smoke/f1/nfdump_private.psv\","
+  },
+  {
+   "line": 468,
+   "text": "    root / \"smoke/f2/nfdump_private.psv\","
+  },
+  {
+   "line": 494,
+   "text": "python3 - \"$config\" \"$smoke_started\" \"$smoke_ended\" \"$attempt/smoke/f2/nfdump_private.psv\" \"$corpus/$smoke_traffic\" \"$attempt/DURABILITY_SMOKE.json\" \"$attempt/PRELAUNCH_REPORT.json\" <<'PY'"
+  },
+  {
+   "line": 530,
+   "text": "for threat_spec in \"T1|$t1_expected|suricata_7\" \"T2|$t2_expected|suricata_8\"; do"
+  },
+  {
+   "line": 531,
+   "text": "  IFS='|' read -r engine image_id folder <<<\"$threat_spec\""
+  },
+  {
+   "line": 543,
+   "text": "      --cpus=2 --memory=4g --pids-limit=512 --network none -e TZ=UTC -v \"$root:/work\" --entrypoint sh \"$image_id\" -lc \\"
+  },
+  {
+   "line": 544,
+   "text": "      'suricata \"$@\"; rc=$?; sleep 0.5; exit \"$rc\"' -- \\"
+  },
+  {
+   "line": 556,
+   "text": "    command_text=\"sh -lc post-suricata-tail-hold=0.5s; suricata -r /work/input_revision10_full_r3_relaunch2/local_full_r3/corpus_revision1/$threat_rel -S /work/input_revision10_full_r3_relaunch2/rules/fw3_r23.rules -l /work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/$folder.partial --runmode=single --set outputs.1.eve-log.community-id=true; atomic-rename-to=$folder\""
+  },
+  {
+   "line": 557,
+   "text": "    bind_invocation \"$seed\" \"$arm\" \"$engine\" \"$image_id\" \"$command_text\""
+  },
+  {
+   "line": 574,
+   "text": "    \"nfpcapd -r '/work/input_revision10_full_r3_relaunch2/local_full_r3/corpus_revision1/$traffic_rel' -w '/work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/f1.partial/flows' -e '$active,$inactive' -t 60 && nfdump -R '/work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/f1.partial/flows' -N -q -o 'fmt:%tsr|%ter|%sa|%da|%sp|%dp|%pr|%ipkt|%ibyt|%opkt|%obyt|%fl' >'/work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/f1.partial/nfdump_private.psv'\""
+  },
+  {
+   "line": 577,
+   "text": "  test -s \"$pool/f1/nfdump_private.psv\""
+  },
+  {
+   "line": 582,
+   "text": "  command_text=\"nfpcapd -r /work/input_revision10_full_r3_relaunch2/local_full_r3/corpus_revision1/$traffic_rel -w /work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/f1.partial/flows -e $active,$inactive -t 60; nfdump private_psv; atomic-rename-to=f1\""
+  },
+  {
+   "line": 599,
+   "text": "    \"set -eu; nfcapd -w '/work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/f2.partial/flows' -p 9995 -t 60 >'/work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/f2.partial/nfcapd.log' 2>&1 & collector=\\$!; sleep 1; softflowd -r '/work/input_revision10_full_r3_relaunch2/local_full_r3/corpus_revision1/$traffic_rel' -n '127.0.0.1:9995' -v 10 -m 100000 -A milli -t '$soft_timeout' >'/work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/f2.partial/softflowd.log' 2>&1; sleep 1; kill -TERM \\\"\\$collector\\\" || true; wait \\\"\\$collector\\\" || true; nfdump -R '/work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/f2.partial/flows' -N -q -o 'fmt:%tsr|%ter|%sa|%da|%sp|%dp|%pr|%ipkt|%ibyt|%opkt|%obyt|%fl' >'/work/full_run/attempt22_full_r3_single_revision_relaunch2/raw/$seed/$arm/f2.partial/nfdump_private.psv'\""
+  },
+  {
+   "line": 602,
+   "text": "  test -s \"$pool/f2/nfdump_private.psv\""
+  },
+  {
+   "line": 603,
+   "text": "  test -s \"$pool/f2/softflowd.log\""
+  },
+  {
+   "line": 604,
+   "text": "  test -s \"$pool/f2/nfcapd.log\""
+  },
+  {
+   "line": 609,
+   "text": "  command_text=\"nfcapd partial/loopback:9995; softflowd -r /work/input_revision10_full_r3_relaunch2/local_full_r3/corpus_revision1/$traffic_rel -n 127.0.0.1:9995 -v 10 -m 100000 -A milli -t $soft_timeout; nfdump private_psv; atomic-rename-to=f2\""
+  },
+  {
+   "line": 619,
+   "text": "find \"$attempt/raw\" -type f \\( -name eve.json -o -name nfdump_private.psv -o -name softflowd.log -o -name nfcapd.log \\) -print0 | sort -z | xargs -0 sha256sum >\"$attempt/RAW_HASHES.sha256\""
+  },
+  {
+   "line": 652,
+   "text": "for line in (root / \"env/image_acquisition.psv\").read_text().splitlines()[1:]:"
+  },
+  {
+   "line": 653,
+   "text": "    ts, label, action, before, after, image_id = line.split(\"|\", 5)"
+  },
+  {
+   "line": 654,
+   "text": "    acquisition.append({\"timestamp\": ts, \"label\": label, \"action\": action, \"available_kb_before\": int(before), \"available_kb_after\": int(after), \"consumed_kb\": max(0, int(before)-int(after)), \"image_id\": image_id})"
+  },
+  {
+   "line": 659,
+   "text": "report = {\"status\": \"PASS\" if status else \"FAIL\", \"input_bytes\": input_bytes, \"raw_output_bytes\": raw_bytes, \"attempt_bytes\": attempt_bytes, \"total_wall_time_s\": wall, \"maximum_invocation_elapsed_s\": maximum, \"minimum_available_bytes\": minimum_available_bytes, \"max_cgroup_memory_peak_bytes\": peak, \"image_acquisition\": acquisition, \"manuscript_evidence\": False}"
+  }
+ ],
+ "sha256": "424249D841D8A290DD54AD915B3229FBBB0BA7CE11B08B12198AA6D6F4938257"
+}

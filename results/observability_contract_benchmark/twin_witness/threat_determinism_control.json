@@ -1,0 +1,283 @@
+{
+ "all_units_equal": true,
+ "control": "6.6: public threat tables from today's T1 and T2 output against the frozen public threat tables, field by field in event-identifier order; Suricata's per-process flow_id is excluded",
+ "fields_compared": [
+  "event_id",
+  "src_ip",
+  "src_port",
+  "dest_ip",
+  "dest_port",
+  "proto",
+  "timestamp_epoch",
+  "community_id"
+ ],
+ "per_unit": [
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260901/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260901",
+   "table": "out/reuse_gap/public_inputs/24887B7172CA46D8EC25/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260901/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260901",
+   "table": "out/reuse_gap/public_inputs/24887B7172CA46D8EC25/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260902/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260902",
+   "table": "out/reuse_gap/public_inputs/6A717115CC7F0DBFF985/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260902/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260902",
+   "table": "out/reuse_gap/public_inputs/6A717115CC7F0DBFF985/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260903/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260903",
+   "table": "out/reuse_gap/public_inputs/21042F43E082F63E6150/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260903/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260903",
+   "table": "out/reuse_gap/public_inputs/21042F43E082F63E6150/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260904/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260904",
+   "table": "out/reuse_gap/public_inputs/7CC6D73786B2D76AE9D4/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260904/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260904",
+   "table": "out/reuse_gap/public_inputs/7CC6D73786B2D76AE9D4/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260905/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260905",
+   "table": "out/reuse_gap/public_inputs/C17A385DBBCACF9C1FE5/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260905/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260905",
+   "table": "out/reuse_gap/public_inputs/C17A385DBBCACF9C1FE5/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260906/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260906",
+   "table": "out/reuse_gap/public_inputs/9195C8F46256630EB6B1/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260906/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260906",
+   "table": "out/reuse_gap/public_inputs/9195C8F46256630EB6B1/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260907/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260907",
+   "table": "out/reuse_gap/public_inputs/2CFE99EB8460F553B4C4/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260907/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260907",
+   "table": "out/reuse_gap/public_inputs/2CFE99EB8460F553B4C4/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260908/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260908",
+   "table": "out/reuse_gap/public_inputs/9165C4603F9796C4BDB4/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260908/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260908",
+   "table": "out/reuse_gap/public_inputs/9165C4603F9796C4BDB4/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260909/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260909",
+   "table": "out/reuse_gap/public_inputs/B2D8F065327AE8260DBA/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260909/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260909",
+   "table": "out/reuse_gap/public_inputs/B2D8F065327AE8260DBA/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260910/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260910",
+   "table": "out/reuse_gap/public_inputs/A044BA4AC33A94AF98C6/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260910/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260910",
+   "table": "out/reuse_gap/public_inputs/A044BA4AC33A94AF98C6/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260911/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260911",
+   "table": "out/reuse_gap/public_inputs/CED989EF2862B19E6FC4/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260911/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260911",
+   "table": "out/reuse_gap/public_inputs/CED989EF2862B19E6FC4/threat_T2.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T1",
+   "equal": true,
+   "output": "raw/twin/20260912/reuse_gap/t1/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260912",
+   "table": "out/reuse_gap/public_inputs/AA857604171901E2CC7F/threat_T1.csv"
+  },
+  {
+   "differences": [],
+   "engine": "T2",
+   "equal": true,
+   "output": "raw/twin/20260912/reuse_gap/t2/eve.json",
+   "reason": null,
+   "rows_frozen": 24,
+   "rows_today": 24,
+   "seed": "20260912",
+   "table": "out/reuse_gap/public_inputs/AA857604171901E2CC7F/threat_T2.csv"
+  }
+ ],
+ "threat_tables_used_for_decisions": "today",
+ "units": 24,
+ "units_equal": 24
+}

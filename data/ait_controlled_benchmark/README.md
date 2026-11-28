@@ -26,5 +26,3 @@ The benchmark runner does not open `labels.csv`; it is retained in the
 publisher-defined download set only. Verify every SHA-256 value before running
 the preflight. No raw archive or expanded row-level AIT record is part of the
 curated Git package.
-
-<!-- Date/time: 2026-08-10 04:03 +03:00 | Tool: Codex | Model: GPT-5 | Operation ID: fw3-comcom-ait-integration-public-repo-20260810 -->

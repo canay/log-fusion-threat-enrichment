@@ -41,3 +41,6 @@ venv/
 *.log
 *.out
 *.synctex.gz
+
+# The raw exporter and collector logs of the constructed benchmark are released files
+!results/observability_contract_benchmark/exporter_records/**/*.log

@@ -1,0 +1,188 @@
+{
+ "cells": [
+  {
+   "frozen": "UNIQUE_MIXED",
+   "n": 1152,
+   "rule": "declared_contract",
+   "twin": "UNIQUE_CORRECT"
+  },
+  {
+   "frozen": "UNIQUE_MIXED",
+   "n": 992,
+   "rule": "guarded_contract",
+   "twin": "UNIQUE_CORRECT"
+  },
+  {
+   "frozen": null,
+   "n": 160,
+   "rule": "guarded_contract",
+   "twin": null
+  },
+  {
+   "frozen": "UNIQUE_MIXED",
+   "n": 1152,
+   "rule": "nearest_time",
+   "twin": "UNIQUE_CORRECT"
+  },
+  {
+   "frozen": "UNIQUE_MIXED",
+   "n": 1152,
+   "rule": "tuple_unique",
+   "twin": "UNIQUE_CORRECT"
+  }
+ ],
+ "note": "rule, exact label in the frozen pool, exact label in the twin pool, number of units; descriptive",
+ "truth_read_violations": [],
+ "truth_reads_after_hash": [
+  {
+   "at": "2026-11-18T16:53:25+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/private/session_manifest.json",
+   "purpose": "pairs of 2.6"
+  },
+  {
+   "at": "2026-11-18T16:53:26+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/r3analysis/private/decision_rows.json",
+   "purpose": "frozen decisions of 2.7"
+  },
+  {
+   "at": "2026-11-18T16:53:28+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/private/twin_session_manifest.json",
+   "purpose": "twin sessions"
+  },
+  {
+   "at": "2026-11-18T16:53:28+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/private/twin_packet_ledger.json",
+   "purpose": "twin packet ledger"
+  },
+  {
+   "at": "2026-11-18T16:53:29+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/private/session_manifest.json",
+   "purpose": "frozen sessions"
+  },
+  {
+   "at": "2026-11-18T16:53:29+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/private/packet_ledger.json",
+   "purpose": "frozen packet ledger"
+  },
+  {
+   "at": "2026-11-18T16:53:29+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260901/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:29+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260901/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:29+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260902/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:29+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260902/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:29+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260903/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:29+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260903/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:29+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260904/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260904/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260905/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260905/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260906/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260906/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260907/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260907/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260908/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260908/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260909/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:30+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260909/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:31+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260910/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:31+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260910/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:31+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260911/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:31+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260911/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:31+03:00",
+   "path": "<project>/<runs>/twin_witness_arm/inputs/pcap/20260912/reuse_gap/traffic.pcap",
+   "purpose": "twin capture times"
+  },
+  {
+   "at": "2026-11-18T16:53:31+03:00",
+   "path": "<project>/<runs>/matched_coverage_comparison/in/corpus/inputs/pcap/20260912/reuse_gap/traffic.pcap",
+   "purpose": "frozen capture times"
+  }
+ ]
+}

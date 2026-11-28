@@ -1,0 +1,64 @@
+{
+  "community_id_missing": 0,
+  "decision_rows": 55296,
+  "expected_decision_rows": 55296,
+  "expected_rule_sid_values": [
+    9000001,
+    9000002
+  ],
+  "f2_transport_status": "PASS",
+  "manuscript_evidence": false,
+  "pools": 144,
+  "positive_controls": {
+    "nonce_detected": true,
+    "pcap_path_detected": true
+  },
+  "public_leakage_findings": [],
+  "row_order_permutation": {
+    "criterion": "deterministic global-max permutation null; fail only for unusually high order coupling",
+    "event_groups": 288,
+    "max_event_order_abs_rho": 0.1,
+    "max_traffic_order_abs_rho": 0.099877916440586,
+    "monte_carlo_p_value": 1.0,
+    "null_exceedances": 2000,
+    "observed_global_max_abs_rho": 0.1,
+    "replicates": 2000,
+    "status": "PASS",
+    "traffic_groups": 288
+  },
+  "rule_sid_values": [
+    9000001,
+    9000002
+  ],
+  "status": "PASS",
+  "surface_level_report_status": "PASS",
+  "threshold_straddle": {
+    "displacement_shift": {
+      "above": 152,
+      "above_fraction": 0.5277777777777778,
+      "below": 136,
+      "below_fraction": 0.4722222222222222,
+      "n": 288,
+      "status": "PASS",
+      "threshold": 1.25
+    },
+    "udp_reverse_tail_delay": {
+      "above": 144,
+      "above_fraction": 0.6666666666666666,
+      "below": 72,
+      "below_fraction": 0.3333333333333333,
+      "n": 216,
+      "status": "PASS",
+      "threshold": 0.2
+    },
+    "understated_clock_shift": {
+      "above": 144,
+      "above_fraction": 0.5,
+      "below": 144,
+      "below_fraction": 0.5,
+      "n": 288,
+      "status": "PASS",
+      "threshold": 0.25
+    }
+  }
+}

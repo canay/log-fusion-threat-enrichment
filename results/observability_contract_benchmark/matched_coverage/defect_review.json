@@ -1,0 +1,205 @@
+{
+ "dev_positive_control_sha256": "B37536252F6598C97ACD7FBDD368CE6D21144D82F5514CCE3D5A41D6FCAC43F0",
+ "disposition": "no code path contradicts the written specification of A1.1 or A1.2; every development positive-control failure is retained as a property of the method; the comparators' unsafe-arm cells are labelled by the matched-coverage check of A1.3; nothing is voided; no amendment; confirmatory decision files may be written",
+ "evidence_sha256": "B2E359DD4CE775F2ABBAAFE77A2565473A63BBF7151A58060FD15F4047A6A9EC",
+ "failing_comparators": [
+  "L1",
+  "L2",
+  "L4",
+  "L5"
+ ],
+ "failures_by_comparator_and_arm": {
+  "L1|clock_calibrated": 4,
+  "L2|clock_calibrated": 4,
+  "L2|nat_fresh": 4,
+  "L2|sessionization_udp_directionality_surface": 2,
+  "L2|unique_control": 4,
+  "L4|clock_calibrated": 4,
+  "L4|nat_fresh": 4,
+  "L4|sessionization_udp_directionality_surface": 4,
+  "L4|unique_control": 4,
+  "L5|nat_fresh": 4
+ },
+ "implementation_defects_found": [],
+ "protocol_item": "A1.7.4 defect procedure (development positive control, A1.7.1)",
+ "reviewed_at": "2026-11-01T17:38:57+0300",
+ "reviewer": "executor, operation fw3-ijnm-r1-evidence-run-20261101",
+ "reviews": {
+  "L1": {
+   "checked_against": "A1.1-L1 (30 s blocking, five fields and encodings, EM settings, t_low = 0, nonnegative t_up grid, decision rule)",
+   "code_contradicts_spec": false,
+   "measured": {
+    "F1": {
+     "L0_dev_coverage": 0.6493738819320215,
+     "best": {
+      "c_res_dev_at_theta": 0.45080500894454384,
+      "coverage_matched_dev": false,
+      "distance": 0.19856887298747766,
+      "grid_size": 6,
+      "theta_star": 0.0
+     },
+     "em_status": {
+      "component_swap": false,
+      "degenerate": false,
+      "iterations": 7,
+      "p": 0.22581458947276511,
+      "status": "tolerance_reached"
+     },
+     "positive_weight_patterns": [
+      "0,0,0,0,0",
+      "0,0,0,0,1",
+      "0,0,0,1,0",
+      "0,0,0,1,1",
+      "0,0,0,2,0",
+      "0,0,0,2,1",
+      "0,0,1,0,0",
+      "0,0,1,1,0",
+      "0,0,1,2,0",
+      "0,0,2,0,0",
+      "0,0,2,1,0",
+      "0,0,2,2,0",
+      "0,0,3,0,0",
+      "0,0,3,1,0",
+      "0,0,4,0,0",
+      "0,0,4,1,0",
+      "0,0,4,2,0",
+      "1,0,0,0,0",
+      "1,0,0,0,1",
+      "1,0,0,1,0",
+      "1,0,0,1,1",
+      "1,0,0,2,0",
+      "1,0,0,2,1",
+      "1,0,1,1,0"
+     ]
+    },
+    "F2": {
+     "L0_dev_coverage": 0.6493738819320215,
+     "best": {
+      "c_res_dev_at_theta": 0.48300536672629696,
+      "coverage_matched_dev": false,
+      "distance": 0.16636851520572454,
+      "grid_size": 6,
+      "theta_star": 0.0
+     },
+     "em_status": {
+      "component_swap": false,
+      "degenerate": false,
+      "iterations": 7,
+      "p": 0.2327750350810218,
+      "status": "tolerance_reached"
+     },
+     "positive_weight_patterns": [
+      "0,0,0,0,0",
+      "0,0,0,0,1",
+      "0,0,0,1,0",
+      "0,0,0,1,1",
+      "0,0,0,2,0",
+      "0,0,0,2,1",
+      "0,0,1,0,0",
+      "0,0,1,1,0",
+      "0,0,1,2,0",
+      "0,0,2,0,0",
+      "0,0,2,1,0",
+      "0,0,2,2,0",
+      "0,0,3,0,0",
+      "0,0,3,1,0",
+      "0,0,4,0,0",
+      "0,0,4,1,0",
+      "1,0,0,0,0",
+      "1,0,0,0,1",
+      "1,0,0,1,0",
+      "1,0,0,1,1",
+      "1,0,0,2,0",
+      "1,0,0,2,1"
+     ]
+    }
+   },
+   "mechanism": "the EM match class concentrates on contained pairs (event inside the record interval with tuple agreement); pairs outside the interval get negative weights, and with negative thresholds excluded the highest attainable development coverage stays below the declared contract's"
+  },
+  "L2": {
+   "checked_against": "A1.1-L2 (bipartite matching, beta-binomial(1,1) prior, Dirichlet(1) m/u priors, Gibbs sweeps over events, empty start, m/u from the L1 fit, 1,000 + 2,000 sweeps, seed 20261031)",
+   "code_contradicts_spec": false,
+   "measured": {
+    "best": {
+     "F1": {
+      "c_res_dev_at_theta": 0.18649373881932022,
+      "coverage_matched_dev": false,
+      "distance": 0.4628801431127013,
+      "theta_star": 0.0
+     },
+     "F2": {
+      "c_res_dev_at_theta": 0.11583184257602862,
+      "coverage_matched_dev": false,
+      "distance": 0.5335420393559929,
+      "theta_star": 0.0
+     }
+    },
+    "events": 6912,
+    "max_top_posterior": 1.0,
+    "median_top_posterior": 0.0,
+    "top_at_least_0.05": 591,
+    "top_below_0.05": 6321
+   },
+   "mechanism": "the unmatched weight of the beta prior, (n1 - n12)(n2 - n12 - 1 + 1)/(n12 + 1), exceeds the likelihood ratio of the five-field vector for most events, so the sampler stays near the empty matching; the full conditional was re-derived from Sadinle (2017) and matches the code"
+  },
+  "L4": {
+   "checked_against": "A1.1-L4 (Community ID v1, seed 0, base64, on nu(e) and k(r), direction-normalised, window |d| <= beta, cardinality decision)",
+   "code_contradicts_spec": false,
+   "measured": {
+    "contract_direction_semantics": [
+     "native_unidirectional_forward_match"
+    ],
+    "of_which_exactly_two_candidates_forward_and_reverse_hash_identical": 2016,
+    "safe_arm_multiple_abstain_events": 2016
+   },
+   "mechanism": "the hash is direction-normalised by specification while the exported records are unidirectional (contract direction_semantics), so a session's forward and reverse records carry the same hash inside the window and the cardinality rule returns MULTIPLE_ABSTAIN"
+  },
+  "L5": {
+   "checked_against": "A1.1-L5 (features = the L1 comparison vector only, target = pure correct record, fixed hyperparameters, four-point grid, group rotations, out-of-group threshold grid)",
+   "code_contradicts_spec": false,
+   "measured": {
+    "patterns_of_L0_selected_record": {
+     "nat_false_fresh_collision|UNIQUE_WRONG": {
+      "A,same,b1,M1,late": 476,
+      "A,same,b1,M2,late": 100
+     },
+     "nat_fresh|UNIQUE_CORRECT": {
+      "A,same,b1,M1,late": 496,
+      "A,same,b1,M2,late": 80
+     }
+    },
+    "score_of_L0_selected_record": {
+     "nat_false_fresh_collision|F1": {
+      "max": 0.4032569368143298,
+      "median": 0.3782355864306199,
+      "min": 0.2998289376801979,
+      "n": 288
+     },
+     "nat_false_fresh_collision|F2": {
+      "max": 0.4033229800185792,
+      "median": 0.37824508357569225,
+      "min": 0.2998100925185599,
+      "n": 288
+     },
+     "nat_fresh|F1": {
+      "max": 0.4032569368143298,
+      "median": 0.3782355864306199,
+      "min": 0.2998289376801979,
+      "n": 288
+     },
+     "nat_fresh|F2": {
+      "max": 0.4033229800185792,
+      "median": 0.37824508357569225,
+      "min": 0.2998100925185599,
+      "n": 288
+     }
+    },
+    "theta_star": {
+     "F1": 0.3782355864306199,
+     "F2": 0.3728753080816441
+    }
+   },
+   "mechanism": "the record the declared contract selects carries the same comparison-vector patterns in NAT fresh (correct) and NAT false-fresh collision (wrong); the learned score separates them only through the covering interval's freshness attestation (M1 versus M2), so the frozen threshold abstains on stale-attested correct pairs in NAT fresh"
+  }
+ }
+}

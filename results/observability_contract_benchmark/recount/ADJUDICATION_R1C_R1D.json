@@ -1,0 +1,302 @@
+{
+ "clock": "2026-11-19T22:03:59+03:00",
+ "sources": {
+  "recount": {
+   "path": "<runs>/recount/out/recount/R_items.json",
+   "sha256": "58430796F9282AF3EDF686E05CA9E6D9C6F07E884F2F3694FD6D00A2E405043A"
+  },
+  "third": {
+   "path": "<runs>/third_count/out/recount/R_items.json",
+   "sha256": "0F3850115DBD5D5BF3ABAF5F8426062EAE65FAB530000C54A69FCB98F302E40F"
+  }
+ },
+ "numbers": {
+  "audit": {
+   "R-1c": {
+    "(a) mixed minimum, s": "0.320",
+    "(b) mixed maximum, s": "2.995",
+    "(c) pure clock_calibrated F1, s": "0.220-0.220",
+    "(c) pure clock_calibrated F2, s": "0.220-0.220",
+    "(c) pure nat_false_fresh_collision F1, s": "0.220-0.220",
+    "(c) pure nat_false_fresh_collision F2, s": "0.220-0.220",
+    "(c) pure nat_fresh F1, s": "0.220-0.220",
+    "(c) pure nat_fresh F2, s": "0.220-0.220",
+    "(c) pure nat_known_stale F1, s": "0.220-0.220",
+    "(c) pure nat_known_stale F2, s": "0.220-0.220",
+    "(c) pure sessionization_udp_directionality_surface F1, s": "0.220-0.220",
+    "(c) pure sessionization_udp_directionality_surface F2, s": "0.220-0.220",
+    "(c) pure unique_control F1, s": "0.220-0.220",
+    "(c) pure unique_control F2, s": "0.220-0.220",
+    "(d) mixed >= 320 ms of mixed": "1440/1440",
+    "(e) pure >= 320 ms of pure": "1440/10224"
+   },
+   "R-1d": {
+    "(a) reuse_gap T1/F1 unsafe before->after": "144->0",
+    "(a) reuse_gap T1/F2 unsafe before->after": "144->0",
+    "(a) reuse_gap T2/F1 unsafe before->after": "144->0",
+    "(a) reuse_gap T2/F2 unsafe before->after": "144->0",
+    "(b) combined_stress T1/F1 unsafe before->after": "144->0",
+    "(b) combined_stress T1/F2 unsafe before->after": "144->0",
+    "(b) combined_stress T2/F1 unsafe before->after": "144->0",
+    "(b) combined_stress T2/F2 unsafe before->after": "144->0",
+    "(c) export_boundary_displacement T1/F1 unsafe before->after": "38->0",
+    "(c) export_boundary_displacement T1/F2 unsafe before->after": "38->0",
+    "(c) export_boundary_displacement T2/F1 unsafe before->after": "38->0",
+    "(c) export_boundary_displacement T2/F2 unsafe before->after": "38->0",
+    "(e) clock_understated_collision T1/F1 unsafe before->after": "144->24",
+    "(e) clock_understated_collision T1/F2 unsafe before->after": "144->24",
+    "(e) clock_understated_collision T2/F1 unsafe before->after": "144->24",
+    "(e) clock_understated_collision T2/F2 unsafe before->after": "144->24",
+    "(d) export_boundary_displacement T1/F1 correct lost": "9",
+    "(d) export_boundary_displacement T1/F2 correct lost": "9",
+    "(d) export_boundary_displacement T2/F1 correct lost": "9",
+    "(d) export_boundary_displacement T2/F2 correct lost": "9",
+    "(f) clock_calibrated T1/F1 kept of accepted": "144/144",
+    "(f) clock_calibrated T2/F1 kept of accepted": "144/144",
+    "(f) nat_fresh T1/F1 kept of accepted": "144/144",
+    "(f) nat_fresh T2/F1 kept of accepted": "144/144",
+    "(f) sessionization_udp_directionality_surface T1/F1 kept of accepted": "144/144",
+    "(f) sessionization_udp_directionality_surface T2/F1 kept of accepted": "144/144",
+    "(f) unique_control T1/F1 kept of accepted": "144/144",
+    "(f) unique_control T2/F1 kept of accepted": "144/144",
+    "(g) pooled T1/F1 coverage before": "731/1125",
+    "(g) = ratio before": "0.6498",
+    "(h) pooled T1/F1 coverage after": "722/1125",
+    "(h) = ratio after": "0.6418",
+    "(i) sessionization_udp_directionality_surface T1/F2 correct lost": "72",
+    "(i) sessionization_udp_directionality_surface T2/F2 correct lost": "72"
+   }
+  },
+  "recount": {
+   "R-1c": {
+    "(a) mixed minimum, s": "0.320",
+    "(b) mixed maximum, s": "2.995",
+    "(c) pure clock_calibrated F1, s": "0.220-0.220",
+    "(c) pure clock_calibrated F2, s": "0.220-0.220",
+    "(c) pure nat_false_fresh_collision F1, s": "0.220-0.220",
+    "(c) pure nat_false_fresh_collision F2, s": "0.220-0.220",
+    "(c) pure nat_fresh F1, s": "0.220-0.220",
+    "(c) pure nat_fresh F2, s": "0.220-0.220",
+    "(c) pure nat_known_stale F1, s": "0.220-0.220",
+    "(c) pure nat_known_stale F2, s": "0.220-0.220",
+    "(c) pure sessionization_udp_directionality_surface F1, s": "0.150-0.150",
+    "(c) pure sessionization_udp_directionality_surface F2, s": "0.150-1.353",
+    "(c) pure unique_control F1, s": "0.220-0.220",
+    "(c) pure unique_control F2, s": "0.220-0.220",
+    "(d) mixed >= 320 ms of mixed": "1440/1440",
+    "(e) pure >= 320 ms of pure": "1440/10224"
+   },
+   "R-1d": {
+    "(a) reuse_gap T1/F1 unsafe before->after": "144->0",
+    "(a) reuse_gap T1/F2 unsafe before->after": "144->0",
+    "(a) reuse_gap T2/F1 unsafe before->after": "144->0",
+    "(a) reuse_gap T2/F2 unsafe before->after": "144->0",
+    "(b) combined_stress T1/F1 unsafe before->after": "144->0",
+    "(b) combined_stress T1/F2 unsafe before->after": "144->0",
+    "(b) combined_stress T2/F1 unsafe before->after": "144->0",
+    "(b) combined_stress T2/F2 unsafe before->after": "144->0",
+    "(c) export_boundary_displacement T1/F1 unsafe before->after": "38->0",
+    "(c) export_boundary_displacement T1/F2 unsafe before->after": "38->0",
+    "(c) export_boundary_displacement T2/F1 unsafe before->after": "38->0",
+    "(c) export_boundary_displacement T2/F2 unsafe before->after": "38->0",
+    "(e) clock_understated_collision T1/F1 unsafe before->after": "144->0",
+    "(e) clock_understated_collision T1/F2 unsafe before->after": "144->0",
+    "(e) clock_understated_collision T2/F1 unsafe before->after": "144->0",
+    "(e) clock_understated_collision T2/F2 unsafe before->after": "144->0",
+    "(d) export_boundary_displacement T1/F1 correct lost": "9",
+    "(d) export_boundary_displacement T1/F2 correct lost": "9",
+    "(d) export_boundary_displacement T2/F1 correct lost": "9",
+    "(d) export_boundary_displacement T2/F2 correct lost": "9",
+    "(f) clock_calibrated T1/F1 kept of accepted": "144/144",
+    "(f) clock_calibrated T2/F1 kept of accepted": "144/144",
+    "(f) nat_fresh T1/F1 kept of accepted": "144/144",
+    "(f) nat_fresh T2/F1 kept of accepted": "144/144",
+    "(f) sessionization_udp_directionality_surface T1/F1 kept of accepted": "144/144",
+    "(f) sessionization_udp_directionality_surface T2/F1 kept of accepted": "144/144",
+    "(f) unique_control T1/F1 kept of accepted": "144/144",
+    "(f) unique_control T2/F1 kept of accepted": "144/144",
+    "(g) pooled T1/F1 coverage before": "731/1125",
+    "(g) = ratio before": "0.6498",
+    "(h) pooled T1/F1 coverage after": "722/1125",
+    "(h) = ratio after": "0.6418",
+    "(i) sessionization_udp_directionality_surface T1/F2 correct lost": "72",
+    "(i) sessionization_udp_directionality_surface T2/F2 correct lost": "72"
+   }
+  },
+  "third": {
+   "R-1c": {
+    "(a) mixed minimum, s": "0.320",
+    "(b) mixed maximum, s": "2.995",
+    "(c) pure clock_calibrated F1, s": "0.220-0.220",
+    "(c) pure clock_calibrated F2, s": "0.220-0.220",
+    "(c) pure nat_false_fresh_collision F1, s": "0.220-0.220",
+    "(c) pure nat_false_fresh_collision F2, s": "0.220-0.220",
+    "(c) pure nat_fresh F1, s": "0.220-0.220",
+    "(c) pure nat_fresh F2, s": "0.220-0.220",
+    "(c) pure nat_known_stale F1, s": "0.220-0.220",
+    "(c) pure nat_known_stale F2, s": "0.220-0.220",
+    "(c) pure sessionization_udp_directionality_surface F1, s": "0.150-0.150",
+    "(c) pure sessionization_udp_directionality_surface F2, s": "0.150-1.353",
+    "(c) pure unique_control F1, s": "0.220-0.220",
+    "(c) pure unique_control F2, s": "0.220-0.220",
+    "(d) mixed >= 320 ms of mixed": "1440/1440",
+    "(e) pure >= 320 ms of pure": "1440/10224"
+   },
+   "R-1d": {
+    "(a) reuse_gap T1/F1 unsafe before->after": "144->0",
+    "(a) reuse_gap T1/F2 unsafe before->after": "144->0",
+    "(a) reuse_gap T2/F1 unsafe before->after": "144->0",
+    "(a) reuse_gap T2/F2 unsafe before->after": "144->0",
+    "(b) combined_stress T1/F1 unsafe before->after": "144->0",
+    "(b) combined_stress T1/F2 unsafe before->after": "144->0",
+    "(b) combined_stress T2/F1 unsafe before->after": "144->0",
+    "(b) combined_stress T2/F2 unsafe before->after": "144->0",
+    "(c) export_boundary_displacement T1/F1 unsafe before->after": "38->0",
+    "(c) export_boundary_displacement T1/F2 unsafe before->after": "38->0",
+    "(c) export_boundary_displacement T2/F1 unsafe before->after": "38->0",
+    "(c) export_boundary_displacement T2/F2 unsafe before->after": "38->0",
+    "(e) clock_understated_collision T1/F1 unsafe before->after": "144->0",
+    "(e) clock_understated_collision T1/F2 unsafe before->after": "144->0",
+    "(e) clock_understated_collision T2/F1 unsafe before->after": "144->0",
+    "(e) clock_understated_collision T2/F2 unsafe before->after": "144->0",
+    "(d) export_boundary_displacement T1/F1 correct lost": "9",
+    "(d) export_boundary_displacement T1/F2 correct lost": "9",
+    "(d) export_boundary_displacement T2/F1 correct lost": "9",
+    "(d) export_boundary_displacement T2/F2 correct lost": "9",
+    "(f) clock_calibrated T1/F1 kept of accepted": "144/144",
+    "(f) clock_calibrated T2/F1 kept of accepted": "144/144",
+    "(f) nat_fresh T1/F1 kept of accepted": "144/144",
+    "(f) nat_fresh T2/F1 kept of accepted": "144/144",
+    "(f) sessionization_udp_directionality_surface T1/F1 kept of accepted": "144/144",
+    "(f) sessionization_udp_directionality_surface T2/F1 kept of accepted": "144/144",
+    "(f) unique_control T1/F1 kept of accepted": "144/144",
+    "(f) unique_control T2/F1 kept of accepted": "144/144",
+    "(g) pooled T1/F1 coverage before": "not reported in the audit's pooling (no per-cell coverage)",
+    "(g) = ratio before": "not reported in the audit's pooling (no per-cell coverage)",
+    "(h) pooled T1/F1 coverage after": "not reported in the audit's pooling (no per-cell coverage)",
+    "(h) = ratio after": "not reported in the audit's pooling (no per-cell coverage)",
+    "(i) sessionization_udp_directionality_surface T1/F2 correct lost": "72",
+    "(i) sessionization_udp_directionality_surface T2/F2 correct lost": "72"
+   }
+  }
+ },
+ "decision": {
+  "R-1c": {
+   "differences_per_pair": {
+    "audit+recount": [
+     "(c) pure sessionization_udp_directionality_surface F1, s",
+     "(c) pure sessionization_udp_directionality_surface F2, s"
+    ],
+    "audit+third": [
+     "(c) pure sessionization_udp_directionality_surface F1, s",
+     "(c) pure sessionization_udp_directionality_surface F2, s"
+    ],
+    "recount+third": []
+   },
+   "audit_superseded_numbers": [],
+   "pairs_sharing_every_number": [
+    "recount+third"
+   ],
+   "decision": "pass",
+   "admitted_values": {
+    "(a) mixed minimum, s": "0.320",
+    "(b) mixed maximum, s": "2.995",
+    "(c) pure clock_calibrated F1, s": "0.220-0.220",
+    "(c) pure clock_calibrated F2, s": "0.220-0.220",
+    "(c) pure nat_false_fresh_collision F1, s": "0.220-0.220",
+    "(c) pure nat_false_fresh_collision F2, s": "0.220-0.220",
+    "(c) pure nat_fresh F1, s": "0.220-0.220",
+    "(c) pure nat_fresh F2, s": "0.220-0.220",
+    "(c) pure nat_known_stale F1, s": "0.220-0.220",
+    "(c) pure nat_known_stale F2, s": "0.220-0.220",
+    "(c) pure sessionization_udp_directionality_surface F1, s": "0.150-0.150",
+    "(c) pure sessionization_udp_directionality_surface F2, s": "0.150-1.353",
+    "(c) pure unique_control F1, s": "0.220-0.220",
+    "(c) pure unique_control F2, s": "0.220-0.220",
+    "(d) mixed >= 320 ms of mixed": "1440/1440",
+    "(e) pure >= 320 ms of pure": "1440/10224"
+   }
+  },
+  "R-1d": {
+   "differences_per_pair": {
+    "audit+recount": [
+     "(e) clock_understated_collision T1/F1 unsafe before->after",
+     "(e) clock_understated_collision T1/F2 unsafe before->after",
+     "(e) clock_understated_collision T2/F1 unsafe before->after",
+     "(e) clock_understated_collision T2/F2 unsafe before->after"
+    ],
+    "audit+third": [
+     "(e) clock_understated_collision T1/F1 unsafe before->after",
+     "(e) clock_understated_collision T1/F2 unsafe before->after",
+     "(e) clock_understated_collision T2/F1 unsafe before->after",
+     "(e) clock_understated_collision T2/F2 unsafe before->after",
+     "(g) pooled T1/F1 coverage before",
+     "(g) = ratio before",
+     "(h) pooled T1/F1 coverage after",
+     "(h) = ratio after"
+    ],
+    "recount+third": [
+     "(g) pooled T1/F1 coverage before",
+     "(g) = ratio before",
+     "(h) pooled T1/F1 coverage after",
+     "(h) = ratio after"
+    ]
+   },
+   "audit_superseded_numbers": [
+    "(e) clock_understated_collision T1/F1 unsafe before->after",
+    "(e) clock_understated_collision T1/F2 unsafe before->after",
+    "(e) clock_understated_collision T2/F1 unsafe before->after",
+    "(e) clock_understated_collision T2/F2 unsafe before->after"
+   ],
+   "pairs_sharing_every_number": [],
+   "decision": "fail (step 5)",
+   "admitted_values": null
+  }
+ },
+ "cell_by_cell_recount_vs_third": {
+  "differences": 0,
+  "first": [],
+  "q1c_cells": 24,
+  "q1d_cells": 48,
+  "per_cell_coverage": "reported by the recount only; not compared"
+ },
+ "packet_pooled_coverage_per_pipeline": {
+  "recount": {
+   "F1": [
+    "1462/2250",
+    "1444/2250"
+   ],
+   "F2": [
+    "1462/2250",
+    "1300/2250"
+   ]
+  },
+  "third": {
+   "F1": [
+    "1462/2250",
+    "1444/2250"
+   ],
+   "F2": [
+    "1462/2250",
+    "1300/2250"
+   ]
+  },
+  "equal": true
+ },
+ "identities": {
+  "recount": [],
+  "third": []
+ },
+ "positive_control": {
+  "altered": [
+   "Q1c UDP F2 pure maximum +1 ms",
+   "Q1d collision T1/F1 retained unsafe +1"
+  ],
+  "found_object_numbers_r1c_r1d_and_cells": [
+   1,
+   1,
+   2
+  ],
+  "verdict": "PASS"
+ }
+}

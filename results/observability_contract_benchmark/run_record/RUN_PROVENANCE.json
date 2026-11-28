@@ -1,0 +1,17 @@
+{
+  "completed_engine_invocations": 576,
+  "engine_counts": {
+    "F1": 144,
+    "F2": 144,
+    "T1": 144,
+    "T2": 144
+  },
+  "expected_engine_invocations": 576,
+  "invocation_bindings": 576,
+  "previous_attempt_confirmatory_invocations": 12,
+  "raw_source": "attempt22_full_r3_single_revision_relaunch2 only",
+  "revision_binding_sha256": "8A1EC5F24BAC4501CEA4D5761201D7F3C56197FEC2B7238A2403923CB02C09B1",
+  "single_revision": true,
+  "status": "PASS",
+  "substitutions": 0
+}

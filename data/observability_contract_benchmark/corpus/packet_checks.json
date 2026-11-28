@@ -1,0 +1,2018 @@
+[
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "FF4F4F54DC67F748BA998740F30D87D7373B33322795A1F7908740CB8A8F6753",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "FF4F4F54DC67F748BA998740F30D87D7373B33322795A1F7908740CB8A8F6753",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "71F7BA8E8AB9145FE1277977BC914221DDBBE224012BCBC067F1624871E558F3",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "71F7BA8E8AB9145FE1277977BC914221DDBBE224012BCBC067F1624871E558F3",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "2503B8C514130707FDFF54A5CB6B906A45FFF29775BE901524B8F85E2727CB55",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "9B3CB8C0457A4CB4D45A1EDE90DBA1CCD68300BC459007096ACFED9F1267581B",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "6A336F141C7290834942A0442A8D12E1E205A7956BC9BFD36CA24722B788EF64",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "4F7EA271BF79279467048D783444BEA08330D15425FD7B797B4ECD9A9749CAA1",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "EAB6FA65439024F1A5716A659BB5CA6C4DF06BE6B38FD9D796BBB1AC4372F662",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "4FD4871B8D9EDBB8DB1776AD24E02F50987B461CEE14EDFDA3E3927E0E1FCE35",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "60F9325ED3B2138F7C6CD2EC8656404139804626A8279634B64864AD4A5F2A63",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "51E8FF949B26EB76FD57FFBD23B6CE56A307F669CE45C5A4B9D4CC785E9604D1",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "19E9DA7840F82F8D11AED182DE2FFE97419787E364744137B8C4C1F7E57F0932",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "003DF8FEC0A51C3404675F6BB5E9973893876032B50667FC0685FAE41E6BEA83",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "4046D97A1055E49B22CDAC74C9E0F5D673E2DAEF1E747B885A4531C5FC58B7CC",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "101292EF4A15D4F34AD33BD377A25607CF7A3FC67D2698FC0145445A6A06901B",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "797C357C7DBF782AC2ECC3ACD3882D90786065C7111E99757FB88DBAAED9542B",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "33167FFC86D7B1A642C42A9E3C3EC13889909DFBA231CA4CF0986A63C237DF65",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "50405869CC474AED3DD368789EB7BDF3F217E877644EB935B9A57C40E435CA83",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "C38D747669C5DEF710F99DB27B9F3EA31E7B675FC3E81CFB274394AF64675611",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "175B5E93271806B12DE8AFF2ACDFF255E3BE1A81CF70B66C61DAA5FB5D74C2AD",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "175B5E93271806B12DE8AFF2ACDFF255E3BE1A81CF70B66C61DAA5FB5D74C2AD",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "C9DF8FF3DF25B577EBB1B95BACC73955D1E9E4227DAF3A7CC9674049A9396905",
+    "seed": 20260901,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "C9DF8FF3DF25B577EBB1B95BACC73955D1E9E4227DAF3A7CC9674049A9396905",
+    "seed": 20260901,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "37CDEDBC0E481858230B56C17DCD6BA5D928A97D255F27B50583BC29AE09F51A",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "37CDEDBC0E481858230B56C17DCD6BA5D928A97D255F27B50583BC29AE09F51A",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "666E480B9DE3A4FF89DB91FA7D89BC181509261A3D6428BF1C1489E47CC6297E",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "666E480B9DE3A4FF89DB91FA7D89BC181509261A3D6428BF1C1489E47CC6297E",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "D9B958273375E77BC12B325838755CDE2B4161D92B03D70645AD683B48DC43A0",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "6E1EBDFE2DC604B7EFA421C6F81A88B3E9F316D7983C58AAA437348F35EDD242",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "457B56ABA617CB676D57232AC6C5BB1C7FACF8BAA5982E74CB2B3C6315A14286",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "3D95726438CDE7DB46B25CEB106C96EF0CE8B05EDEF096C0D6A411437C724589",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "04AA4CF258DDDCB49CB84A1F87F33945296107C0437022E0F780A840F215FBE5",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "2FCF495AD118BE7F553723AD76CDD975EA342CEB2792EEB391E9E245EF32A90C",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "C9DF61A160E8444C096E4266E04A4DE2F26D7D64D80416836E40E14359CB5568",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "76291A01CBEAF4DD36DB5E9478BF8238241C8AA5E2F04859C36F18664781B9B3",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "947E43E0235BCCD55EB015CE6E5FF1BB279C6350AFDA002B03D9D9BFEF92F0C6",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "A71EF2DB290BA86D038114B241C90B149B0214FABC74253876ADB5BCFB237E9B",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "057A2632875DBD783830B181939FC8D1E40256E86623BAC5C12E6B5AEEE1C2B9",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "A5E94048B73B12FCACF011AED02827B81B7E7D65F2ADC30C95E4E41C0FE62EA9",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "94E2022051AB12022572D7B30C4A4D7D23E3F7FC3E005BFDEB89A322F13A11D4",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "6BC84C31964A8BABAFFFC4E73F787C856C1E74E38A332BB1B566834FACE2FAF5",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "03899324AAF56B1D55F1E4A6BB9C632E242F46C2A82E67772D362DDFFBA38816",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "17CD6EC90C52EFE624D7D8D65A50BCC5C7A2B9D04802175213E38BFC91997811",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "C47F96F98B7BD5840C9A82DFB175984D3B365BDDFAE06BE28E7980D2913D3AEE",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "C47F96F98B7BD5840C9A82DFB175984D3B365BDDFAE06BE28E7980D2913D3AEE",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "585AE1E125FEEAA68E523A497F555BF5EA411E056BB9098091C2F7CF5DA0EEC6",
+    "seed": 20260902,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "585AE1E125FEEAA68E523A497F555BF5EA411E056BB9098091C2F7CF5DA0EEC6",
+    "seed": 20260902,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "11A987CF8940FF361FD718DF357B0CFE05B5032060510B9E81F72932A9F84556",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "11A987CF8940FF361FD718DF357B0CFE05B5032060510B9E81F72932A9F84556",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "95672F7D79AFE51D7AB9407299FB8DC184FDD0F135F3A3A9788F3A4C5CA9C4F1",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "95672F7D79AFE51D7AB9407299FB8DC184FDD0F135F3A3A9788F3A4C5CA9C4F1",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "05C5D4239C1F8E2FD26B7B4A9E8E5F77F48DF9BD472D67187B6C8D86E8178242",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "8E9D300A3C1BDEE7FA705A32BFB319BD387D7B0164CA3F7191897DCC811C002C",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "6B5369F81447CBE5CFF34269A48B3B97FE60DF9453C25BED9B9EC3FCD5CB5A75",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "C8950BD67684EEA78EC3E7BB477B2C121AD656859CB62E75DAD16475D99389CF",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "9E3BAA7D86205544795662B8C0E047A55467BEED62DD21C492F266A9E7A593D6",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "8C2CE6732D595CA34F8E65F3478F8335D4C3EA3131037B9551A35D4D3A137B40",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "139997E09791799F3E6E45E816CC065D803CAF6E8BFFC6C100E966284FA3ACD4",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "295304AD8B7ECB3501FC89DC0B1EC46867EAC1BC879D36DCA5C68F37FC1ED6DD",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "21357A903B5609BE2B37124A39F61447BB0A86AE521569E925070D5ABA098424",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "152D134C7F2DFDF2CE04A0E7886BD7058AF2ECC1FCCDE0B00769F188F47AE9F4",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "BF57172B5E0CE8162712ABFC4A68E6350002B1C3891DFB5E81C94CFA87CE0742",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "A548D82AA5F8B1AE879B5E56E1D01885A223609EF738D3F661A02E96B7BC24AB",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "161D7F44C298C3CADAC765EC535798E3F60B5FB6C151689BAF4415CCA8CA41EC",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "FEBCC6ABB7270DD0269EBE149BF9708CDFFC5542867428054514AC54352EBEE9",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "017DB4CF150D7E56E84B4B22C9DE86202A2A26A52C96DE714206184DE4C5DC94",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "F9C9BA0FF2B41BF71975B391EF9320D03F3A35B847118605F732C8137ABE9386",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "966F11571692D6B97D6EF91535FB89F86FAF1F69EE27A116BEF33321918D9F59",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "966F11571692D6B97D6EF91535FB89F86FAF1F69EE27A116BEF33321918D9F59",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "554E4F5C430E0D4166F6F9AD251960AD0158D571CFFDA0084F91D16C5D072AC1",
+    "seed": 20260903,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "554E4F5C430E0D4166F6F9AD251960AD0158D571CFFDA0084F91D16C5D072AC1",
+    "seed": 20260903,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "05B9FF5D8498A6BF94111CDF16EF1245F2B5C01377028835C57AFFFB715EE381",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "05B9FF5D8498A6BF94111CDF16EF1245F2B5C01377028835C57AFFFB715EE381",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "70615B76461F6360F4C3876A41BF03383094510ED4A302592B588806C2B60295",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "70615B76461F6360F4C3876A41BF03383094510ED4A302592B588806C2B60295",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "DDCC445E8FCD54A36608EBE7EE44BDA045B3E31EAD85B33AF1C1554F2E74B02C",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "470E3A3DE4156108D8446383F2BECA6C7D74092772D76A83CEE045D315565767",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "E4CA45D7DBE1A188D447CC85C14C1672434785FA3F010A44EC110FB2DCD565C7",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "0BCCB1A8B01955A6CECCD103C62DCFA88160E3993FA9BA0FC5CA83C486D2456D",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "B9D58D76E219775FE2E14440FDA07E56F3CA4957D8FCE6C24F7E7434CA87A488",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "ED15A9F7D96D034099BB0E388D3622BF2A7EBA2F0A21595BD46F50B6BDCFAA38",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "32F554D785CE7FA105691760956AB6D4EE90CAED7182646786CEBEC520D0DEB9",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "2FD5A12E29DCE184377E7D020301FDA6AFF09F504ECA890B5514DD4E5421E676",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "E230A5152FD6A5E26D94F771C9876110F040FC3862D12DB4D70B42F8DF0BF13B",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "FAD938F7A4744AAC8A25276AFC4E1BCF2A9A2D3459585A5D34CD1183D07D71E0",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "60FFF3D27382A21C5A64E3460FFAAF8F8042A7688B5912C97372A16EFE7FFD59",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "8B397B748565A67E560A7B3C18E285BE51835E9DFA4BBDF82DA8C9CFDCC9F709",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "0CD58F7AD1E28C25ECFCE3425C340532A15E257CE94ACF62BCB07C770BED231F",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "D46EEF98F0807F467708511B6A3C6F4889195B15C51A275792BF1B19FE052295",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "E5E1505F71DD55FD637DCFEBDAFCD77C33977CF38F3EA68FE47BF96696C7BB05",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "62C3E9E0E49F0B66CF18612F84DD27B2F0AE4492CB3FE98A3A375D35E9BCC58B",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "8A1BA914F40D0BD2891700693F1EC7A2B3EC506BA525EB3A369AFD3268CB3C02",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "8A1BA914F40D0BD2891700693F1EC7A2B3EC506BA525EB3A369AFD3268CB3C02",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "E7CE981534DC10FAF15B9FC18CD27079B950DD78165DCB6F119F003D65BC4089",
+    "seed": 20260904,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "E7CE981534DC10FAF15B9FC18CD27079B950DD78165DCB6F119F003D65BC4089",
+    "seed": 20260904,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "387E2DDC46B598EB2D3C190C7E6835C15514617425797333B622D5605CF47FCE",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "387E2DDC46B598EB2D3C190C7E6835C15514617425797333B622D5605CF47FCE",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "E1B1AE65C9EDD5B210EC0717D62B16B1A3779239E9B4CC47E180808EC69B3A29",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "E1B1AE65C9EDD5B210EC0717D62B16B1A3779239E9B4CC47E180808EC69B3A29",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "FE35BB4990FB6540BAAA2A2ACA940E142BBEBFB6457EABFF01A5B5B5E4EC0A17",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "888C26821464CBDF6B87B49C4851761DB00D71C38D2B73DC3B710F71B8446BC6",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "22865C1ABB9B40D7ABB71F8BA4C6E9BCEEFED52F0754BD333239EECDFC4F8CC2",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "0FCB8D3C5691B58CAF9FDA1EBE0BB1ACB2292E6389448A7FFB30DB79B926ED24",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "CE1B58FA1A5B07FBD6342AAE6C69F1B28DCF3A4AC068019BA6960991AC40B6B2",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "CBED16973FEFB1D401891DCEA58823F580DF15BE5EF968D9B6DF64D23DB9ACE7",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "74AF6E948B1DF744C45D7AE6FE553F5414C347FFE8538B18DE5DE3BFAD142455",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "150B4B71293BB7CB051B53471FEBA4F1E60683567910CDBF9D8155E3F3EF3D41",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "B6A9DF68FE218DE754C61E9E7DB002F4222E636BED902E273234157CAD0C9F40",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "98AA405E44845A38491D696F6A8E0AEA563CE90F3250BCB66C010C935FB6831D",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "F595CF15476A95FC7C5824CFCF4983F2A13991357A424709C05F79D5F2BB4559",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "4AD90D114EAE456DAD36029E92FFD2A4E89FCB8AAF64E979236CA98ED8E55248",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "279A61AE8713F07CCBEE5257FB95EA5F43F40D962E37CC9D6FEEE65E2728888A",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "991B8E4341E8838FC3386397FB29CAEB00F05D7A965A4306DF67C4ECBA0E272D",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "AD9213C132B44B59E8AB417155298031EE0E1324CA483AE1946311F73BCF4D4D",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "C0C61C81B61B817D18C255AB2CDC36CAD16A2511C92B71CA5FCCA666CE134F7B",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "0C01E58952771510F5F36A6F353A2AABABB602E1FCBF6F4256060F350436F3D7",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "0C01E58952771510F5F36A6F353A2AABABB602E1FCBF6F4256060F350436F3D7",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "70C894075245456D287FF3E6EE7A3908901EC639702414371080C81A78E44E1E",
+    "seed": 20260905,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "70C894075245456D287FF3E6EE7A3908901EC639702414371080C81A78E44E1E",
+    "seed": 20260905,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "169169B1D77DECE74E7C20AB78255D24635388C78DFD19AD1B0196DC763BBCD2",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "169169B1D77DECE74E7C20AB78255D24635388C78DFD19AD1B0196DC763BBCD2",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "C728DB384FD07F74A323E73FC36EB3CB918AE3962938F9A44893F297E928C318",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "C728DB384FD07F74A323E73FC36EB3CB918AE3962938F9A44893F297E928C318",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "AAFA280AEE81AE36ABA1D487E602A28B16661B3124A7601547A0626BC5DC0D2B",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "C6F13A9A3498761C59262605B5BC78A6FC46DD83AA95B25F6D3A77375FF0ADA3",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "98364333B959C4A4454D750D18A264A4FD5AD8FA3B8458D7D8C204145FDEDA4B",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "F9B4C63FCE8E77E7E5EBEE3704994E7A1112FD046B30BD31FB029E9A863F0106",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "CB887A6EA6D356FC689957D12257BAE4D88135EE48D80BAFFFEE2596C23EC3B9",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "6D03A91CB941312F5D2BA6A9E76DB2D58A2E1356F456F30EFA8B568370819850",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "95EF659AD89F686DCA82CF3F74C8440BAA7E609276FDB10C1BA19761937A756C",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "41BB6E11FFDC4A27393277B39F40ABBD841C6F7040873782C09E43B8AC73D292",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "DF05EE7640D580A553A76D9570BED6DA7B0C6B6F47D913ACB82F4667D2E26E81",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "690A14F02653030C68D283B80932EC213B520B3BEDA9987126C9187B849C4451",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "DEB2D555D6666153648AD28B0DEDAB853E1AE4544D895EF9A737568AF6401C72",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "97B1F4EF7C25B1CEFD943B6344725D38E88533B565AFDC089CD3848132B90819",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "E3CFEE0629C04ED89DF61829D77FA36337D4363965F13533C4FF09654F7470CD",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "C492F203DEBDD03B689B643EB2DC2C0ECDD167CE23D2020625D97374CAD07520",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "D029AD41619936C9AB8D6CCD8192F992A312BDB5376F9A30DCE5F9B3CA4D5058",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "F5A30533E912A0B7CF76111A79736A11C5CA33E91A21BC91FF07FD2F37D82575",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "B69662765B4146313DEFC3721C5A80648A379ED841D57C8AC888196B2FE774BE",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "B69662765B4146313DEFC3721C5A80648A379ED841D57C8AC888196B2FE774BE",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "5C25C13326EE684C1B7ACCBFB12DED85FDE69B470E223CD8310ED40B8C3FB527",
+    "seed": 20260906,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "5C25C13326EE684C1B7ACCBFB12DED85FDE69B470E223CD8310ED40B8C3FB527",
+    "seed": 20260906,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "C456ED41B62E66FFF5418E1293E41B2F0C71971B2555B8D39DC27915E4061A73",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "C456ED41B62E66FFF5418E1293E41B2F0C71971B2555B8D39DC27915E4061A73",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "EB276A7A21574E97B2AB0C98815BF5FC5AB49160418E64EC38BDB509BBC8C1E5",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "EB276A7A21574E97B2AB0C98815BF5FC5AB49160418E64EC38BDB509BBC8C1E5",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "CFED423EA12FF8B0F7AA7FFDFE91D9506F56B9CB9320E34F0DF9B5D4FEEE59B2",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "56C363B2EA41CF2666DFC48442120E8A84C1675D82FC4A97E5A5D604F35D4461",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "D7B87390B8D154A2A39A92A5E8C037C7CF8AAB149253C9F014C7EBCE034D000A",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "35A7E6FB4EA44A0374B2420B01D4F114FD4196AA6979CBFD663FB8A9B55A9916",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "7FE636CBA237535780C0D15931A017CB1FD9072A7B0029556BBC77D7F8D3B4A5",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "0A682A845A5802CA60D4A46CEB14C7238BCEC4C81E9963CDD1F978D206C223F2",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "DE62AF078191D77EF9304C65089030EE9CBF6E505A6A4ADB560ABA7B9719C06A",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "FDB1791BAF880A9901F8053D54C76D3C23BDFFB62801877A4305B0764BEB0299",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "F10D987F1EFE307C028BD34460807B54083431AAB770CD987EFC9A426CCEA971",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "3611202A7C2DF98B17241C30A9E274897F389BD6CF40B4E397EB2A671FFCFE77",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "B9BCA4E0D0EFAF27D8E365C4919331025C8491DEDF579D4A96930920F06CDAF8",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "ADFBE182D35BD8F36ABC3C64D8950AF65AD11632BE05179735BE98D972D78474",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "C7837F79FC0742FDAEF279F7A25A540963857F14D0D99BA0F8DEFF7027FE877E",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "A1CCB5CC70D0F58DCDE756E41B9DDDA0B3054B59471496C83018C0D864463A7D",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "E9457502DB4EC56CAC5803DE01D02DFE2DFF3964A97B0C5B561D23C3D5348DEA",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "38A7F7631FAEF05FD948ADF080D3BE84CE837C9D275AEEAAF9543B33F43CB6DF",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "13D1B9FA92495CD01A9892DE7C143C6448B7655E11E87761A6E4793036ED52C5",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "13D1B9FA92495CD01A9892DE7C143C6448B7655E11E87761A6E4793036ED52C5",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "9675D44FF4CC9A34DA03DE14919E263DBBBD37FE79FEAA32DB9996468FA7638C",
+    "seed": 20260907,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "9675D44FF4CC9A34DA03DE14919E263DBBBD37FE79FEAA32DB9996468FA7638C",
+    "seed": 20260907,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "780DBEA98BDA5A1D64CF54DE5E0C2FC7729C2BD1696FA53DFCFEE2F1B75B9347",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "780DBEA98BDA5A1D64CF54DE5E0C2FC7729C2BD1696FA53DFCFEE2F1B75B9347",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "5D1CDBCAB7ECC8B86339B35C97708FA9C72FCE99A08F310F0F1BF39509CCA474",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "5D1CDBCAB7ECC8B86339B35C97708FA9C72FCE99A08F310F0F1BF39509CCA474",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "D1CD0AFB3C32B934E76108669D068FF81A3006C9BE2EEF83A0E82FC5431D53E2",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "C35D1C63C787FC12245DDF60C01191DEB7031340E8855BA11C56219E2014B70B",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "AFD3990DC0E28E37AEE936C5B015FE03F329DC49708E4F898C20768CAD712E8A",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "76CDFF9587195431679012E422E177D2DB508E81B9764AB4709799F1F2B67393",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "F07E6A2E45CBD1CCC54606F6F2B4450D815C4059C33C04CC64F315266237F56C",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "86EEBCD36EAD826B359EB65AD13572C391799179289E4388A9589A1A95FEAEC0",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "C8102F81B9AE1FE646C6FEF2D6B3B648E740812CAA9F4F0D90479EF1B5923DA9",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "AA8CC301F0E519B886E99D1B37F8C731B27E61F7F71BB12A278E118D5C20ACE5",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "FDCFF089823C58910228B944D19C140EBE1B40B50EBDC5F5860D2E825E0C5FE9",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "2485C2B171A2534672A1290AF3AE000EC8CFA29AE4CDC5BF3865644406891686",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "7001D0075F276280BF4CD8E77DBE81C8AAD650C9D2550392923104BA137FD338",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "905B3AD8A9B369B47D5523E73ECF2ED462E34402A599D93C66F61FB132B19AD3",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "F427F1D75FD123655B3F3A60F750C4EF7E1A9DA8DBC5BBC53ED88D32282BD982",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "6EF6376D4A56CF2CC306F7B9DB32DB7D1D004BDCC8F3D765A944E187B3136FC4",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "34BC782032C5450B7CF0021AD72F2D9B2C144F8CE1FEE831481123D40CD110B8",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "BD264FFEA305A3B6A486E7F7ACAB382340C1831B558A53F99BD942086730E624",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "CAD688CC6F97D75E56A908F945C0ABAD62CA8062124015AAA7BC0CFEFEEB6B9D",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "CAD688CC6F97D75E56A908F945C0ABAD62CA8062124015AAA7BC0CFEFEEB6B9D",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "824E4486D7ACD096859F74F73D05636E46966A00751127BA28DAD843E2FF592F",
+    "seed": 20260908,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "824E4486D7ACD096859F74F73D05636E46966A00751127BA28DAD843E2FF592F",
+    "seed": 20260908,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "1B5BA726D9685E7078F385D76023B54ACABA3A762204B64BFB8CFB6C6BD3C19D",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "1B5BA726D9685E7078F385D76023B54ACABA3A762204B64BFB8CFB6C6BD3C19D",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "0741BBEC0DA2C2886EFDDB3D6B17BBE1F9BB43E03474DD360FBD5A718DD85166",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "0741BBEC0DA2C2886EFDDB3D6B17BBE1F9BB43E03474DD360FBD5A718DD85166",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "9D9D5FD671DA0DE1737EE27526F71442EDE152476029426594818D3084EECB99",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "89DBE9E95AC347DA1C2030D898D1FB9D615AE3297E0A9A165910F8FA18BE49E7",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "3F1DDD642BA8CC05ABBD81B54C2A5E18D142A3B322B2CAECFA093EA43D8717DA",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "6E122235C3DEB5A46327153FFF984E73933D8650950C13B6369AE241CD997515",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "FF26092990659AD9FE7CDD9DB1696E336D5A0A0CF5773A82E251A7FD6226B1B4",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "4DBCFB21F1B92683C2C80F9DF54A9485EC6FB16D3BBE76B61FA8954A0634BAF6",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "FCD58A1DA4BD70A3B2D4E0437B38CADA0ED487427162F2D609283A0654801E6F",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "B3A9192125262AE54EE8F544F213C9326ADB9376A47D2E3B76211F47BC7B23C2",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "64ADC66A0BD15BB22383B890F45687433C069FA114807D98B3C09D79ADD0C125",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "7B127521CD3354575B3A442E0C30D66F9FD30544AF01B68E3D2AEFA75D4BD423",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "2BC14B339033298D50D524618FE36748870FC9AC6E37F82B6FF30FB271B7FB9C",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "C3494BC54FB034EA42CCE470EB2DCE2CD5C77C48816877E0851C0F648BEFEFC7",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "185F394EEBCE1949F5BB6123AF727E52389826F1F762C0A4818B3F45C2ECDC6E",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "6E7920A427E3F1B0042C3A30E06DB5A18D17887A0FB45D45BBE9B7636ABE9810",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "6F6C0FA63583634961322B8972966C2180EABBF9C767CA6082F1BC784D67DC53",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "428E7AA068AE053F1A68F681CFE5A29A8B0C1ADE7D1967B04BDC60FE9E415670",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "108501D0CFE899820110EA12BB5FDB5395C43DC38D946DBCB4DAD0A613AAF7BB",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "108501D0CFE899820110EA12BB5FDB5395C43DC38D946DBCB4DAD0A613AAF7BB",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "4A5AF178E1C878C52DD160BCFE58DFD0B4D462FB621571F4EB2E8A3DBF3C0471",
+    "seed": 20260909,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "4A5AF178E1C878C52DD160BCFE58DFD0B4D462FB621571F4EB2E8A3DBF3C0471",
+    "seed": 20260909,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "955618AAC68947FB08D224550713297E9362D52BCA6E090ED84D16F6A626E543",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "955618AAC68947FB08D224550713297E9362D52BCA6E090ED84D16F6A626E543",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "AD5C08558BDA37C6AA0F47226485B67D631996D5BD39A90452B177E81661E39E",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "AD5C08558BDA37C6AA0F47226485B67D631996D5BD39A90452B177E81661E39E",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "49E3EB0191771EBBF45105816E605D1DCA8103ECDB64822CE2CB8B4753FA2ED8",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "D39CE94540B2F1AC40D769D04D9A0E4C11121D4DDB7E22106E3B479049016269",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "FCF82590430225BCFBDD683CCA9EF925F835E83234A877DACDEF647813C976DF",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "062FA6622977B71E54887109AC1511EF3179C0B0736E5E1F37EB3FEDC94D0E4A",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "4EC670374BCF5F4AAE421CB3EBFCC6579920462248B7FD9E857F0B7969D9BDE7",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "08DE7F771E6AE4493CD933337AC5AD2F1D94A00EB17FC326D56846B9150B31EF",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "27926FA24BBFCC91A5A020E3F4E6903D3F1DF5E6B4BEA6EC445527B0D2364F94",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "DDBD711C00B618239B900C7D9B4C993BBE645E54C246E86BEB719C8B03DE3508",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "9D36E47ED9F4141A20FE3BEBFF757AA139579432293A843955DA79FF4918D478",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "256CCB251970DB6ECADE3C4E909D294B5C74984980CDCA321E3DB1B2798D5F06",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "D94CDB6E98DBCE9C57A6B5D62F2DBB1DC567B1BCC9B857084864DE9D10F3B138",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "631BFCA05C29CDD53BC578E8D14648DA8C7ED8CD2C1BCBB9F87FF6E098243832",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "E3A4E925BC96FDA7BB2D24CC521DDECBBA8BB603B2122C32B0A7EF9509B0830D",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "6F685A8A8C61556F0F7F7098DD2E4B816009A9C79ACF9A0915B86A3ADF30E7B3",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "7AFEBC4D14014DF0F2CFB08FC6B37E5ECD4593F0DCEC93450CC79EA2355CC066",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "1CCF6E575BC0DAD944CE02F7071D5F8462C0BBEC164E07C42C6FD63EAA2E0508",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "E7C721C309E1D9A70BAEDDB6ADEE42FD51E80F941FB47C0D4E813BADA18B2C01",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "E7C721C309E1D9A70BAEDDB6ADEE42FD51E80F941FB47C0D4E813BADA18B2C01",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "C6AB7F2CA0D358A3250E0853245A78FDE1013F38B5A43AFD72ED7A97C5019271",
+    "seed": 20260910,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "C6AB7F2CA0D358A3250E0853245A78FDE1013F38B5A43AFD72ED7A97C5019271",
+    "seed": 20260910,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "EA881B8D0ED2B37B5CD8614E80451F0E696F8DA94D275D42E8A532C2AE4F44BD",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "EA881B8D0ED2B37B5CD8614E80451F0E696F8DA94D275D42E8A532C2AE4F44BD",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "1BA2057E15AFFB91735699D7D393A5E65E7C57C4749CB59F0B2FCF34DF133424",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "1BA2057E15AFFB91735699D7D393A5E65E7C57C4749CB59F0B2FCF34DF133424",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "83A4055AA7C969836E2B802492A38291DC4F9D61BA95A3026B4BD319735B6E6A",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "709322E9D91A6298487645327B0F72ED6BAA13FDB9DF08D47E5F445686B29AD0",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "B26EA3862B44DCB5389A273CA2C97A8D1E327E43C77CA7123B19F1C85C4189DF",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "C9E09FCDA8B8019D23E2823BE6D511855B03E97B1236BD1E6CDCB9CD0CB75534",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "4B34F42C86E78AD7BB0A21D7D1FA7897FD00B980553B88386E268D36D2BCD6DB",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "9BA2B40C3146DC2ED1C6591725C8C2B694C35E69ABD3B54B71CC0B6B45F58A59",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "987CAFF98F9E1EFC968EAA1FBAE6E42948E4C4F8CEA0F10C823E10B015F0696B",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "FD557B89CCC83963DE40A268CF32028C84870AE4C092A315168E6B9CF999EE80",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "3FA6D0286667D8941F57716C8591538041533DB9095147F65DEA28A63021E937",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "4E8C2045938860186DE06B4BC716B4692D6FA2A62410230198C64B2A7D3BC01E",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "1F32F2AFD4D3B1B643155666970B2E86E46A635468460970C4D043BB21758028",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "8E3E9AC4F65B888062024765AFA259ACA45EB99145B2EB746665560307E68A17",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "E8B3B3E304B12387B55B359958F8A6361D5003D2F15F280E153F0BADF4322F08",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "71A57FFBF903F7B9C17215739E4E6C1529948A4EADF4AC9DA16C16C53EB47B02",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "1B34A3C999B5F62F1828A960FAE509E3A014990909AC425574E5A9C57A08B800",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "7F11DA8DDCA1161CC39623820A7245A614D8A1708FCA950644CCF3FA9155A084",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "C4296DD1406DEA2D145D80660CF95928542E3B087756CE9386635A9B33D3BE9B",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "C4296DD1406DEA2D145D80660CF95928542E3B087756CE9386635A9B33D3BE9B",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "30BF2315DB4895920FA8EDD4F21067F570A11EEDCF7AC71EB06DD5E27EBB7DF8",
+    "seed": 20260911,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "30BF2315DB4895920FA8EDD4F21067F570A11EEDCF7AC71EB06DD5E27EBB7DF8",
+    "seed": 20260911,
+    "surface": "traffic"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "94ED489144CBDD3746CD8080DF3BAFFE350EF86A9ADFC57CB240A2545C8A739A",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "unique_control",
+    "packet_count": 384,
+    "pcap_sha256": "94ED489144CBDD3746CD8080DF3BAFFE350EF86A9ADFC57CB240A2545C8A739A",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "031A14D302994D076A8EEE2D14D5A6CC59F271731E103ABEC9391F2F6368E506",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "reuse_gap",
+    "packet_count": 384,
+    "pcap_sha256": "031A14D302994D076A8EEE2D14D5A6CC59F271731E103ABEC9391F2F6368E506",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "A9248849229AEBEA84FE554BB64D41D75C7F72866FC8A11EC333FC57B8D31393",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_boundary_displacement",
+    "packet_count": 528,
+    "pcap_sha256": "885BA80678815005CDB80885889DC6B103DD3EE586DF74E39DD0BFF618222724",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 384,
+    "pcap_sha256": "D949BE62BF6494843F7F9D9FD2F55062717193FC1B4C905D5D420E604935C91F",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "export_window_omission",
+    "packet_count": 192,
+    "pcap_sha256": "F48BA68AFB94365998450277B97CFBB7490F1AA1B80A847F84E6FF16BCA2CE22",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "82C235815A0ED6AA80F2C313A2BCE5291308047C965E55E15EDE9B44E3275211",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_calibrated",
+    "packet_count": 384,
+    "pcap_sha256": "D757603E97E64500C167C403EA1BC184F6C714ADF5006A30E2F50F6D9404608A",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "80E86D03DAFAF2CAEDE38A3C71467DFDE4D586DFAB759ADED2D578D18A83D32E",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "clock_understated_collision",
+    "packet_count": 384,
+    "pcap_sha256": "3BE37AFDFAEB210EB53C3BEBA20E7ADB8DDF97CA16436FD413825076A8BF97A9",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "81560E0C7834AF5A846EFE87410A8DA3C47844A2A8D28A00F82B166176B958ED",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_fresh",
+    "packet_count": 384,
+    "pcap_sha256": "F53BDEC950FE00E09882C59B961BC8C7C503A69ED2F677C8DA66C1F03AB46BA5",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "FFAF3CB4C2BAD15F9C1981F53A887F87A6FBAC2FC2461DE4E3B63C564139194D",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_known_stale",
+    "packet_count": 384,
+    "pcap_sha256": "62A843BF1AE7E703CBA3F0CB639784D1913A0A7A0616AB419B58BB492290B28F",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "52634A4FDC372A7E3F82082B6238E2B55CBA5F0D9BC9D1A863DCAE9C61B234FD",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "nat_false_fresh_collision",
+    "packet_count": 384,
+    "pcap_sha256": "71E6A12169A09A495FE4B0E03CD13D5B29479F779E5DB23CB4C481FCB41EC533",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 672,
+    "pcap_sha256": "8E8068FB4B4579B47ECE8CA8E58CFA48D0651EA5A05C4E9731CD63C2ED528C29",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "combined_stress",
+    "packet_count": 462,
+    "pcap_sha256": "C72DF222F5643A3CA7107828DC04570A92C620A507B60CD79604B3A59E08AE32",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "FE78DE61DA016BCE66E3AAEAAD2AD58BA78B409AAF5F56410F939D3D8F8EF717",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_udp_directionality_surface",
+    "packet_count": 264,
+    "pcap_sha256": "FE78DE61DA016BCE66E3AAEAAD2AD58BA78B409AAF5F56410F939D3D8F8EF717",
+    "seed": 20260912,
+    "surface": "traffic"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "C12088DCC578F63EF97742458647F7BB18E4007C020D0474BDDD2779E03815C6",
+    "seed": 20260912,
+    "surface": "threat"
+  },
+  {
+    "arm": "sessionization_tcp_termination_surface",
+    "packet_count": 288,
+    "pcap_sha256": "C12088DCC578F63EF97742458647F7BB18E4007C020D0474BDDD2779E03815C6",
+    "seed": 20260912,
+    "surface": "traffic"
+  }
+]

@@ -1,0 +1,987 @@
+{
+  "schema_version": 3,
+  "purpose": "Public copies of frozen benchmark records, and the one benchmark file adapted for this repository. Each entry gives the SHA-256 of the frozen original, which the locked records, run manifests and scripts quote, the SHA-256 of the file in this repository, and the number of changes of each rule.",
+  "scope": "The files under code/observability_contract_benchmark/, data/observability_contract_benchmark/ and results/observability_contract_benchmark/. Each of them is a byte copy of its frozen record, except the 89 public copies under entries, the adapted file under adapted_files, and four documents written for this release: code/observability_contract_benchmark/README.md, code/observability_contract_benchmark/requirements.txt, data/observability_contract_benchmark/README.md and results/observability_contract_benchmark/RESULT_SUMMARY.md. Files outside these three folders (the root documents, the two inventories and the files of the firewall audit and of the AIT benchmark) are not covered by this manifest.",
+  "counting": "Each number is the count of changes of that kind in the file. A removed line or block is counted once under each kind it held, so one line can add to more than one rule.",
+  "rules": {
+    "tool-run-id": "run-folder identifiers that named a tool or a workstation are replaced by labels taken from the manuscript (confirmatory_run, confirmatory_run_relaunch2, observability_contract_benchmark, matched_coverage_comparison, twin_witness_arm, default_profile_arm, twin_witness_evaluation_v1, twin_witness_evaluation_d1, default_profile_evaluation, split_session_evaluation, recount, recount_attempt1, third_count, recount_adjudication, audit_code_correction and three firewall_audit_* labels)",
+    "relative-path": "in run_record/RAW_HASHES.sha256 each listed file name is written relative to the folder that holds the run folders instead of as an absolute path on the run host",
+    "controlled-workspace-absolute-path": "absolute project paths are replaced by <project>",
+    "posix-home-path": "home-directory paths on the run host are replaced by <run-host-workdir> or <run-host-home>",
+    "local-archive-path": "the local path of the authors' input archive of the runs is replaced by <archive>",
+    "physical-hostname": "host names are replaced by run-host and workstation-1 to workstation-3",
+    "tool-or-model-name": "names of the software and model versions that executed and re-evaluated the runs are replaced by interim labels, which the attribution-line and role-label rules then remove",
+    "attribution-line": "lines and record entries that named the tool, model or session that wrote, edited, ran or reviewed a record are emptied in text and code and removed from JSON records",
+    "internal-process-record": "passages that recorded the drafting, review, lock and verification history of a protocol, and the identity of the code owner in the audit-code correction, are emptied or, where they end a file, cut; a bracketed note in the file marks each omitted block",
+    "role-label": "reviewer and evaluator labels left inside kept text are replaced by the role they played (for example changed-scope review, independent pre-run review, independent review) or removed, three JSON keys are renamed accordingly, and one argument of an internal logging call is withheld",
+    "restricted-deployment-detail": "one historical entry that recorded deployment details of the operational site is withheld",
+    "peer-review-quotation": "verbatim quotations of the comments that the editor and the reviewers made on the manuscript are removed",
+    "peer-review-attribution": "passages that reported what a reviewer or the editor said or asked, reviewer item labels and references to the decision letter are removed. A design statement whose only link to the review was such an attribution is kept without it",
+    "reply-and-writing-plan": "plans of the manuscript text that answers the review are removed: text work, deliverables, review items declined or mapped to text, and the response-letter column of a reporting table",
+    "approval-history": "records of who decided, accepted, approved, built or checked which version, decision identifiers and entries kept as history from earlier versions are removed; the decisions themselves stay, with their dates",
+    "review-and-writing-attribution": "attributions of a clause to a finding or a condition of a preregistration, changed-scope or results review, to an internal consultation, to an open question of the protocol draft or to the writer of the draft are removed. The clause stays",
+    "session-instruction": "in the four evaluation packets, the instructions that named private project folders are replaced by the same restriction without the folder names",
+    "repository-path": "the input and output paths of the adapted figure source point into this repository",
+    "manuscript-text-plan": "plans that place manuscript or Supporting Information text in named sections, tables, paragraphs or sentences, or that prescribe changes to existing passages of the manuscript, its abstract or its contribution list, are removed. A bracketed note in the same line marks each removal. The rules fixed before the results on what an outcome allows the paper to state or requires it to disclose stay",
+    "project-layout-path": "paths into the private folders of the project are written with neutral roots. The root <runs> stands for the folder that holds the run folders, <audit-records> for the protocol, step and audit records of the revision arms and <project-records> for the working and locked copies of the protocols. The roots <earlier-manuscript> and <revised-manuscript> stand for two manuscript source folders and <input-archive> for the input archive of the runs. The folders inside them take neutral names (package_b_protocol, package_b_run, method_audit, d2_search, protocol_drafts, L4 to L7, W1). In prose a path is replaced by the role of the file or by the path of its copy in this repository. The name of another project of the authors and of a restricted folder is withheld. The file code/observability_contract_benchmark/README.md maps every root to this repository",
+    "workflow-name": "names of the tools, rule documents and records of the authors' research workflow are replaced by their roles. Code and records use placeholders (<authors-workflow>, <protocol-lock-tool>, <lineage-preflight-tool>, <run-manifest-writer>, <freeze-tool>, <durability-plan-gate>, <run-durability-rules>, <experiment-registry>). Prose uses words such as the protocol-lock tool, the authors' study-design rules or the methodology change ledger",
+    "project-instruction": "instructions to run a command of the authors' workflow or to write a record in the private project layout are restated with neutral roles; the step, its order and its condition stay",
+    "unpublished-reference": "references to records that this repository does not carry (line numbers of withheld protocol rows, a line of an earlier manuscript source, line numbers of the authors' internal rule documents, private working notes and unshipped step records) are removed or restated through their public counterpart, and a reference to an archived record names the record in this repository that replaced it"
+  },
+  "invariants": "Measured on 2026-11-28 against the frozen originals, for the 89 entries and not for the adapted file. Line structure: 87 public copies keep the line count and line terminators of the frozen original. The 2 protocol copies that end early at a note keep the numbers and terminators of their kept lines, and a removed line is left empty or holds a one-line note. Outside the counted changes the projection writes every character unchanged. JSON: each of the 25 JSON copies parses to the structure of the frozen object, that is, the keys in order, the list lengths and the value types. The exceptions are the removed tool and model members, three renamed keys and keys that are file paths, which the identifier and layout rules rewrite like any other string. Python: each of the 38 Python copies parses to the syntax tree of the frozen code once string literals, docstrings and the literal parts of f-strings are set aside. The expressions inside f-strings are compared, and the removed tool and model entries are taken out on both sides. The changes in these copies therefore lie in strings and comments.",
+  "entries": [
+    {
+      "path": "code/observability_contract_benchmark/analysis/bootstrap_full_r3_seed_clusters.py",
+      "original_sha256": "da63e05aeb06d498f2863ec7f6f05924d2a662f675595f03ca978b79c189279c",
+      "public_sha256": "1fa6c54f13a7e0d5a4f7bfd03ccafe081dcb61bbc36fa320d8e735c5afd0bfb0",
+      "rules": {
+        "attribution-line": 2,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/comparison/independent_eval.py",
+      "original_sha256": "920b17e309ac9a2e93f095a941bf476e72421443f605b604c13938507ea3ff69",
+      "public_sha256": "3fdc8b518971bfa14d14a67da659f6430924a546c79974ce51f118db826e9e5d",
+      "rules": {
+        "attribution-line": 4,
+        "project-layout-path": 3,
+        "tool-or-model-name": 4
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/comparison/r1_a1.py",
+      "original_sha256": "985fa9e699708759d6f51c68fb9555383a844d0e68001636742f687cfb9275b6",
+      "public_sha256": "c02fae5187858ae2024558edc7122739c369893aad388a16e15185591239a1c5",
+      "rules": {
+        "project-layout-path": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/comparison/r1common.py",
+      "original_sha256": "4ee0d500e49565db95ca817519d6e08bd659d04c141a25ef36be170a8dec5255",
+      "public_sha256": "066326ec3da7edc9df4e9eb517154fa9929e1add55763d0038bf2a7f250e17ce",
+      "rules": {
+        "workflow-name": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/comparison/step0_extract.py",
+      "original_sha256": "a15590ad67f1d7c52ad5c57df553ab2fb6bd9cda85e9c98bcfc4464c22b60e1e",
+      "public_sha256": "8c2466970c71219c0525f88a7b969248ac1292ba39b0047ffc423f40b1e0aca1",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "tool-or-model-name": 2,
+        "tool-run-id": 17,
+        "workflow-name": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/comparison/step0_extract_exporter_records.py",
+      "original_sha256": "0356593f8c483681e249bbec35595990efbdaeda62187f78b2b57c7c4836d72f",
+      "public_sha256": "346d584851fe9f1a0f48810541e432e68647bd962b2ec8c76782e60bbaa330ba",
+      "rules": {
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/dev_fake_docker.py",
+      "original_sha256": "c75b125b8e686bbb8d1d532be0870ae9086748ad882300f442a1b1236da2512e",
+      "public_sha256": "306e6b84e3b36bf44c0db37cb5c6f859af36e991ef7f50de7b73729e946acec5",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/dev_fake_docker_step0.py",
+      "original_sha256": "0082e0b05cc1eda079e99f52242b4e375a24a6def65481010ed84e779dea7790",
+      "public_sha256": "b26d73586a48f20de5b673a7a04e7d1763489a9562c1eb1791da07c65d740235",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/e1_controller.py",
+      "original_sha256": "654d5ca3f566106735f644a42cd03344befa89a305f2930ad6951dc609081ec6",
+      "public_sha256": "25127bd681eb3169088c658c681b597cbdbda12f3f9dbf107b08fcf44b590a64",
+      "rules": {
+        "attribution-line": 3,
+        "controlled-workspace-absolute-path": 1,
+        "physical-hostname": 1,
+        "project-layout-path": 10,
+        "tool-or-model-name": 5,
+        "tool-run-id": 2,
+        "workflow-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/e1_twin_witness.py",
+      "original_sha256": "26104c135cbeaefa3ccc9a6d3bfd9c116c8d8b24753005879db64a74463bcd7a",
+      "public_sha256": "60717cad49766676784895d5d4ce06f921863fbccfa4a324a82bd02abdb09328",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/e2_controller.py",
+      "original_sha256": "8f067ec59a20d2e1e2249146053049f20a976991b64c874b2bdc4713fc522121",
+      "public_sha256": "63fadd9ec5f77e48dd8bba3a412f5c08cc6148a04ad3de290eaf43e577f7188c",
+      "rules": {
+        "attribution-line": 2,
+        "controlled-workspace-absolute-path": 1,
+        "physical-hostname": 1,
+        "project-layout-path": 9,
+        "tool-or-model-name": 3,
+        "tool-run-id": 1,
+        "workflow-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/pkgb_compare.py",
+      "original_sha256": "f59e063917087bc90f23089a82396437bed2c8607574c22c725571807f0e8794",
+      "public_sha256": "7a6e760cce10486c575d09075ab5574b76c6084c96730f1e17c90eb827829d85",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/pkgb_decisions.py",
+      "original_sha256": "2d1b5b79e12bf736c41ac6507a7b84a1a245efb921761e13f4a76a2a6f472881",
+      "public_sha256": "ae1b9b0552964c1f5014fa395e86fad587cc0043369cf4745ee19a924c2c9c97",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "review-and-writing-attribution": 1,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/pkgb_runlib.py",
+      "original_sha256": "dbc9093690085400b781dbf2602de581b172ac70da7fa2e4fad53096177ce5da",
+      "public_sha256": "92338d0032f9cc72ba2d0d93373a2133b9805ea1770ce4f413505aea5023ebc4",
+      "rules": {
+        "attribution-line": 3,
+        "physical-hostname": 2,
+        "project-layout-path": 3,
+        "role-label": 1,
+        "tool-or-model-name": 6,
+        "tool-run-id": 1,
+        "workflow-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/preflight_pkgb.py",
+      "original_sha256": "68933baf44a07ff05e12e2c94a989d00cee9819720bc54f6442d3525c081618b",
+      "public_sha256": "950eedab2341e94196de7cb21de1bb1c05239fa463c0cf83dbda9fabd1ad0b2d",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "review-and-writing-attribution": 2,
+        "tool-or-model-name": 3,
+        "workflow-name": 10
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/step0_extract_r3env.py",
+      "original_sha256": "9339d1cd3a3afbda117cb0cddeb7210acaae7ca7ba3b4aac854a3d4148444fe6",
+      "public_sha256": "339aa11dc7d1167fb3790f51fccef176cbaa8eb9bc1c0a33948a1a0c4ebc08d1",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "project-layout-path": 5,
+        "review-and-writing-attribution": 2,
+        "tool-or-model-name": 3,
+        "tool-run-id": 2
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/step0_pkgb.py",
+      "original_sha256": "f7f61ca1c9317419d73b95af5d222f21892f0a487ba8d0238df6788cb6385975",
+      "public_sha256": "54d9b47795e006ac620d1db8828566faeeeea5a0ba6467ba89ec1a8dcf6d9942",
+      "rules": {
+        "attribution-line": 4,
+        "physical-hostname": 4,
+        "posix-home-path": 2,
+        "project-layout-path": 5,
+        "review-and-writing-attribution": 5,
+        "tool-or-model-name": 5,
+        "tool-run-id": 1,
+        "workflow-name": 6
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/test_e1_controller.py",
+      "original_sha256": "bd5cd2c1fe8ce5b2ccc36ab2eefed6c853f387339495c59b05bfc31bc90ff564",
+      "public_sha256": "572b06942746ab57915ee633ad00a4c72e89f37485b472af80f3ebd8f49af8a9",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "project-layout-path": 7,
+        "tool-or-model-name": 3,
+        "tool-run-id": 2
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/test_e1_twin_witness.py",
+      "original_sha256": "7468f236dcee092ad0957c11bfb581402c68eaaabafe699de3e3c7e2d4f61043",
+      "public_sha256": "2071817a943e4ea3bbfe11c304cae0384fdc118b4cd35150b5858b90579d6ba8",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/test_e2_controller.py",
+      "original_sha256": "660141742c374ab1a967ccb1241523d8e21b6d89d04ee63d3639c7e34f2c1dc2",
+      "public_sha256": "d11db25ca2df9d3df1f34bdf22dfe68343809c268efde2a7640a85efede96820",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/test_pkgb_compare.py",
+      "original_sha256": "2a196e98c082fedb85f859561f29565639f5d91838be5a0e0b154f85ee462c41",
+      "public_sha256": "475bbdcffb45aaadb3ee484de3f44cbbb26a995da75fdc15c043420bf6e07b37",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "project-layout-path": 1,
+        "tool-or-model-name": 3,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/test_pkgb_decisions.py",
+      "original_sha256": "33ef213a779d2e022bdf22faaac59c9c6e8a5d8ba6600c25cadb9929a8076bf8",
+      "public_sha256": "2c309721054e8c18ddff82c5f89283be9fd41d27446b2264510971010623d29f",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "project-layout-path": 1,
+        "tool-or-model-name": 3,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/test_pkgb_runlib.py",
+      "original_sha256": "b273adb53392ecae97c4b40bff03b1efdda34fdd711f4a8d3b777be0ab7ad240",
+      "public_sha256": "e602eb6cdd70b8b816fe72b321d5c7395b30190ff21111e6282998665ab4ac4d",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "project-layout-path": 3,
+        "tool-or-model-name": 3,
+        "workflow-name": 2
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_arms/test_step0_pkgb.py",
+      "original_sha256": "5614f592724c6106a758f54cee4d0245d7016bb569ea863e9655d5be910f9b63",
+      "public_sha256": "0b2cd3bec6123588b5a0be614d65bae31f0e6d0cf4ce29f462df33ed22440c36",
+      "rules": {
+        "attribution-line": 2,
+        "physical-hostname": 1,
+        "project-layout-path": 3,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/default_profile_evaluation/evaluate.py",
+      "original_sha256": "e255b5d1bae81a042392480ca4f05e50fda2302c65dfae105abff85d4f0aecc2",
+      "public_sha256": "d05bd2ffcc00debb5e165522d5fb3e57f8dd63161d3ad0d079ba0366f30b6488",
+      "rules": {
+        "project-layout-path": 6,
+        "tool-run-id": 2
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/recount/inspect_inputs.py",
+      "original_sha256": "1c4ddc8fdb1995610dac9fe694c28d1e8b55d027ea42d6ecbc9b92fb899a0116",
+      "public_sha256": "68a8025f71ea161d503bcf757046247da9eb56e36f2b28af70478529cecd59d1",
+      "rules": {
+        "project-layout-path": 3,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/split_session_evaluation/capture_phase_frozen.py",
+      "original_sha256": "308de047ed5ace1d14ce40213d4371381edcf3ccc0d6d8a07aef07f7fe4eb761",
+      "public_sha256": "b8d4320d7e62893a45a84bf8d2d1b22dfe32b6c650cab52aa0db47546daedf14",
+      "rules": {
+        "project-layout-path": 3,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/split_session_evaluation/evaluate_z.py",
+      "original_sha256": "a68361dd83fceb93409e58c6b8dff52827ec788bc1f4686aac0d9da9530702c4",
+      "public_sha256": "7ad0b334e13037311f94d183d475d249ee9f566f16a00bac1ebe705ae66254b8",
+      "rules": {
+        "project-layout-path": 3,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/split_session_evaluation/inspect_inputs.py",
+      "original_sha256": "65c590fb34c9e04ea831dcc98581e0fa85b40319dd169f8834ca2c654c0d179a",
+      "public_sha256": "f3e6ba7ca74aef6cb283d9b6f36f45025012b3d7777261a7d21f3a81e7a7847b",
+      "rules": {
+        "project-layout-path": 5,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/third_count/crosscheck_independent.py",
+      "original_sha256": "8601402e25cdb00bbde61deab65a811aa7dff9381c73af26df54c09f5bafdc11",
+      "public_sha256": "c8aee01b4edabbedcc34ec4bf619e9f5480288f2105e5d39a849b11234173f3a",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "project-layout-path": 2,
+        "tool-run-id": 2
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/third_count/make_manifest.py",
+      "original_sha256": "6ca7a40b1ff9b54c2aeb5d1390723a4db799bf679a56850e462ee551666ced05",
+      "public_sha256": "cf76b2ac304cc41c8adeedb35d2f1d462a90a527acbfb4f30360a75af8a62e07",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "project-layout-path": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/third_count/make_summary.py",
+      "original_sha256": "a20c91b756a004f4a34d5f3f6ac48d50189b2e80951a5f7bf6eceaa55f9a33c3",
+      "public_sha256": "a9729be52b6b9aeff78a2ef2210c90f07b75d173b9f004e9bce3e3ec4adc8fd6",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "project-layout-path": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/third_count/recount_q1c_q1d.py",
+      "original_sha256": "904ffaf8f221f8996b135f037b86acee4ec41d0005fb7b0ae2d769ffb4a478a5",
+      "public_sha256": "855ea0a957926843cf5d117f4833ad1ab3f029977203979104c8398f86b469fc",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "project-layout-path": 6,
+        "tool-run-id": 2
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/twin_evaluation/evaluate.py",
+      "original_sha256": "13a581b4992fdb6172d3a94c2a96815c553fc3716f3b51844affa0df0a94eb81",
+      "public_sha256": "aba885ade2b0138c9fe1f68b72c15623e54edce73cbe37cff2942a1074ad3f78",
+      "rules": {
+        "project-layout-path": 4
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/twin_evaluation/inputs.py",
+      "original_sha256": "2f5b7a23dfdae30fd457ff05bd08b5bdc800115f3125f428e425e94000e282f6",
+      "public_sha256": "6004d68a8d0eb3f71b2f962beeca162c9413d6ae7cb7d5cdb650a62e3855d976",
+      "rules": {
+        "project-layout-path": 7,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/revision_evaluation/twin_evaluation/inspect_inputs.py",
+      "original_sha256": "da53c20a3bd91b5286145fc2549078cd045cca0b55eb00c6598fce2c00370146",
+      "public_sha256": "35c2a4e80014287c2333c8b043f4b7d07454fc3c8d6ecfefca59cb112bcbd1d0",
+      "rules": {
+        "project-layout-path": 4
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/toolchain/launch_full_r3_relaunch2.sh",
+      "original_sha256": "718a2af3b2c703569bf495df4f72e293a91d2a1be6341e6357fe45fd94ece100",
+      "public_sha256": "785a7c0cc8f3a81726fb682579f0629aee8127073a707d3731e7b5f8095012ef",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "project-layout-path": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/toolchain/run_full_r3_relaunch2_phased.sh",
+      "original_sha256": "424249d841d8a290dd54ad915b3229fbbb0ba7ce11b08b12198aa6d6f4938257",
+      "public_sha256": "2b3a48b59f3ed229535b0cb5ff77e0e1d862e17bc18d40498a8d83265d646135",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "project-layout-path": 1,
+        "tool-run-id": 3
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/validation/adjudicate_full_r3_public_leakage.py",
+      "original_sha256": "f61de70f20eb588fe72b16414f7bb9950a77a92f3b31e8689908a775c325064c",
+      "public_sha256": "d6d38fe070a2894cbc8d4fc642cd59e86041f8e8fff74e77877bc93676ac4c93",
+      "rules": {
+        "attribution-line": 2,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "code/observability_contract_benchmark/validation/validate_full_r3_seed_cluster_bootstrap.py",
+      "original_sha256": "799e586e3504ea09f90d37aff2fd64aeb55342e67ed7d26e7b1c15c36d79030f",
+      "public_sha256": "938b9d3d6cc9717be4071d74c27fe6929d1848a99f739072b27bbe042de8a53c",
+      "rules": {
+        "attribution-line": 2,
+        "project-layout-path": 2,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/config/PACKAGE_MANIFEST.json",
+      "original_sha256": "10461c80e266ebfff82c3aa9c8eef3e3a3d6c5ac88637f0164147452f8342d95",
+      "public_sha256": "a74c6763b723b28f49b26461df67067ef30a6382db120162677d97ad1abd9da7",
+      "rules": {
+        "attribution-line": 2,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/config/frozen_harness_commands.json",
+      "original_sha256": "87a50a4ea3a4d156847b2c6ea0371ecf5c3dfebf1a28779afba6528903d625fa",
+      "public_sha256": "6625607d7a113d11909d64b5df8ab5575b7276b23eab1b61b429c37f5ab72a04",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "project-layout-path": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/config/full_r3_execution_relaunch2.json",
+      "original_sha256": "912ad18273f011b342176415cb4af5c501b385ef9f2c332f4e149b1563845bb0",
+      "public_sha256": "c2220a088dcf8d47401ef155f951532ffb56bbfed2256540d418256de0a1c9bd",
+      "rules": {
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/config/full_r3_preregistered_plan.json",
+      "original_sha256": "31fd4030feab76dd7af73828fd086970951563f3ee3188c175846663f5ae4163",
+      "public_sha256": "8db40e2e3393376f5eae45a4b6b3d15ff00fad85daeeb440bb652f4c98e1b65d",
+      "rules": {
+        "role-label": 2,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/config/full_r3_preregistered_plan_relaunch2.json",
+      "original_sha256": "43d9ab37dde7914a2c58ca4a2efaddf9bbf9cc411fdff456ddd02cb3ee99d138",
+      "public_sha256": "86bbba412328a85f5382529c22d0a0c49217c6cd3253350763670637ed3af194",
+      "rules": {
+        "role-label": 3,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/e1_eval_binding.json",
+      "original_sha256": "7e7e1bca6d3ac5586123e99e991067c192d0e459f7dfad3d0d227250155edc1d",
+      "public_sha256": "fdeb3d1a62f710c78549594d935fc5c628ab54fe29fb402da7ab7cadcc63baf7",
+      "rules": {
+        "project-layout-path": 65,
+        "tool-run-id": 65
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/e1_eval_packet.md",
+      "original_sha256": "5d4582d215b31c144b92b5c9dc6ff0933e39fab95b93b12bf46def909e08d965",
+      "public_sha256": "ed9ac7a9edbf057e189ae6aeb58552967f34d9936353c9607320ff639670ec84",
+      "rules": {
+        "project-layout-path": 17,
+        "session-instruction": 2,
+        "tool-run-id": 9
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/e1_eval_packet_d1.md",
+      "original_sha256": "01c648aeb74434087471bf09b51bc3eeed90e6f94448dbb734b1484c0bef57b5",
+      "public_sha256": "5fa5cc6a80ad89c1104aa2e7b4a989ddbd745f7eb57b011bb87d865c13e9aa4b",
+      "rules": {
+        "project-layout-path": 17,
+        "session-instruction": 2,
+        "tool-run-id": 9
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/e2_eval_binding.json",
+      "original_sha256": "90105fa8546453b87f3116e525f0eedd872601915f76a047e4e84bb7f9a0c0be",
+      "public_sha256": "29b15cd2fdf94a7636dcc4f2607af40088e37fea49aa413827156b770be14d5a",
+      "rules": {
+        "project-layout-path": 581,
+        "tool-run-id": 581
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/e2_eval_packet.md",
+      "original_sha256": "9ed8b8b1674b3d322a58071a4cbe4b51abbbe08300db9c69bbfc9abab48284e0",
+      "public_sha256": "2594b39d384f911a8090f8d26c8404d84b05b7a389ff7b749044b138f3878eca",
+      "rules": {
+        "project-layout-path": 8,
+        "session-instruction": 2,
+        "tool-run-id": 2
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/eve_members.sha256",
+      "original_sha256": "f61cfb8d3c93de47c73b613e7b35da482a5485e43395ebc9d1d84c75a30f80d3",
+      "public_sha256": "945248a35374ebcbbc68df4b5bb6a6dc7e7c2093c1d8fee25fd6b417ced1edcf",
+      "rules": {
+        "project-layout-path": 576
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/psv.sha256",
+      "original_sha256": "f48a885d93e1d4dc335a71c0d49de43d8b8792be4968215a6d525cac3be12241",
+      "public_sha256": "71e27b4edc2793c7f6da6c56b39fc2fba330947e214ae2e258b7f40a1cb4e1d1",
+      "rules": {
+        "project-layout-path": 288,
+        "tool-run-id": 288
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/public_tables.sha256",
+      "original_sha256": "486fd8ce3d3117f72a2641ba74e2827dd512d7d68da718fc8756e1acf09fea46",
+      "public_sha256": "3668c59f4bf1015654f4f75ac1b7f7c201f0db9884889afebdbc797a1955193d",
+      "rules": {
+        "project-layout-path": 288,
+        "tool-run-id": 288
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/recount_packet.md",
+      "original_sha256": "70e4270eee020f5dcede05c0ab6d98f7ab7ba2e4533c0db2763e6773e1eaa84a",
+      "public_sha256": "7040629a240315f2bb623e09f6c162c05fb4200a0b912c8d1b7c217a1e0ad4c0",
+      "rules": {
+        "local-archive-path": 1,
+        "project-layout-path": 40,
+        "session-instruction": 3,
+        "tool-run-id": 16
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/evaluation_inputs/sources.sha256",
+      "original_sha256": "e0796d4292f7311ce26b0eeb4c36eaf445aa4fb82de7f6dac6d0c06ed48cafee",
+      "public_sha256": "96b5511a7aab540de2440a781e05273fb4bba3295d24ed9676b6b13010e01a0e",
+      "rules": {
+        "project-layout-path": 8
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/preregistration/full_r3_relaunch1_deviation_record.md",
+      "original_sha256": "7315b0b53279cacfd3589f70721a0f5db8e538c5936f68d90a5562fe1564abb9",
+      "public_sha256": "249e68131cf22934ef1ae835f23474b33f8b2f1f92e3170ee2e285bb7a2955e2",
+      "rules": {
+        "attribution-line": 2,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/preregistration/full_r3_relaunch1_technical_delta.md",
+      "original_sha256": "7b28c74e660349334c5f1879bde94cde197217fd1a05e211193b34e770191829",
+      "public_sha256": "f46311d9a3b35d30b98c1d16c2d1833105fdcf1c410b26f66e49f514210ae7e9",
+      "rules": {
+        "attribution-line": 2,
+        "role-label": 1,
+        "tool-or-model-name": 3
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/preregistration/full_r3_relaunch2_technical_delta.md",
+      "original_sha256": "f24ec90e3d9f62e5a90127bd9050f1cad1705e40afd7f514dbe03ecba6ae54c4",
+      "public_sha256": "f70ac014c43dea1f0813cf7e2e3518815c9f7cc934983759dd8e9e3da0946cd2",
+      "rules": {
+        "attribution-line": 2,
+        "role-label": 4,
+        "tool-or-model-name": 6,
+        "approval-history": 4,
+        "workflow-name": 1,
+        "review-and-writing-attribution": 1
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/preregistration/full_r3_resource_derivation.md",
+      "original_sha256": "7bdd1a1001f9eae867330a7f53e0c81414d5d842e6d608d1cba7a6ed67457be3",
+      "public_sha256": "7461d8b498dc97204684c8839285fafb92238d5af860f646738fa798f9588b0f",
+      "rules": {
+        "attribution-line": 4,
+        "tool-or-model-name": 6
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/preregistration/full_run_analysis_plan_r3.md",
+      "original_sha256": "c2b7028aa1da847d722502ee87afafa65e7bd9944cc80984f23c9b452dabc970",
+      "public_sha256": "8d8360fed705acb322881d6ba135647541e87e4720a1aca29f4cb29f3f593b1a",
+      "rules": {
+        "attribution-line": 2,
+        "role-label": 5,
+        "tool-or-model-name": 7
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/preregistration/numeric_comparison_register.md",
+      "original_sha256": "70a303c7381d46d2d9715557cdff0ed9aefb43e025cc89ee0152ad6f96d01e4e",
+      "public_sha256": "7e6ec276afa228986ac3a60b2942922d3a3f2661bdb71fae980804cda583b45a",
+      "rules": {
+        "attribution-line": 2,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/protocols/matched_coverage_protocol.md",
+      "original_sha256": "fb4b7dfb80e2eed4495346ba5e744ed3209eafd5b3a0829cd891d8850ab2345c",
+      "public_sha256": "d46d91be91e1dfdd69ddaf72fa609e6fedc81e0ca1f2d8c5945a32e97f213667",
+      "rules": {
+        "approval-history": 3,
+        "attribution-line": 2,
+        "internal-process-record": 52,
+        "local-archive-path": 1,
+        "manuscript-text-plan": 6,
+        "peer-review-attribution": 8,
+        "peer-review-quotation": 1,
+        "physical-hostname": 2,
+        "project-instruction": 1,
+        "project-layout-path": 5,
+        "reply-and-writing-plan": 9,
+        "tool-or-model-name": 16,
+        "workflow-name": 2
+      },
+      "note": "the public copy ends at line 200 with a note; lines 201 to 250 of the frozen text are omitted"
+    },
+    {
+      "path": "data/observability_contract_benchmark/protocols/revision_arms_deviation_D1.md",
+      "original_sha256": "c339fa0ae122a5a3c406963c9d117b34f34e5c18e105531554fc5eca77893eb9",
+      "public_sha256": "7b52a0a43328c661c0c2f317a36299ca94138228c486332431d2c8b98ba9acc8",
+      "rules": {
+        "approval-history": 3,
+        "attribution-line": 2,
+        "manuscript-text-plan": 1,
+        "physical-hostname": 1,
+        "project-instruction": 2,
+        "project-layout-path": 21,
+        "review-and-writing-attribution": 4,
+        "role-label": 7,
+        "tool-or-model-name": 15,
+        "tool-run-id": 2,
+        "workflow-name": 3,
+        "unpublished-reference": 2
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/protocols/revision_arms_deviation_D2.md",
+      "original_sha256": "e0ed26cc09c249d2dac72fc549bdde3a051fe2197ead0addebe68347be3865ff",
+      "public_sha256": "90ee3c3c76a0e4f22729c54e25a02d1a402b2980ee2300d2e94f497a6fc0dedb",
+      "rules": {
+        "approval-history": 4,
+        "attribution-line": 2,
+        "manuscript-text-plan": 2,
+        "peer-review-attribution": 1,
+        "physical-hostname": 1,
+        "project-instruction": 3,
+        "project-layout-path": 27,
+        "reply-and-writing-plan": 2,
+        "review-and-writing-attribution": 12,
+        "role-label": 3,
+        "tool-or-model-name": 8,
+        "tool-run-id": 3,
+        "workflow-name": 5
+      }
+    },
+    {
+      "path": "data/observability_contract_benchmark/protocols/revision_arms_protocol.md",
+      "original_sha256": "7ecd70a06952e00e938b05f3652fc47fe06cb588bddf93064946009c6225ec91",
+      "public_sha256": "76526995a6473fd5cbd6a5853c3b71dcd651561a55404b6fecff0cf96d58f722",
+      "rules": {
+        "approval-history": 30,
+        "attribution-line": 2,
+        "internal-process-record": 291,
+        "local-archive-path": 1,
+        "manuscript-text-plan": 19,
+        "peer-review-attribution": 15,
+        "peer-review-quotation": 5,
+        "physical-hostname": 4,
+        "posix-home-path": 1,
+        "project-instruction": 4,
+        "project-layout-path": 40,
+        "reply-and-writing-plan": 33,
+        "restricted-deployment-detail": 2,
+        "review-and-writing-attribution": 128,
+        "role-label": 5,
+        "tool-or-model-name": 116,
+        "tool-run-id": 4,
+        "workflow-name": 16
+      },
+      "note": "the public copy ends at line 425 with a note; lines 426 to 577 of the frozen text are omitted"
+    },
+    {
+      "path": "results/observability_contract_benchmark/aggregate/seed_cluster_bootstrap_intervals.json",
+      "original_sha256": "4a5c03d48f0c8be04ce4a90c261bcf7cf1428636596ca5469da67f06f0aa2edd",
+      "public_sha256": "506ad302c385da5b3e933a6b1cf726fd1829e0b2ca7a07c77e2e42e665eb180e",
+      "rules": {
+        "attribution-line": 2,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/default_profile/RESULTS_SUMMARY.md",
+      "original_sha256": "515889c054da62c1d515cac9dee14b1c871198e9441b4d3a0d881ccd8b9961c3",
+      "public_sha256": "ae063ebaca97c746306e25f7fd523636baa3d40081b7672a67cdd33ee989e1c2",
+      "rules": {
+        "physical-hostname": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/matched_coverage/RESULTS_SUMMARY.md",
+      "original_sha256": "fee98729fd8b8d75833249a0986e6200c386e98c3dd9e29af8cd567cb0d50943",
+      "public_sha256": "8ca6e7064078cb1ecd79248acf4f4091f620af8fd3898a53715551862f44513e",
+      "rules": {
+        "attribution-line": 1,
+        "project-layout-path": 1,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/matched_coverage/defect_review.json",
+      "original_sha256": "520807085d60a90995778c4a87674517ab284536e688ecd37f082f4377d543ff",
+      "public_sha256": "8fca0678b7b6b0c97ffd4945a04869c856446731961236a4530ba5e3d9d82763",
+      "rules": {
+        "attribution-line": 1,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/matched_coverage/independent/comparison.json",
+      "original_sha256": "bda0645b04ce71f976da01fea137d7e82718b7660c442c3c67ed455faa5af19c",
+      "public_sha256": "d88bbbd4557b9a22fc583fc9f2cc7bbe824cb4086b0fe596690540eeb0dafb98",
+      "rules": {
+        "attribution-line": 2,
+        "project-layout-path": 1,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/matched_coverage/independent/independent_counts.json",
+      "original_sha256": "485efcb1b1c1336802d7de409c639ff995ab2e3382b163f1ea8613b39acea78f",
+      "public_sha256": "95f53c8d5d755327b3e8e857b36cedc25a0b00755a131b47694e54d4869ea4e1",
+      "rules": {
+        "attribution-line": 2,
+        "project-layout-path": 1,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/recount/ADJUDICATION_R1C_R1D.json",
+      "original_sha256": "639f79f485809ac763df6d64ef78ffb1119b2a562f188a58a4216833976b15d8",
+      "public_sha256": "8f70fd03d4be5802c2a4cbd8db609899fb832441cd5fcd2c9f95f46170cc51a5",
+      "rules": {
+        "project-layout-path": 2,
+        "tool-run-id": 2
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/recount/STEP3_COMPARISON_R1D.json",
+      "original_sha256": "03caf97da10d8b464685aa590b6bc3a1b5190a4eb042c06b2025ee7e9d6153ef",
+      "public_sha256": "cb6bdd91ff615769e99ce6c23b88fd9daeba7ee0339d4a180c843f9ad35cec63",
+      "rules": {
+        "project-layout-path": 5,
+        "tool-run-id": 3
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/recount/audit_code_correction.md",
+      "original_sha256": "890b07fedb870509790872dbe1ed1710f39c2f7103d905394d7c80cbdf93a650",
+      "public_sha256": "11d4efc35b6d93dbececd9835a45202db5830486eb83f96c6d5b37630a84f072",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "internal-process-record": 1,
+        "project-layout-path": 3,
+        "tool-or-model-name": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/recount/comparison_with_audit.json",
+      "original_sha256": "535df9b53d5eb4363a2d309bbd6982bbfdbf6d9a2812dd2cb599b97fd0903b3f",
+      "public_sha256": "289f9ec699be7f1776a99eca515613e7825e892d8d27d884855a503f7450d938",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "project-layout-path": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/recount/reporting_step.json",
+      "original_sha256": "1c6a973d7d59bd636d8b483b98ea8110cc98ce43dd5b3f3a2baad415c60cb13b",
+      "public_sha256": "f5c9543c45ae6e1879fba3d080088766b4116cf130995713916bfdee3c19faf3",
+      "rules": {
+        "approval-history": 3,
+        "attribution-line": 2,
+        "manuscript-text-plan": 33,
+        "physical-hostname": 1,
+        "project-layout-path": 185,
+        "review-and-writing-attribution": 3,
+        "tool-or-model-name": 6,
+        "tool-run-id": 69,
+        "workflow-name": 1,
+        "unpublished-reference": 4
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/recount/third_count_items.json",
+      "original_sha256": "0f3850115dbd5d5bf3abaf5f8426062eae65fab530000c54a69fcb98f302e40f",
+      "public_sha256": "f9819fe02f5e59f246bd3c009882e2dd5b2e6c53e31d17ab5900fc3c2813eaa8",
+      "rules": {
+        "project-layout-path": 4934,
+        "tool-run-id": 2040
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/recount/third_count_summary.md",
+      "original_sha256": "dbbf4e3d9def6a0868b358e7821e3d05dad32945ebe053e2c0dae47da01b0cd1",
+      "public_sha256": "92159e4432aafe9698ebe2775bc938f4414c5df0cb2c91dab0c0123364f8d724",
+      "rules": {
+        "project-layout-path": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/run_record/RAW_HASHES.sha256",
+      "original_sha256": "3fac2d0f7bfc90139f9a58af679fea8187696e3f0cf2f3e557965284c7197ce5",
+      "public_sha256": "296fb55cc9d8a582c8511dde69911e9c323723c5a5004f51b6b54c69a88bc88e",
+      "rules": {
+        "relative-path": 864,
+        "tool-run-id": 864
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/run_record/RUN_MANIFEST.json",
+      "original_sha256": "f1addc5d138381c3e94e75dfe952e2cde349c98362783da17d9354a441e99611",
+      "public_sha256": "17546d09d9f93462cd2f4bab8686ad8a3fe42c109302a590dae45af5b578dc4a",
+      "rules": {
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/twin_witness/RESULTS_SUMMARY.md",
+      "original_sha256": "dcd4b779346922210d45f274eb39ce2d4467a166b285b96d4d6b1e2ee8432ae6",
+      "public_sha256": "615c08dcc336fe0e9e722126944159c7ad3b0df302a69b5792ecbdbacfc422ca",
+      "rules": {
+        "physical-hostname": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/twin_witness/exact_label_crosstab.json",
+      "original_sha256": "8b007e4eb25dbf63c2d469876012a38dca6a54082ff206898e43ae9ed8ff9009",
+      "public_sha256": "c85dd1a9dbbecf22f4286298e8b69091615e761e4931d3ca1e031f2d40d95623",
+      "rules": {
+        "controlled-workspace-absolute-path": 30,
+        "project-layout-path": 30,
+        "tool-run-id": 30
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/twin_witness/record_comparison.json",
+      "original_sha256": "7120aebeded930a3c38d6f97383d2c6fa6b1c59aaca9acbb78cd0b145d3577b4",
+      "public_sha256": "3c9005add472340ce2ebce78815a634164deee7be039cd7b5eaf55fa4fea4455",
+      "rules": {
+        "controlled-workspace-absolute-path": 1,
+        "project-layout-path": 1,
+        "tool-run-id": 1
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/validation/INDEPENDENT_VALIDATION.json",
+      "original_sha256": "0b5b88e71782d997e6d99513476bd5f803fdeb236c235c82cbd0f98fe1533070",
+      "public_sha256": "f2dac0d8d41188b8f3a5ce84bce5a4ba7ec680d22bcf49722810d87253ebe5f2",
+      "rules": {
+        "attribution-line": 2,
+        "tool-or-model-name": 2
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/validation/INDEPENDENT_VALIDATION_POST_ADJUDICATION_20260828.json",
+      "original_sha256": "ed4ae0ea22327bf64f8ac7253b20a9cc69905169979c17d1a5783ea2e06f0760",
+      "public_sha256": "42d8f4f07bd194eeed36d02f319bc5fec23c1d147888e044d95017e5244dfb71",
+      "rules": {
+        "attribution-line": 4,
+        "role-label": 5,
+        "tool-or-model-name": 9
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/validation/INDEPENDENT_VALIDATION_POST_ADJUDICATION_20260828_DIFF.json",
+      "original_sha256": "f68c909f6aa84e0894c3640d149b080f125291c9f25de43e1513987d16f27253",
+      "public_sha256": "9bfbf54d25c16861d9a6bae62cac94b0b5ffe9c0ab4213825e9177c173eb33aa",
+      "rules": {
+        "attribution-line": 4,
+        "role-label": 5,
+        "tool-or-model-name": 9
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/validation/INDEPENDENT_VALIDATION_PUBLIC_LEAKAGE_ADJUDICATION.json",
+      "original_sha256": "0533538df8ea037cf7c5714cd3ecfaa16533643760cb676320a6f4a7008ebbed",
+      "public_sha256": "db1d0edf13a2df92c2be074119b252f01fef2ab99be30baf71b3142d29874061",
+      "rules": {
+        "attribution-line": 2,
+        "controlled-workspace-absolute-path": 5,
+        "project-layout-path": 5,
+        "tool-or-model-name": 2,
+        "tool-run-id": 5
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/validation/SEED_CLUSTER_BOOTSTRAP_REVALIDATION_20260828.json",
+      "original_sha256": "f8e2139b700fbfcb4166d595c96b127b90cd9b76c3060b83a5c186c9ed56c04d",
+      "public_sha256": "500f00403c1798ef1decef713d40cc406eeac64756975db04f6542e27baf8413",
+      "rules": {
+        "attribution-line": 2,
+        "project-layout-path": 6,
+        "tool-or-model-name": 2,
+        "tool-run-id": 4
+      }
+    },
+    {
+      "path": "results/observability_contract_benchmark/validation/SEED_CLUSTER_BOOTSTRAP_VALIDATION.json",
+      "original_sha256": "ea66c959074cdc31d51d035b6699220b34d5c66a12d361fed84e7369575a0762",
+      "public_sha256": "1494cbff19f0be46bc72a69af42a3343005c8de2565f5476a0f5e0a6938ef804",
+      "rules": {
+        "attribution-line": 2,
+        "project-layout-path": 6,
+        "tool-or-model-name": 2,
+        "tool-run-id": 4
+      }
+    }
+  ],
+  "adapted_files": [
+    {
+      "path": "code/observability_contract_benchmark/figures/plot_observability_contract_outcomes.py",
+      "original_sha256": "a70c83181f7db825af7811a8fcee7e32a684ecf526d630f4a856b96fb0530edd",
+      "public_sha256": "bb0b02f21f81c92ccfd6e38c1a519da57d661aaa18ad357158a8148bdfbcab70",
+      "rules": {
+        "repository-path": 3
+      },
+      "change": "adapted to run inside this repository. The root is resolved three folders above the script instead of one, and the frozen aggregate is read from results/observability_contract_benchmark/aggregate/endpoint_summary.json instead of the run folder. The output folder is created before the figure is written, and the docstring names this source and the output. The plotting code is otherwise unchanged."
+    }
+  ]
+}

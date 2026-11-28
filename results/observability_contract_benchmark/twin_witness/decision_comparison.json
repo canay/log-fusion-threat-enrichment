@@ -1,0 +1,307 @@
+{
+ "differing_units": [],
+ "differing_witness_units": [],
+ "four_rules": [
+  {
+   "complete": true,
+   "rule": "tuple_unique",
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "tuple_unique",
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "tuple_unique",
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "tuple_unique",
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "nearest_time",
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "nearest_time",
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "nearest_time",
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "nearest_time",
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "declared_contract",
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "declared_contract",
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "declared_contract",
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "declared_contract",
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "guarded_contract",
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "guarded_contract",
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "guarded_contract",
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  },
+  {
+   "complete": true,
+   "rule": "guarded_contract",
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288
+  }
+ ],
+ "structural_defects": [],
+ "threat_tables_used": "today",
+ "witness_rules": [
+  {
+   "classes_frozen": {
+    "rejected": 288
+   },
+   "classes_twin": {
+    "rejected": 288
+   },
+   "complete": true,
+   "post_hoc": true,
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288,
+   "witness_rule": "duration_filter"
+  },
+  {
+   "classes_frozen": {
+    "rejected": 288
+   },
+   "classes_twin": {
+    "rejected": 288
+   },
+   "complete": true,
+   "post_hoc": true,
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288,
+   "witness_rule": "duration_filter"
+  },
+  {
+   "classes_frozen": {
+    "rejected": 288
+   },
+   "classes_twin": {
+    "rejected": 288
+   },
+   "complete": true,
+   "post_hoc": true,
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288,
+   "witness_rule": "duration_filter"
+  },
+  {
+   "classes_frozen": {
+    "rejected": 288
+   },
+   "classes_twin": {
+    "rejected": 288
+   },
+   "complete": true,
+   "post_hoc": true,
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288,
+   "witness_rule": "duration_filter"
+  },
+  {
+   "classes_frozen": {
+    "rejected": 288
+   },
+   "classes_twin": {
+    "rejected": 288
+   },
+   "complete": true,
+   "post_hoc": true,
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288,
+   "witness_rule": "count_check"
+  },
+  {
+   "classes_frozen": {
+    "rejected": 288
+   },
+   "classes_twin": {
+    "rejected": 288
+   },
+   "complete": true,
+   "post_hoc": true,
+   "structural_defects": 0,
+   "threat_engine": "T1",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288,
+   "witness_rule": "count_check"
+  },
+  {
+   "classes_frozen": {
+    "rejected": 288
+   },
+   "classes_twin": {
+    "rejected": 288
+   },
+   "complete": true,
+   "post_hoc": true,
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F1",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288,
+   "witness_rule": "count_check"
+  },
+  {
+   "classes_frozen": {
+    "rejected": 288
+   },
+   "classes_twin": {
+    "rejected": 288
+   },
+   "complete": true,
+   "post_hoc": true,
+   "structural_defects": 0,
+   "threat_engine": "T2",
+   "traffic_pipeline": "F2",
+   "units_differing": 0,
+   "units_equal": 288,
+   "units_passing": 288,
+   "witness_rule": "count_check"
+  }
+ ],
+ "witness_structural_defects": []
+}

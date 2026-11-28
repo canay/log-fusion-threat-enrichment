@@ -1,0 +1,10 @@
+{
+ "constant_rows": 1541,
+ "csv_sha256": "6560CA7A11021EB6EC6FF8996C137C1137CB7063F164D0404F11A889829C6FA7",
+ "frozen_input_sha256": "5CBDBB6B3CED448F7805985A2EE08BE105A212469EB0EB4446A75E2A16344507",
+ "loso_note": "leave-one-seed-out bounds of Section 4.3 are cross-referenced only for the zero-divergence surface cells they were computed for; they are not transferred to outcome rates",
+ "protocol_item": "A3.1-A3.3",
+ "rows": 1920,
+ "scope": "seed sensitivity of exact outcome rates; not a convergence or best-solution analysis",
+ "written_at": "2026-11-01T17:41:43+0300"
+}

@@ -1,0 +1,270 @@
+{
+ "clock": "2026-11-19T23:19:27+03:00",
+ "sources": {
+  "corrected_audit_output": {
+   "path": "<runs>/audit_code_correction/out/audit_checks.stdout.txt",
+   "sha256": "3ACC08A81A0F20DFABCF7F3C202536912C947EE87006324B99F8174766FA3546"
+  },
+  "original_audit_output": {
+   "path": "<audit-records>/method_audit/out/audit_checks.stdout.txt",
+   "sha256": "312D1D0A0A7EA935DF54F0A4EE1900F8C18D848623E38B5EFE3EC12C170EE8BD"
+  },
+  "recount": {
+   "path": "<runs>/recount/out/recount/R_items.json",
+   "sha256": "58430796F9282AF3EDF686E05CA9E6D9C6F07E884F2F3694FD6D00A2E405043A"
+  },
+  "third": {
+   "path": "<runs>/third_count/out/recount/R_items.json",
+   "sha256": "0F3850115DBD5D5BF3ABAF5F8426062EAE65FAB530000C54A69FCB98F302E40F"
+  }
+ },
+ "numbers": {
+  "original_audit": {
+   "(a) reuse_gap T1/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T1/F2 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F2 unsafe before->after": "144->0",
+   "(c) export_boundary_displacement T1/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T1/F2 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F2 unsafe before->after": "38->0",
+   "(e) clock_understated_collision T1/F1 unsafe before->after": "144->24",
+   "(e) clock_understated_collision T1/F2 unsafe before->after": "144->24",
+   "(e) clock_understated_collision T2/F1 unsafe before->after": "144->24",
+   "(e) clock_understated_collision T2/F2 unsafe before->after": "144->24",
+   "(d) export_boundary_displacement T1/F1 correct lost": "9",
+   "(d) export_boundary_displacement T1/F2 correct lost": "9",
+   "(d) export_boundary_displacement T2/F1 correct lost": "9",
+   "(d) export_boundary_displacement T2/F2 correct lost": "9",
+   "(f) clock_calibrated T1/F1 kept of accepted": "144/144",
+   "(f) clock_calibrated T2/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T1/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T2/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T1/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T2/F1 kept of accepted": "144/144",
+   "(f) unique_control T1/F1 kept of accepted": "144/144",
+   "(f) unique_control T2/F1 kept of accepted": "144/144",
+   "(g) pooled T1/F1 coverage before": "731/1125",
+   "(g) = ratio before": "0.6498",
+   "(h) pooled T1/F1 coverage after": "722/1125",
+   "(h) = ratio after": "0.6418",
+   "(i) sessionization_udp_directionality_surface T1/F2 correct lost": "72",
+   "(i) sessionization_udp_directionality_surface T2/F2 correct lost": "72"
+  },
+  "corrected_audit": {
+   "(a) reuse_gap T1/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T1/F2 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F2 unsafe before->after": "144->0",
+   "(c) export_boundary_displacement T1/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T1/F2 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F2 unsafe before->after": "38->0",
+   "(e) clock_understated_collision T1/F1 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T1/F2 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T2/F1 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T2/F2 unsafe before->after": "144->0",
+   "(d) export_boundary_displacement T1/F1 correct lost": "9",
+   "(d) export_boundary_displacement T1/F2 correct lost": "9",
+   "(d) export_boundary_displacement T2/F1 correct lost": "9",
+   "(d) export_boundary_displacement T2/F2 correct lost": "9",
+   "(f) clock_calibrated T1/F1 kept of accepted": "144/144",
+   "(f) clock_calibrated T2/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T1/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T2/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T1/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T2/F1 kept of accepted": "144/144",
+   "(f) unique_control T1/F1 kept of accepted": "144/144",
+   "(f) unique_control T2/F1 kept of accepted": "144/144",
+   "(g) pooled T1/F1 coverage before": "731/1125",
+   "(g) = ratio before": "0.6498",
+   "(h) pooled T1/F1 coverage after": "722/1125",
+   "(h) = ratio after": "0.6418",
+   "(i) sessionization_udp_directionality_surface T1/F2 correct lost": "72",
+   "(i) sessionization_udp_directionality_surface T2/F2 correct lost": "72"
+  },
+  "recount": {
+   "(a) reuse_gap T1/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T1/F2 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F2 unsafe before->after": "144->0",
+   "(c) export_boundary_displacement T1/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T1/F2 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F2 unsafe before->after": "38->0",
+   "(e) clock_understated_collision T1/F1 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T1/F2 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T2/F1 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T2/F2 unsafe before->after": "144->0",
+   "(d) export_boundary_displacement T1/F1 correct lost": "9",
+   "(d) export_boundary_displacement T1/F2 correct lost": "9",
+   "(d) export_boundary_displacement T2/F1 correct lost": "9",
+   "(d) export_boundary_displacement T2/F2 correct lost": "9",
+   "(f) clock_calibrated T1/F1 kept of accepted": "144/144",
+   "(f) clock_calibrated T2/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T1/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T2/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T1/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T2/F1 kept of accepted": "144/144",
+   "(f) unique_control T1/F1 kept of accepted": "144/144",
+   "(f) unique_control T2/F1 kept of accepted": "144/144",
+   "(g) pooled T1/F1 coverage before": "731/1125",
+   "(g) = ratio before": "0.6498",
+   "(h) pooled T1/F1 coverage after": "722/1125",
+   "(h) = ratio after": "0.6418",
+   "(i) sessionization_udp_directionality_surface T1/F2 correct lost": "72",
+   "(i) sessionization_udp_directionality_surface T2/F2 correct lost": "72"
+  },
+  "third": {
+   "(a) reuse_gap T1/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T1/F2 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F2 unsafe before->after": "144->0",
+   "(c) export_boundary_displacement T1/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T1/F2 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F2 unsafe before->after": "38->0",
+   "(e) clock_understated_collision T1/F1 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T1/F2 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T2/F1 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T2/F2 unsafe before->after": "144->0",
+   "(d) export_boundary_displacement T1/F1 correct lost": "9",
+   "(d) export_boundary_displacement T1/F2 correct lost": "9",
+   "(d) export_boundary_displacement T2/F1 correct lost": "9",
+   "(d) export_boundary_displacement T2/F2 correct lost": "9",
+   "(f) clock_calibrated T1/F1 kept of accepted": "144/144",
+   "(f) clock_calibrated T2/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T1/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T2/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T1/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T2/F1 kept of accepted": "144/144",
+   "(f) unique_control T1/F1 kept of accepted": "144/144",
+   "(f) unique_control T2/F1 kept of accepted": "144/144",
+   "(g) pooled T1/F1 coverage before": "not reported in the audit's pooling (no per-cell coverage)",
+   "(g) = ratio before": "not reported in the audit's pooling (no per-cell coverage)",
+   "(h) pooled T1/F1 coverage after": "not reported in the audit's pooling (no per-cell coverage)",
+   "(h) = ratio after": "not reported in the audit's pooling (no per-cell coverage)",
+   "(i) sessionization_udp_directionality_surface T1/F2 correct lost": "72",
+   "(i) sessionization_udp_directionality_surface T2/F2 correct lost": "72"
+  }
+ },
+ "corrected_audit_pooled_T1": {
+  "F1": [
+   "731/1125",
+   "722/1125"
+  ],
+  "F2": [
+   "731/1125",
+   "650/1125"
+  ]
+ },
+ "compared_again_with_recount": {
+  "differences": [],
+  "verdict": "AGREE"
+ },
+ "decision_R-1d": {
+  "differences_per_pair": {
+   "corrected_audit+recount": [],
+   "corrected_audit+third": [
+    "(g) pooled T1/F1 coverage before",
+    "(g) = ratio before",
+    "(h) pooled T1/F1 coverage after",
+    "(h) = ratio after"
+   ],
+   "recount+third": [
+    "(g) pooled T1/F1 coverage before",
+    "(g) = ratio before",
+    "(h) pooled T1/F1 coverage after",
+    "(h) = ratio after"
+   ]
+  },
+  "note": "the third count's (g) and (h) are missing comparands (no value in the audit's T1 pooling), not numerical differences",
+  "step4_exact_values_recount_vs_third": {
+   "(e) clock_understated_collision T1/F1 unsafe before->after": [
+    "144->0",
+    "144->0"
+   ],
+   "(e) clock_understated_collision T1/F2 unsafe before->after": [
+    "144->0",
+    "144->0"
+   ],
+   "(e) clock_understated_collision T2/F1 unsafe before->after": [
+    "144->0",
+    "144->0"
+   ],
+   "(e) clock_understated_collision T2/F2 unsafe before->after": [
+    "144->0",
+    "144->0"
+   ]
+  },
+  "step4_condition_met": true,
+  "original_audit_value_of_e": "superseded (step 4)",
+  "pairs_sharing_every_number": [
+   "corrected_audit+recount"
+  ],
+  "decision": "pass",
+  "admitted_values": {
+   "(a) reuse_gap T1/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T1/F2 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F1 unsafe before->after": "144->0",
+   "(a) reuse_gap T2/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T1/F2 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F1 unsafe before->after": "144->0",
+   "(b) combined_stress T2/F2 unsafe before->after": "144->0",
+   "(c) export_boundary_displacement T1/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T1/F2 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F1 unsafe before->after": "38->0",
+   "(c) export_boundary_displacement T2/F2 unsafe before->after": "38->0",
+   "(e) clock_understated_collision T1/F1 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T1/F2 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T2/F1 unsafe before->after": "144->0",
+   "(e) clock_understated_collision T2/F2 unsafe before->after": "144->0",
+   "(d) export_boundary_displacement T1/F1 correct lost": "9",
+   "(d) export_boundary_displacement T1/F2 correct lost": "9",
+   "(d) export_boundary_displacement T2/F1 correct lost": "9",
+   "(d) export_boundary_displacement T2/F2 correct lost": "9",
+   "(f) clock_calibrated T1/F1 kept of accepted": "144/144",
+   "(f) clock_calibrated T2/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T1/F1 kept of accepted": "144/144",
+   "(f) nat_fresh T2/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T1/F1 kept of accepted": "144/144",
+   "(f) sessionization_udp_directionality_surface T2/F1 kept of accepted": "144/144",
+   "(f) unique_control T1/F1 kept of accepted": "144/144",
+   "(f) unique_control T2/F1 kept of accepted": "144/144",
+   "(g) pooled T1/F1 coverage before": "731/1125",
+   "(g) = ratio before": "0.6498",
+   "(h) pooled T1/F1 coverage after": "722/1125",
+   "(h) = ratio after": "0.6418",
+   "(i) sessionization_udp_directionality_surface T1/F2 correct lost": "72",
+   "(i) sessionization_udp_directionality_surface T2/F2 correct lost": "72"
+  },
+  "identity_failures_on_admitted_values": []
+ },
+ "positive_controls": {
+  "original_output_reproduces_L5_comparison": [
+   "(e) clock_understated_collision T1/F1 unsafe before->after",
+   "(e) clock_understated_collision T1/F2 unsafe before->after",
+   "(e) clock_understated_collision T2/F1 unsafe before->after",
+   "(e) clock_understated_collision T2/F2 unsafe before->after"
+  ],
+  "altered_value_found": true,
+  "verdict": "PASS"
+ }
+}

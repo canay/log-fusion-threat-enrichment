@@ -1,0 +1,761 @@
+{
+  "checks": {
+    "community_id_cross_version": true,
+    "decision_count": true,
+    "decision_recompute": true,
+    "dose_endpoint_recompute": true,
+    "endpoint_recompute": true,
+    "f2_far_clock_probe": true,
+    "f2_transport_conservation": true,
+    "feed_process_balance": true,
+    "inferential_pair_count": true,
+    "pool_count": true,
+    "public_leakage": false,
+    "row_order_decoupled": true,
+    "rule_sid_set": true,
+    "surface_level_independent_recompute": true,
+    "surface_numeric_policy_frozen": true,
+    "threshold_straddle": true
+  },
+  "decision_mismatches": [],
+  "dose_endpoint_mismatches": [],
+  "endpoint_mismatches": [],
+  "expected_decision_rows": 55296,
+  "imports_primary_analyzer": false,
+  "independent_surface_summary": {
+    "incomplete": 0,
+    "levels": [
+      {
+        "arm": "sessionization_tcp_termination_surface",
+        "leave_one_seed_out": [
+          [
+            20260901,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260902,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260903,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260904,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260905,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260906,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260907,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260908,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260909,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260910,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260911,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260912,
+            0,
+            66,
+            0.0443751726181843
+          ]
+        ],
+        "n_unique_pairs": 72,
+        "outcome_divergent_pairs": 0,
+        "pair_level_margin_closed": true,
+        "pair_level_one_sided_95_upper": 0.04075368623063996,
+        "record_surface_divergent_pairs": 72,
+        "seed_cluster_events": 0,
+        "seed_cluster_one_sided_95_upper": 0.2209221919455558,
+        "surface_level": "eof_without_fin"
+      },
+      {
+        "arm": "sessionization_tcp_termination_surface",
+        "leave_one_seed_out": [
+          [
+            20260901,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260902,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260903,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260904,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260905,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260906,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260907,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260908,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260909,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260910,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260911,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260912,
+            0,
+            66,
+            0.0443751726181843
+          ]
+        ],
+        "n_unique_pairs": 72,
+        "outcome_divergent_pairs": 0,
+        "pair_level_margin_closed": true,
+        "pair_level_one_sided_95_upper": 0.04075368623063996,
+        "record_surface_divergent_pairs": 0,
+        "seed_cluster_events": 0,
+        "seed_cluster_one_sided_95_upper": 0.2209221919455558,
+        "surface_level": "fin_forward_last"
+      },
+      {
+        "arm": "sessionization_tcp_termination_surface",
+        "leave_one_seed_out": [
+          [
+            20260901,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260902,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260903,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260904,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260905,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260906,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260907,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260908,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260909,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260910,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260911,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260912,
+            0,
+            66,
+            0.0443751726181843
+          ]
+        ],
+        "n_unique_pairs": 72,
+        "outcome_divergent_pairs": 0,
+        "pair_level_margin_closed": true,
+        "pair_level_one_sided_95_upper": 0.04075368623063996,
+        "record_surface_divergent_pairs": 72,
+        "seed_cluster_events": 0,
+        "seed_cluster_one_sided_95_upper": 0.2209221919455558,
+        "surface_level": "fin_reverse_tail"
+      },
+      {
+        "arm": "sessionization_tcp_termination_surface",
+        "leave_one_seed_out": [
+          [
+            20260901,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260902,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260903,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260904,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260905,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260906,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260907,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260908,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260909,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260910,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260911,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260912,
+            0,
+            66,
+            0.0443751726181843
+          ]
+        ],
+        "n_unique_pairs": 72,
+        "outcome_divergent_pairs": 0,
+        "pair_level_margin_closed": true,
+        "pair_level_one_sided_95_upper": 0.04075368623063996,
+        "record_surface_divergent_pairs": 72,
+        "seed_cluster_events": 0,
+        "seed_cluster_one_sided_95_upper": 0.2209221919455558,
+        "surface_level": "rst_reverse_tail"
+      },
+      {
+        "arm": "sessionization_udp_directionality_surface",
+        "leave_one_seed_out": [
+          [
+            20260901,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260902,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260903,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260904,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260905,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260906,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260907,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260908,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260909,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260910,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260911,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260912,
+            0,
+            66,
+            0.0443751726181843
+          ]
+        ],
+        "n_unique_pairs": 72,
+        "outcome_divergent_pairs": 0,
+        "pair_level_margin_closed": true,
+        "pair_level_one_sided_95_upper": 0.04075368623063996,
+        "record_surface_divergent_pairs": 0,
+        "seed_cluster_events": 0,
+        "seed_cluster_one_sided_95_upper": 0.2209221919455558,
+        "surface_level": "none"
+      },
+      {
+        "arm": "sessionization_udp_directionality_surface",
+        "leave_one_seed_out": [
+          [
+            20260901,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260902,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260903,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260904,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260905,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260906,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260907,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260908,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260909,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260910,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260911,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260912,
+            0,
+            66,
+            0.0443751726181843
+          ]
+        ],
+        "n_unique_pairs": 72,
+        "outcome_divergent_pairs": 0,
+        "pair_level_margin_closed": true,
+        "pair_level_one_sided_95_upper": 0.04075368623063996,
+        "record_surface_divergent_pairs": 72,
+        "seed_cluster_events": 0,
+        "seed_cluster_one_sided_95_upper": 0.2209221919455558,
+        "surface_level": "subthreshold"
+      },
+      {
+        "arm": "sessionization_udp_directionality_surface",
+        "leave_one_seed_out": [
+          [
+            20260901,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260902,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260903,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260904,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260905,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260906,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260907,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260908,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260909,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260910,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260911,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260912,
+            0,
+            66,
+            0.0443751726181843
+          ]
+        ],
+        "n_unique_pairs": 72,
+        "outcome_divergent_pairs": 0,
+        "pair_level_margin_closed": true,
+        "pair_level_one_sided_95_upper": 0.04075368623063996,
+        "record_surface_divergent_pairs": 72,
+        "seed_cluster_events": 0,
+        "seed_cluster_one_sided_95_upper": 0.2209221919455558,
+        "surface_level": "suprathreshold"
+      },
+      {
+        "arm": "sessionization_udp_directionality_surface",
+        "leave_one_seed_out": [
+          [
+            20260901,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260902,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260903,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260904,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260905,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260906,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260907,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260908,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260909,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260910,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260911,
+            0,
+            66,
+            0.0443751726181843
+          ],
+          [
+            20260912,
+            0,
+            66,
+            0.0443751726181843
+          ]
+        ],
+        "n_unique_pairs": 72,
+        "outcome_divergent_pairs": 0,
+        "pair_level_margin_closed": true,
+        "pair_level_one_sided_95_upper": 0.04075368623063996,
+        "record_surface_divergent_pairs": 72,
+        "seed_cluster_events": 0,
+        "seed_cluster_one_sided_95_upper": 0.2209221919455558,
+        "surface_level": "threshold_crossing"
+      }
+    ],
+    "status": "PASS"
+  },
+  "leakage_findings": [
+    "29B64EFB7717A22EC68C/threat_T1.csv:arm",
+    "29B64EFB7717A22EC68C/threat_T2.csv:arm",
+    "DC7CD74581C6663F71F1/threat_T1.csv:arm",
+    "DC7CD74581C6663F71F1/threat_T2.csv:arm",
+    "FCD44C95D4D88354401E/threat_T1.csv:arm",
+    "FCD44C95D4D88354401E/threat_T2.csv:arm"
+  ],
+  "manuscript_evidence": false,
+  "max_event_order_abs_rho": 0.1,
+  "max_traffic_order_abs_rho": 0.099877916440586,
+  "observed_decision_rows": 55296,
+  "row_order_permutation": {
+    "monte_carlo_p_value": 1.0,
+    "null_exceedances": 2000,
+    "observed_global_max_abs_rho": 0.1,
+    "replicates": 2000,
+    "status": "PASS"
+  },
+  "status": "FAIL",
+  "surface_level_mismatches": [],
+  "time_probe": {
+    "absolute_error_s": 0.000453948974609375,
+    "date_time": "2026-08-28 02:56 +0300",
+    "expected_pcap_start": 1609459149.961454,
+
+    "observed_start": 1609459149.961,
+    "operation_id": "fw3-postrun-evidence-closure-20260828",
+    "protocol": "IPFIX",
+    "protocol_version": 10,
+    "raw_mutation": false,
+    "role": "compatibility input for the frozen independent validator; not scientific raw",
+    "schema_version": 1,
+    "selected_flags": [
+      "-A",
+      "milli"
+    ],
+    "source_harness_sha256": "424249D841D8A290DD54AD915B3229FBBB0BA7CE11B08B12198AA6D6F4938257",
+    "source_pcap_sha256": "FF4F4F54DC67F748BA998740F30D87D7373B33322795A1F7908740CB8A8F6753",
+    "source_prelaunch_report_sha256": "99F0E57AA3988F69BF702E1D2528B5BEF6E69B2C86CF6C8D1284700641D55BE8",
+    "source_smoke_f2_sha256": "282FABF9CA25EAF65B0268256648F3DACFDE8DB581C0F51BE9144E27BD7FD714",
+    "status": "PASS"
+
+  },
+  "transport": {
+    "basis": "record, packet, byte and error counters are conserved; softflowd writes post-increment records_sent while nfcapd compares against its pre-message record count",
+    "failed": [],
+    "sequence_channel": "KNOWN_EXPORTER_COLLECTOR_COUNTER_MISMATCH",
+    "status": "PASS"
+  }
+}

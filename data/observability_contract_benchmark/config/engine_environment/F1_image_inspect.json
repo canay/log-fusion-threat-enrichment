@@ -1,0 +1,71 @@
+[
+    {
+        "Id": "sha256:84b233d0b347701b9bfddc3627427aefc8968fc28ac3761647cdd3e78add3e37",
+        "RepoTags": [
+            "fw3/nfdump-full-r3-stable-probe:ubuntu24.04",
+            "fw3/nfdump-r22:ubuntu24.04"
+        ],
+        "RepoDigests": [
+            "fw3/nfdump-full-r3-stable-probe@sha256:84b233d0b347701b9bfddc3627427aefc8968fc28ac3761647cdd3e78add3e37",
+            "fw3/nfdump-r22@sha256:84b233d0b347701b9bfddc3627427aefc8968fc28ac3761647cdd3e78add3e37"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-08-26T22:37:59.893742619+03:00",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "DEBIAN_FRONTEND=noninteractive",
+                "TZ=UTC"
+            ],
+            "Labels": {
+                "org.opencontainers.image.version": "24.04"
+            }
+        },
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Size": 57896599,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:646eea22414270d74b0c9e9d6d3b9550701ae62e658a099825d4d15045a3630b",
+                "sha256:900640ae83ffdf7767f726820aafea26e667d98125173fe1e3ae2ac0277ca4b5"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-08-27T23:17:20.108305297Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:84b233d0b347701b9bfddc3627427aefc8968fc28ac3761647cdd3e78add3e37",
+            "size": 675,
+            "annotations": {
+                "config.digest": "sha256:6b47bce742116e096650e00962246b4b7726af1e9595b1f748efc10a3ca90ed0"
+            }
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "docker.io/fw3/nfdump-r22"
+                }
+            ],
+            "Build": [
+                {
+                    "Ref": "78y77qry5b984x12jesvwl9yf",
+                    "CreatedAt": "2026-08-27T18:45:09.606211051+03:00"
+                },
+                {
+                    "Ref": "c409we7wg7n8rxiy8wvx9r4bt",
+                    "CreatedAt": "2026-08-28T02:17:20.121065133+03:00"
+                },
+                {
+                    "Ref": "p62sfj50dhjmc8a4cnepiqyuf",
+                    "CreatedAt": "2026-08-28T00:43:40.408116619+03:00"
+                },
+                {
+                    "Ref": "woga3971c3kpe5fciovwu1azd",
+                    "CreatedAt": "2026-08-27T18:45:10.173127559+03:00"
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,11 @@
+{
+ "a2_note_sha256": "8F83CB27E10B91FF63A5C8BF3BCBC97A30AE2A971994742995DA8F09A154A878",
+ "frozen_at": "2026-11-01T17:40:18+0300",
+ "outputs_sha256": {
+  "packets": "B0100D1825813BE325D24FF90777193A40CB9CA80CCFC15DE7AC569F82B5DD93",
+  "records": "0D77D13BC37D97D5662D0500BF118D52E2613C0709AF4F834F1BB65D78A4276C"
+ },
+ "packet_assignments": 106128,
+ "protocol_item": "A2.2 freezing: derivation outputs hashed before the ledger-derived membership is opened",
+ "records": 23040
+}

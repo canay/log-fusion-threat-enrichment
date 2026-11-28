@@ -1,0 +1,26 @@
+softflowd v1.1.1 starting data collection
+Exporting flows from /work/input_revi to [127.0.0.1]:9995
+Shutting down after pcap EOF
+Shutting down on user request
+Number of active flows: 0
+Packets processed: 528
+Fragments: 0
+Ignored packets: 0 (0 non-IP, 0 too short)
+Flows expired: 36 (0 forced)
+Flows exported: 36 (72 records) in 3 packets (0 failures)
+
+Expired flow statistics:  minimum       average       maximum
+  Flow bytes:                 389           701          1051
+  Flow packets:                 8            15            22
+  Duration:                  0.22s         1.21s         2.65s
+
+Expired flow reasons:
+       tcp =         0   tcp.rst =         0   tcp.fin =         0
+       udp =         0      icmp =         0   general =         0
+   maxlife =         0
+over 2 GiB =         0
+  maxflows =         0
+   flushed =        36
+
+Per-protocol statistics:     Octets      Packets   Avg Life    Max Life
+        Unknown (6):          25224          528       1.21s       2.65s

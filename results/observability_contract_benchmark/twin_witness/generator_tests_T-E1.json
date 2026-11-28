@@ -1,0 +1,965 @@
+{
+ "details": {
+  "T-E1-8": {
+   "files_compared": 39,
+   "problems": [],
+   "randomness_findings": [],
+   "status": "PASS"
+  },
+  "root_a": {
+   "T-E1-1": {
+    "failures": [],
+    "pools": 12,
+    "rows": [
+     {
+      "on_disk": "71F7BA8E8AB9",
+      "rebuilt": "71F7BA8E8AB9",
+      "recorded": "71F7BA8E8AB9",
+      "seed": 20260901
+     },
+     {
+      "on_disk": "666E480B9DE3",
+      "rebuilt": "666E480B9DE3",
+      "recorded": "666E480B9DE3",
+      "seed": 20260902
+     },
+     {
+      "on_disk": "95672F7D79AF",
+      "rebuilt": "95672F7D79AF",
+      "recorded": "95672F7D79AF",
+      "seed": 20260903
+     },
+     {
+      "on_disk": "70615B76461F",
+      "rebuilt": "70615B76461F",
+      "recorded": "70615B76461F",
+      "seed": 20260904
+     },
+     {
+      "on_disk": "E1B1AE65C9ED",
+      "rebuilt": "E1B1AE65C9ED",
+      "recorded": "E1B1AE65C9ED",
+      "seed": 20260905
+     },
+     {
+      "on_disk": "C728DB384FD0",
+      "rebuilt": "C728DB384FD0",
+      "recorded": "C728DB384FD0",
+      "seed": 20260906
+     },
+     {
+      "on_disk": "EB276A7A2157",
+      "rebuilt": "EB276A7A2157",
+      "recorded": "EB276A7A2157",
+      "seed": 20260907
+     },
+     {
+      "on_disk": "5D1CDBCAB7EC",
+      "rebuilt": "5D1CDBCAB7EC",
+      "recorded": "5D1CDBCAB7EC",
+      "seed": 20260908
+     },
+     {
+      "on_disk": "0741BBEC0DA2",
+      "rebuilt": "0741BBEC0DA2",
+      "recorded": "0741BBEC0DA2",
+      "seed": 20260909
+     },
+     {
+      "on_disk": "AD5C08558BDA",
+      "rebuilt": "AD5C08558BDA",
+      "recorded": "AD5C08558BDA",
+      "seed": 20260910
+     },
+     {
+      "on_disk": "1BA2057E15AF",
+      "rebuilt": "1BA2057E15AF",
+      "recorded": "1BA2057E15AF",
+      "seed": 20260911
+     },
+     {
+      "on_disk": "031A14D30299",
+      "rebuilt": "031A14D30299",
+      "recorded": "031A14D30299",
+      "seed": 20260912
+     }
+    ],
+    "status": "PASS"
+   },
+   "T-E1-2": {
+    "by_seed": {
+     "20260901": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260902": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260903": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260904": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260905": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260906": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260907": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260908": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260909": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260910": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260911": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260912": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-3": {
+    "by_seed": {
+     "20260901": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260902": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260903": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260904": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260905": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260906": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260907": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260908": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260909": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260910": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260911": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260912": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-4": {
+    "by_seed": {
+     "20260901": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260902": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260903": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260904": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260905": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260906": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260907": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260908": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260909": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260910": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260911": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260912": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-5": {
+    "by_seed": {
+     "20260901": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260902": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260903": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260904": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260905": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260906": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260907": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260908": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260909": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260910": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260911": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260912": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-6": {
+    "failures": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-7": {
+    "by_seed": {
+     "20260901": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260902": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260903": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260904": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260905": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260906": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260907": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260908": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260909": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260910": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260911": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260912": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "controls": {
+    "checksum_negative": true,
+    "checksum_positive": true,
+    "difference_model_flags_stray_byte": true,
+    "flag_check_fails_without_twin": true,
+    "randomness_scan_detects_import": true,
+    "status": "PASS",
+    "stream_check_fails_on_pair": true
+   }
+  },
+  "root_b": {
+   "T-E1-1": {
+    "failures": [],
+    "pools": 12,
+    "rows": [
+     {
+      "on_disk": "71F7BA8E8AB9",
+      "rebuilt": "71F7BA8E8AB9",
+      "recorded": "71F7BA8E8AB9",
+      "seed": 20260901
+     },
+     {
+      "on_disk": "666E480B9DE3",
+      "rebuilt": "666E480B9DE3",
+      "recorded": "666E480B9DE3",
+      "seed": 20260902
+     },
+     {
+      "on_disk": "95672F7D79AF",
+      "rebuilt": "95672F7D79AF",
+      "recorded": "95672F7D79AF",
+      "seed": 20260903
+     },
+     {
+      "on_disk": "70615B76461F",
+      "rebuilt": "70615B76461F",
+      "recorded": "70615B76461F",
+      "seed": 20260904
+     },
+     {
+      "on_disk": "E1B1AE65C9ED",
+      "rebuilt": "E1B1AE65C9ED",
+      "recorded": "E1B1AE65C9ED",
+      "seed": 20260905
+     },
+     {
+      "on_disk": "C728DB384FD0",
+      "rebuilt": "C728DB384FD0",
+      "recorded": "C728DB384FD0",
+      "seed": 20260906
+     },
+     {
+      "on_disk": "EB276A7A2157",
+      "rebuilt": "EB276A7A2157",
+      "recorded": "EB276A7A2157",
+      "seed": 20260907
+     },
+     {
+      "on_disk": "5D1CDBCAB7EC",
+      "rebuilt": "5D1CDBCAB7EC",
+      "recorded": "5D1CDBCAB7EC",
+      "seed": 20260908
+     },
+     {
+      "on_disk": "0741BBEC0DA2",
+      "rebuilt": "0741BBEC0DA2",
+      "recorded": "0741BBEC0DA2",
+      "seed": 20260909
+     },
+     {
+      "on_disk": "AD5C08558BDA",
+      "rebuilt": "AD5C08558BDA",
+      "recorded": "AD5C08558BDA",
+      "seed": 20260910
+     },
+     {
+      "on_disk": "1BA2057E15AF",
+      "rebuilt": "1BA2057E15AF",
+      "recorded": "1BA2057E15AF",
+      "seed": 20260911
+     },
+     {
+      "on_disk": "031A14D30299",
+      "rebuilt": "031A14D30299",
+      "recorded": "031A14D30299",
+      "seed": 20260912
+     }
+    ],
+    "status": "PASS"
+   },
+   "T-E1-2": {
+    "by_seed": {
+     "20260901": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260902": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260903": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260904": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260905": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260906": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260907": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260908": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260909": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260910": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260911": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     },
+     "20260912": {
+      "pool_list_equal": true,
+      "problems": [],
+      "status": "PASS",
+      "twins_equal": 24
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-3": {
+    "by_seed": {
+     "20260901": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260902": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260903": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260904": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260905": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260906": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260907": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260908": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260909": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260910": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260911": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260912": {
+      "differing_packets": 264,
+      "flag_changes_found": 96,
+      "problems": [],
+      "status": "PASS"
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-4": {
+    "by_seed": {
+     "20260901": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260902": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260903": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260904": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260905": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260906": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260907": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260908": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260909": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260910": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260911": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260912": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-5": {
+    "by_seed": {
+     "20260901": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260902": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260903": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260904": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260905": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260906": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260907": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260908": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260909": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260910": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260911": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     },
+     "20260912": {
+      "problems": [],
+      "status": "PASS",
+      "twins_ok": 24
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-6": {
+    "failures": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "T-E1-7": {
+    "by_seed": {
+     "20260901": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260902": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260903": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260904": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260905": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260906": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260907": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260908": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260909": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260910": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260911": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     },
+     "20260912": {
+      "ledger_rows": 384,
+      "problems": [],
+      "status": "PASS"
+     }
+    },
+    "failed_pools": [],
+    "pools": 12,
+    "status": "PASS"
+   },
+   "controls": {
+    "checksum_negative": true,
+    "checksum_positive": true,
+    "difference_model_flags_stray_byte": true,
+    "flag_check_fails_without_twin": true,
+    "randomness_scan_detects_import": true,
+    "status": "PASS",
+    "stream_check_fails_on_pair": true
+   }
+  }
+ },
+ "e1_module_sha256": "26104C135CBEAEFA3CCC9A6D3BFD9C116C8D8B24753005879DB64A74463BCD7A",
+ "generation": {
+  "files": 40,
+  "pools": 12,
+  "status": "E1_TWIN_INPUTS_GENERATED_NOT_EVIDENCE",
+  "twin_packets": 4608,
+  "twins": 288
+ },
+ "generations_equal": true,
+ "overall": "PASS",
+ "python": "3.12.3",
+ "summary": {
+  "T-E1-1": {
+   "root_a": "PASS",
+   "root_b": "PASS"
+  },
+  "T-E1-2": {
+   "root_a": "PASS",
+   "root_b": "PASS"
+  },
+  "T-E1-3": {
+   "root_a": "PASS",
+   "root_b": "PASS"
+  },
+  "T-E1-4": {
+   "root_a": "PASS",
+   "root_b": "PASS"
+  },
+  "T-E1-5": {
+   "root_a": "PASS",
+   "root_b": "PASS"
+  },
+  "T-E1-6": {
+   "root_a": "PASS",
+   "root_b": "PASS"
+  },
+  "T-E1-7": {
+   "root_a": "PASS",
+   "root_b": "PASS"
+  },
+  "T-E1-8": "PASS",
+  "controls": {
+   "root_a": "PASS",
+   "root_b": "PASS"
+  }
+ },
+ "test_module_sha256": "7468F236DCEE092AD0957C11BFB581402C68EAAABAFE699DE3E3C7E2D4F61043"
+}

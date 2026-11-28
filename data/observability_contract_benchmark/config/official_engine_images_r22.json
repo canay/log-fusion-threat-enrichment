@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "suricata_7": {
+    "tag": "jasonish/suricata:7.0.17",
+    "expected_local_image_id": "sha256:aed2b2f53b52cfd04741b2a5d98a567e16173b50745f693c21bb56edec9c8f4c",
+    "build_recipe": "upstream official image; immutable local image ID and image-inspect manifest are the executable provenance surface"
+  },
+  "suricata_8": {
+    "tag": "jasonish/suricata:8.0.6",
+    "expected_local_image_id": "sha256:ca6a3fad1e7765a8cf9f20a1f5e2cc3698dcda3ac10901a979b296e50601f99e",
+    "build_recipe": "upstream official image; immutable local image ID and image-inspect manifest are the executable provenance surface"
+  },
+  "custom_images": {
+    "f1_dockerfile": "docker/nfdump.Dockerfile",
+    "f2_dockerfile": "docker/softflowd-nfdump.Dockerfile",
+    "softflowd_commit": "222999df35407b834c8549549e5878875d8ca8f4"
+  }
+}

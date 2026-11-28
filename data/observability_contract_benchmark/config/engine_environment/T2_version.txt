@@ -1,0 +1,6 @@
+Checking for capability sys_nice: no
+Warning: no sys_nice capability, use --cap-add sys_nice
+Checking for capability net_admin: no
+Warning: no net_admin capability, use --cap-add net_admin
+Warning: running as root due to missing capabilities
+This is Suricata version 8.0.6 RELEASE

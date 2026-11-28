@@ -1,0 +1,9 @@
+Bound to IPv4 host/IP: any, Port: 9995
+Init v5/v7: Default sampling: 1
+Init v9: Max number of v9 tags enabled: 105, default sampling: 1
+Init IPFIX: Max number of ipfix tags enabled: 91, default sampling: 1
+Startup nfcapd.
+Process_ipfix: New ipfix exporter: SysID: 1, Observation domain 0 from: 127.0.0.1
+Add new sampler id: -1, algorithm: 1, packet interval: 1, packet space: 0
+Ident: 'none' Flows: 84, Packets: 462, Bytes: 22086, Sequence Errors: 2, Bad Packets: 0, Blocks: 0
+Terminating nfcapd.

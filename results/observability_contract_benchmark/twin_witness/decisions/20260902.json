@@ -1,0 +1,3842 @@
+[
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0039",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0039",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0039",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0039",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0020",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0020",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0020",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0020",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0032",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0032",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0032",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0032",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0034",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0034",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0034",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0034",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0024",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0024",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0024",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0024",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0019",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0019",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0019",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0019",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0003",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0003",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0003",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0003",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "CONTRACT_ABSTAIN",
+  "event_id": "E0014",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0021",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0021",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0021",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0021",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0047",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0047",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0047",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "CONTRACT_ABSTAIN",
+  "event_id": "E0020",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0017",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0017",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0017",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0017",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0016",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0016",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0016",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0016",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0011",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0011",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0011",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0011",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0044",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0044",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0044",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0044",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0042",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0042",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0042",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0042",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "CONTRACT_ABSTAIN",
+  "event_id": "E0014",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0009",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0009",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0009",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0009",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0035",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0035",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0035",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0035",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0008",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0008",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0008",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0008",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "CONTRACT_ABSTAIN",
+  "event_id": "E0020",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0022",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0022",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0022",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0022",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0033",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0033",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0033",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0033",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0023",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0023",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0023",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0023",
+  "threat_engine": "T1",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0019",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0019",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0019",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0019",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0032",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0032",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0032",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0032",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0017",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0017",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0017",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0017",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "CONTRACT_ABSTAIN",
+  "event_id": "E0008",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0021",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0021",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0021",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0021",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0003",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0003",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0003",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0003",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0047",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0047",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0047",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "CONTRACT_ABSTAIN",
+  "event_id": "E0016",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0034",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0034",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0034",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0034",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0039",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0039",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0039",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0039",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0024",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0024",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0024",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0024",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0020",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0020",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0020",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0020",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F1"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0001",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0030",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0002",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0029",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0003",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0037",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0004",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0041",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0035",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0035",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0035",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0005",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0035",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0011",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0011",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0011",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0006",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0011",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0007",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0001",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0008",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0038",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "CONTRACT_ABSTAIN",
+  "event_id": "E0008",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0009",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0009",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0009",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0009",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0009",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0042",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0042",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0042",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0010",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0042",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0011",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0028",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0044",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0044",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0044",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0012",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0044",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0008",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0008",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0008",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0013",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0008",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0033",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0033",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0033",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0014",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0033",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0015",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0043",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0016",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0018",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "CONTRACT_ABSTAIN",
+  "event_id": "E0016",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0017",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0002",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0023",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0023",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0023",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0018",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0023",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0022",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0022",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0022",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0019",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0022",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0020",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0014",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0021",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0005",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0022",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0036",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0023",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0013",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "tuple_unique",
+  "seed": 20260902,
+  "selected_traffic_id": "T0016",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "nearest_time",
+  "seed": 20260902,
+  "selected_traffic_id": "T0016",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "declared_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0016",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ },
+ {
+  "arm": "reuse_gap",
+  "decision_class": "accepted",
+  "event_id": "E0024",
+  "rule": "guarded_contract",
+  "seed": 20260902,
+  "selected_traffic_id": "T0016",
+  "threat_engine": "T2",
+  "traffic_pipeline": "F2"
+ }
+]

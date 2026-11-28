@@ -1,0 +1,116 @@
+{
+ "by_arm_pipeline_membership": {
+  "clock_calibrated|F1": {
+   "equal": 1152
+  },
+  "clock_calibrated|F2": {
+   "equal": 1152
+  },
+  "clock_understated_collision|F1": {
+   "equal": 576
+  },
+  "clock_understated_collision|F2": {
+   "equal": 576
+  },
+  "combined_stress|F1": {
+   "equal": 936,
+   "t_prime_strictly_contained": 72
+  },
+  "combined_stress|F2": {
+   "equal": 936,
+   "t_prime_strictly_contained": 72
+  },
+  "export_boundary_displacement|F1": {
+   "equal": 864
+  },
+  "export_boundary_displacement|F2": {
+   "equal": 864
+  },
+  "export_window_omission|F1": {
+   "equal": 576
+  },
+  "export_window_omission|F2": {
+   "equal": 576
+  },
+  "nat_false_fresh_collision|F1": {
+   "equal": 1152
+  },
+  "nat_false_fresh_collision|F2": {
+   "equal": 1152
+  },
+  "nat_fresh|F1": {
+   "equal": 1152
+  },
+  "nat_fresh|F2": {
+   "equal": 1152
+  },
+  "nat_known_stale|F1": {
+   "equal": 1152
+  },
+  "nat_known_stale|F2": {
+   "equal": 1152
+  },
+  "reuse_gap|F1": {
+   "equal": 576
+  },
+  "reuse_gap|F2": {
+   "equal": 576
+  },
+  "sessionization_tcp_termination_surface|F1": {
+   "equal": 1152
+  },
+  "sessionization_tcp_termination_surface|F2": {
+   "equal": 1152
+  },
+  "sessionization_udp_directionality_surface|F1": {
+   "equal": 1008
+  },
+  "sessionization_udp_directionality_surface|F2": {
+   "equal": 1008
+  },
+  "unique_control|F1": {
+   "equal": 1152
+  },
+  "unique_control|F2": {
+   "equal": 1152
+  }
+ },
+ "freeze_sha256": "627631C79382879FDF690A9FE5A530AA813CDAFD2820B62A513024F73720E736",
+ "i_membership": {
+  "equal": 22896,
+  "t_prime_strictly_contained": 144
+ },
+ "ii_cardinality": {
+  "equal": 22896,
+  "t_prime_smaller": 144
+ },
+ "ii_mixed_records_frozen": 1440,
+ "ii_mixed_records_t_prime": 1440,
+ "iii_packets_per_pipeline": {
+  "F1|1": 53064,
+  "F2|1": 53064
+ },
+ "iv_capture_vs_exporter_counter": {
+  "equal": 23040
+ },
+ "iv_exporter_records_not_uniquely_matched": 0,
+ "label": "partial",
+ "packets_per_pipeline": {
+  "F1": 53064,
+  "F2": 53064
+ },
+ "records": 23040,
+ "role_unresolved_pools": 0,
+ "scope_sentence": "a capture-based, ledger-file-independent re-derivation. It shares the capture\nclock, the directed-tuple convention, the forward-direction rule, and the +/-2 ms interval rule with the\noriginal derivation; it removes the dependence on the ledger file, not on those conventions.",
+ "v_packet_classes": {
+  "F1|decoded": 6480,
+  "F1|inferred": 32534,
+  "F1|unresolved": 14050,
+  "F2|decoded": 6480,
+  "F2|inferred": 32534,
+  "F2|unresolved": 14050
+ },
+ "v_record_inferred_total": 65068,
+ "v_record_unresolved_total": 28100,
+ "written_at": "2026-11-01T17:41:42+0300"
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260901/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "24887B7172CA46D8EC25",
+    "seed": 20260901,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260901/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260901/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260902/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "6A717115CC7F0DBFF985",
+    "seed": 20260902,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260902/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260902/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260903/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "21042F43E082F63E6150",
+    "seed": 20260903,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260903/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260903/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260904/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "7CC6D73786B2D76AE9D4",
+    "seed": 20260904,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260904/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260904/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260905/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "C17A385DBBCACF9C1FE5",
+    "seed": 20260905,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260905/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260905/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260906/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "9195C8F46256630EB6B1",
+    "seed": 20260906,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260906/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260906/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260907/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "2CFE99EB8460F553B4C4",
+    "seed": 20260907,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260907/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260907/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260908/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "9165C4603F9796C4BDB4",
+    "seed": 20260908,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260908/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260908/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260909/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "B2D8F065327AE8260DBA",
+    "seed": 20260909,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260909/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260909/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260910/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "A044BA4AC33A94AF98C6",
+    "seed": 20260910,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260910/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260910/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260911/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "CED989EF2862B19E6FC4",
+    "seed": 20260911,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260911/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260911/reuse_gap/traffic.pcap"
+  },
+  {
+    "arm": "reuse_gap",
+    "contract": "inputs/contracts/20260912/reuse_gap.json",
+    "nfpcapd_active_timeout_s": 300,
+    "nfpcapd_inactive_timeout_s": 1,
+    "pool_id": "AA857604171901E2CC7F",
+    "seed": 20260912,
+    "softflowd_timeout_spec": "maxlife=300",
+    "threat_pcap": "inputs/pcap/20260912/reuse_gap/threat.pcap",
+    "traffic_pcap": "inputs/pcap/20260912/reuse_gap/traffic.pcap"
+  }
+]

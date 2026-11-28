@@ -34,5 +34,3 @@ independent operational validation. The resolved Route A reference pairs use
 the same directed tuple and timing fields later inspected by the time/tuple
 comparators. Private-firewall and AIT prevalence or performance values must not
 be pooled.
-
-<!-- Date/time: 2026-08-10 04:03 +03:00 | Tool: Codex | Model: GPT-5 | Operation ID: fw3-comcom-ait-integration-public-repo-20260810 -->

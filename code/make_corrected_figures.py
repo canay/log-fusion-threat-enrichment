@@ -80,9 +80,9 @@ def linkage(data: dict, round2: dict, out: Path) -> None:
     plt.rcParams.update({"axes.labelsize": 9.5, "xtick.labelsize": 9.0, "ytick.labelsize": 9.0})
     fig, ax = plt.subplots(1, 1, figsize=(8.25, 2.45))
     labels = [
-        "Strict-window ID membership (S)",
-        "Per-session target at 0 s (C0)",
-        "Per-session target at 30 s (C30)",
+        "Capped full-export membership",
+        "Session-window match (0 s)",
+        "Session-window match (30 s)",
     ]
     y = np.arange(len(labels))[::-1]
     shared_values = np.array([shared, shared, shared])
@@ -97,7 +97,7 @@ def linkage(data: dict, round2: dict, out: Path) -> None:
         color=C1,
         edgecolor="white",
         linewidth=0.7,
-        label=f"Shared at 0 s ({shared:,})",
+        label=f"Common rows at 0 s ({shared:,})",
         zorder=3,
     )
     ax.barh(
@@ -108,7 +108,7 @@ def linkage(data: dict, round2: dict, out: Path) -> None:
         color=ACCENT,
         edgecolor="white",
         linewidth=0.7,
-        label=f"Recovered into C30 ({restored:,})",
+        label=f"Recovered at 30 s ({restored:,})",
         zorder=3,
     )
     ax.barh(
@@ -119,7 +119,7 @@ def linkage(data: dict, round2: dict, out: Path) -> None:
         color=NEUTRAL,
         edgecolor="white",
         linewidth=0.7,
-        label=f"Outside global envelope ({per_session_only:,})",
+        label=f"Per-session-only rows ({per_session_only:,})",
         zorder=3,
     )
     for yi, total in zip(y, totals):
@@ -149,7 +149,14 @@ def linkage(data: dict, round2: dict, out: Path) -> None:
         handlelength=1.8,
     )
     fig.tight_layout(pad=0.45)
-    save(fig, out, "fig_corrected_linkage_audit")
+    fig.savefig(
+        out / "fig_operational_linkage_sets.pdf",
+        bbox_inches="tight",
+        pad_inches=0.03,
+        facecolor="white",
+        metadata={"Creator": "make_corrected_figures.py"},
+    )
+    save(fig, out, "fig_operational_linkage_sets")
     plt.rcParams.update(old_rc)
 
 

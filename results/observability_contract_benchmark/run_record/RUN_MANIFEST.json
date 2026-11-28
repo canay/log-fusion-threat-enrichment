@@ -1,0 +1,16 @@
+{
+  "atomic_unit": "seed/arm/engine invocation",
+  "attempt_id": "attempt22_full_r3_single_revision_relaunch2",
+  "completed_atomic_units": 576,
+  "ended_utc": "2026-08-27T23:31:35.853432+00:00",
+  "failure_policy": "preserve attempt and partial outputs; no splice/reuse/substitution",
+  "heartbeat_max_interval_s": 20,
+  "heartbeat_process_tree_sampling": true,
+  "output_commit": "successful unit directory is atomically renamed from *.partial to final",
+  "per_unit_timeout_s": 600,
+  "planned_atomic_units": 576,
+  "resume_policy": "scientific single-revision constraint supersedes partial resume; this newly authorized second and final exceptional relaunch starts at invocation 1 in a new hash bundle",
+  "run_id": "confirmatory_run_relaunch2",
+  "status": "COMPLETED",
+  "whole_run_timeout_s": 10800
+}

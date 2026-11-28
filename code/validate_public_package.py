@@ -7,15 +7,13 @@ import hashlib
 import json
 import re
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 
+# Host and deployment identifiers of the study environment are checked by a private scan before every
+# update of this repository; they are not listed in this public file.
 FORBIDDEN_TEXT = [
-    "[withheld]",
-    "[withheld]",
-    "[withheld]",
-    "[withheld]",
-    "[withheld]",
     "session_id_" + "hash",
     "0.071" + "801",
     "0.071" + "054",
@@ -31,13 +29,201 @@ FORBIDDEN_JSON_KEYS = {
 }
 TEXT_SUFFIXES = {".cff", ".csv", ".json", ".md", ".py", ".tex", ".txt"}
 TEXT_FILENAMES = {".gitattributes", ".gitignore", "LICENSE"}
+SKIP_PARTS = {".git", "__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache", ".ipynb_checkpoints"}
+SKIP_NAMES = {".DS_Store", "Thumbs.db", "desktop.ini"}
+BENCHMARK_TOP = ("code", "data", "results")
+BENCHMARK_NAME = "observability_contract_benchmark"
+# Frozen identities named in the manuscript: the Figure 2 source and Data S1.
+ENDPOINT_SUMMARY_SHA256 = "e1115df5a7cfcfb813568fa3fa3458963656c3a269c1a795d87b2893f62e7860"
+DATA_S1_SHA256 = "6560ca7a11021eb6ec6ff8996c137c1137cb7063f164d0404f11a889829c6fa7"
 
 
 def manifest_identity(path: Path) -> tuple[str, int]:
+    """SHA-256 and size of the stored bytes (.gitattributes declares * -text)."""
     data = path.read_bytes()
-    if path.suffix.lower() in TEXT_SUFFIXES or path.name in TEXT_FILENAMES:
-        data = data.replace(b"\r\n", b"\n").replace(b"\r", b"\n")
     return hashlib.sha256(data).hexdigest(), len(data)
+
+
+def is_package_file(path: Path, root: Path) -> bool:
+    relative = path.relative_to(root)
+    return (
+        path.is_file()
+        and not (SKIP_PARTS & set(relative.parts))
+        and path.name not in SKIP_NAMES
+        and path.suffix.lower() not in {".pyc", ".pyo"}
+    )
+
+
+def in_benchmark(relative: Path) -> bool:
+    """Files of the constructed observability-contract benchmark (no operational telemetry)."""
+    parts = relative.parts
+    return len(parts) > 1 and parts[0] in BENCHMARK_TOP and parts[1] == BENCHMARK_NAME
+
+
+def sha256_file(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def check_observability_benchmark(root: Path, errors: list[str]) -> dict:
+    """Fail-closed invariants of the constructed benchmark that the manuscript reports."""
+    bench = root / "results" / BENCHMARK_NAME
+    data = root / "data" / BENCHMARK_NAME
+    endpoint_path = bench / "aggregate" / "endpoint_summary.json"
+    if sha256_file(endpoint_path) != ENDPOINT_SUMMARY_SHA256:
+        errors.append("benchmark endpoint_summary.json is not the frozen Figure 2 source")
+    endpoint = json.loads(endpoint_path.read_text(encoding="utf-8"))
+    outcomes = ("UNIQUE_CORRECT", "UNIQUE_MIXED", "UNIQUE_WRONG", "EMPTY_UNRESOLVED",
+                "MULTIPLE_ABSTAIN", "CONTRACT_ABSTAIN")
+    cells = defaultdict(list)
+    for row in endpoint:
+        cells[(row["arm"], row["rule"])].append(row)
+        if sum(row[name] for name in outcomes) != row["n"]:
+            errors.append(f"benchmark outcome counts do not sum to n: {row['arm']} {row['rule']}")
+    if len(endpoint) != 192 or len(cells) != 48:
+        errors.append("benchmark endpoint summary must hold 12 arms x 4 rules x 4 engine/pipeline cells")
+    for key, rows in sorted(cells.items()):
+        first = tuple(rows[0][name] for name in outcomes)
+        if len(rows) != 4 or any(tuple(r[name] for name in outcomes) != first for r in rows):
+            errors.append(f"benchmark outcomes differ across engine/pipeline cells: {key}")
+    pairs = sum(rows[0]["n"] for (arm, rule), rows in cells.items() if rule == "declared_contract")
+    multiple = sum(row["MULTIPLE_ABSTAIN"] for row in endpoint)
+    contract_abstain = sum(rows[0]["CONTRACT_ABSTAIN"] for (arm, rule), rows in cells.items()
+                           if rule == "guarded_contract")
+    if pairs != 3456 or multiple != 0 or contract_abstain != 497:
+        errors.append(f"benchmark pair, multiplicity or guard counts differ: {pairs}, {multiple}, {contract_abstain}")
+    provenance = json.loads((bench / "run_record" / "RUN_PROVENANCE.json").read_text(encoding="utf-8"))
+    if (provenance.get("completed_engine_invocations") != 576
+            or provenance.get("engine_counts") != {"F1": 144, "F2": 144, "T1": 144, "T2": 144}):
+        errors.append("benchmark invocation record is not 576 = 4 x 144")
+    expected_inputs = {"contract.json", "threat_T1.csv", "threat_T2.csv", "traffic_F1.csv", "traffic_F2.csv"}
+    pools = [p for p in (bench / "public_inputs").iterdir() if p.is_dir()]
+    if len(pools) != 144 or any({f.name for f in p.iterdir()} != expected_inputs for p in pools):
+        errors.append("benchmark public inputs are not 144 pools of five files")
+    exporter_files = list((bench / "exporter_records").rglob("nfdump_private.psv"))
+    captures = list((data / "corpus" / "pcap").rglob("*.pcap"))
+    if len(exporter_files) != 288 or len(captures) != 288:
+        errors.append(f"benchmark exporter outputs or captures are not 288: {len(exporter_files)}, {len(captures)}")
+    label = json.loads((bench / "membership_rederivation" / "label.json").read_text(encoding="utf-8"))
+    if (label.get("records") != 23040 or label["i_membership"].get("equal") != 22896
+            or label["i_membership"].get("t_prime_strictly_contained") != 144):
+        errors.append("benchmark membership re-derivation counts differ from 22,896 of 23,040")
+    twin = json.loads((bench / "twin_witness" / "record_comparison.json").read_text(encoding="utf-8"))
+    if len(twin["pairs"]) != 576 or any(pair["class"] != "identical" for pair in twin["pairs"]):
+        errors.append("benchmark twin-witness pairs are not 576 identical pairs")
+    units = []
+    for path in sorted((bench / "default_profile" / "by_arm").glob("*/default_comparison.json")):
+        units.extend(json.loads(path.read_text(encoding="utf-8")))
+    if len(units) != 288 or not all(unit["identical"] for unit in units):
+        errors.append("benchmark default-profile units are not 288 identical units")
+    surface = json.loads((bench / "aggregate" / "surface_level_summary.json").read_text(encoding="utf-8"))
+    divergent = sum(level["record_surface_divergent_pairs"] for level in surface["levels"])
+    outcome_divergent = sum(level["outcome_divergent_pairs"] for level in surface["levels"])
+    if divergent != 432 or outcome_divergent != 0:
+        errors.append(f"benchmark surface divergence differs: {divergent} record, {outcome_divergent} outcome")
+    if sha256_file(bench / "seed_stability" / "Data_S1_seed_stability.csv") != DATA_S1_SHA256:
+        errors.append("benchmark Data S1 is not the published Data S1")
+    return {"pairs": pairs, "pools": len(pools), "exporter_outputs": len(exporter_files),
+            "captures": len(captures), "twin_pairs": len(twin["pairs"]), "default_units": len(units)}
+
+
+RAW_LIST_PREFIX = "confirmatory_run/full_run/attempt22_full_r3_single_revision_relaunch2/raw/"
+
+
+RAW_OUTPUTS = 864
+RAW_SHIPPED = {"engine_records": 288, "exporter_records": 576}
+
+
+def check_raw_output_bindings(root: Path, errors: list[str]) -> dict:
+    """The shipped raw Suricata and exporter outputs and the run's raw-file list match one to one.
+
+    Three counts are checked separately: the valid lines of the list, the distinct targets that they name (a target
+    named again is an error at the line where it is read, whatever its digest), and the one-to-one match between the
+    listed targets and the shipped files (every shipped file is listed with its digest, and every listed target is
+    shipped).
+    """
+    bench = root / "results" / BENCHMARK_NAME
+    listed: dict[str, str] = {}
+    valid_lines = 0
+    raw_list = (bench / "run_record" / "RAW_HASHES.sha256").read_text(encoding="utf-8").splitlines()
+    for line_no, line in enumerate(raw_list, 1):
+        digest, separator, name = line.partition("  ")
+        if not separator or not re.fullmatch(r"[0-9a-f]{64}", digest) or not name.startswith(RAW_LIST_PREFIX):
+            errors.append(f"RAW_HASHES.sha256:{line_no}: not a relative entry of the confirmatory run")
+            continue
+        valid_lines += 1
+        target = name[len(RAW_LIST_PREFIX):]
+        if target in listed:
+            errors.append(f"RAW_HASHES.sha256:{line_no}: duplicate target {target}")
+            continue
+        listed[target] = digest
+    if valid_lines != RAW_OUTPUTS:
+        errors.append(f"RAW_HASHES.sha256 has {valid_lines} valid lines, not {RAW_OUTPUTS}")
+    if len(listed) != RAW_OUTPUTS:
+        errors.append(f"RAW_HASHES.sha256 names {len(listed)} distinct targets, not {RAW_OUTPUTS}")
+    shipped = {folder: 0 for folder in RAW_SHIPPED}
+    seen: set[str] = set()
+    matched = 0
+    for folder in RAW_SHIPPED:
+        for path in sorted((bench / folder).rglob("*")):
+            if not path.is_file():
+                continue
+            name = path.relative_to(bench / folder).as_posix()
+            shipped[folder] += 1
+            if name in seen:
+                errors.append(f"{folder}/{name} is shipped twice")
+                continue
+            seen.add(name)
+            if name not in listed:
+                errors.append(f"{folder}/{name} is not listed in RAW_HASHES.sha256")
+            elif listed[name] != sha256_file(path):
+                errors.append(f"{folder}/{name} does not equal its RAW_HASHES.sha256 entry")
+            else:
+                matched += 1
+    unshipped = sorted(set(listed) - seen)
+    for name in unshipped[:10]:
+        errors.append(f"RAW_HASHES.sha256 target is not shipped: {name}")
+    if len(unshipped) > 10:
+        errors.append(f"RAW_HASHES.sha256: {len(unshipped) - 10} more targets are not shipped")
+    if shipped != RAW_SHIPPED:
+        errors.append(f"raw outputs shipped are not {RAW_SHIPPED}: {shipped}")
+    if matched != RAW_OUTPUTS:
+        errors.append(f"{matched} shipped raw outputs match their entries one to one, not {RAW_OUTPUTS}")
+    return {**shipped, "valid_lines": valid_lines, "distinct_targets": len(listed), "one_to_one": matched}
+
+
+def check_inventories(root: Path, errors: list[str]) -> tuple[int, int, int]:
+    """SHA256SUMS lists every package file once and matches; public copies and adapted files match their record."""
+    listed: dict[str, str] = {}
+    for line_no, line in enumerate((root / "SHA256SUMS").read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        digest, separator, name = line.partition("  ")
+        if not separator or not re.fullmatch(r"[0-9a-f]{64}", digest):
+            errors.append(f"SHA256SUMS:{line_no}: unparseable line")
+            continue
+        if name in listed:
+            errors.append(f"SHA256SUMS:{line_no}: duplicate entry {name}")
+        listed[name] = digest
+    expected = {
+        path.relative_to(root).as_posix()
+        for path in root.rglob("*")
+        if is_package_file(path, root) and path.relative_to(root).as_posix() != "SHA256SUMS"
+    }
+    for name in sorted(expected - set(listed)):
+        errors.append(f"file missing from SHA256SUMS: {name}")
+    for name in sorted(set(listed) - expected):
+        errors.append(f"SHA256SUMS entry absent from package: {name}")
+    for name, digest in sorted(listed.items()):
+        path = root / name
+        if path.is_file() and sha256_file(path) != digest:
+            errors.append(f"SHA256SUMS digest mismatch: {name}")
+    sanitization = json.loads((root / "SANITIZATION_MANIFEST.json").read_text(encoding="utf-8"))
+    adapted = sanitization.get("adapted_files", [])
+    for entry in sanitization["entries"] + adapted:
+        path = root / entry["path"]
+        if not path.is_file() or sha256_file(path) != entry["public_sha256"]:
+            errors.append(f"SANITIZATION_MANIFEST entry does not match: {entry['path']}")
+    return len(listed), len(sanitization["entries"]), len(adapted)
 
 
 def flatten_keys(value):
@@ -121,6 +307,23 @@ def main() -> int:
         results / "ait_controlled_benchmark" / "validation" / "deterministic_rerun_report.json",
         results / "ait_controlled_benchmark" / "validation" / "leakage_circularity_audit.json",
         results / "PUBLIC_MANIFEST.json",
+        root / "SHA256SUMS",
+        root / "SANITIZATION_MANIFEST.json",
+        root / "code" / BENCHMARK_NAME / "README.md",
+        root / "code" / BENCHMARK_NAME / "generator" / "generate_full_r3.py",
+        root / "code" / BENCHMARK_NAME / "analysis" / "analyze_full_r3.py",
+        root / "code" / BENCHMARK_NAME / "validation" / "validate_full_r3_independent.py",
+        root / "code" / BENCHMARK_NAME / "figures" / "plot_observability_contract_outcomes.py",
+        root / "data" / BENCHMARK_NAME / "README.md",
+        root / "data" / BENCHMARK_NAME / "config" / "full_r3_execution_relaunch2.json",
+        root / "data" / BENCHMARK_NAME / "protocols" / "matched_coverage_protocol.md",
+        results / BENCHMARK_NAME / "RESULT_SUMMARY.md",
+        results / BENCHMARK_NAME / "aggregate" / "endpoint_summary.json",
+        results / BENCHMARK_NAME / "aggregate" / "surface_level_summary.json",
+        results / BENCHMARK_NAME / "run_record" / "RUN_PROVENANCE.json",
+        results / BENCHMARK_NAME / "membership_rederivation" / "label.json",
+        results / BENCHMARK_NAME / "seed_stability" / "Data_S1_seed_stability.csv",
+        results / BENCHMARK_NAME / "twin_witness" / "record_comparison.json",
     ]
     for path in required:
         if not path.is_file():
@@ -581,7 +784,7 @@ def main() -> int:
 
     timestamp_pattern = re.compile(r'"[^"]*time[^"]*"\s*:\s*"\d{4}-\d{2}-\d{2}[ T]')
     for path in root.rglob("*"):
-        if not path.is_file() or ".git" in path.parts:
+        if not path.is_file() or ".git" in path.relative_to(root).parts:
             continue
         if path.stat().st_size > 5 * 1024 * 1024:
             errors.append(f"file exceeds 5 MiB: {path.relative_to(root)}")
@@ -592,7 +795,9 @@ def main() -> int:
             for needle in FORBIDDEN_TEXT:
                 if needle.lower() in text.lower():
                     errors.append(f"forbidden text {needle!r} in {path.relative_to(root)}")
-            if timestamp_pattern.search(text):
+            # The constructed benchmark keeps the process time stamps of its frozen run
+            # records; they are not operational telemetry, so the rule is scoped out there.
+            if timestamp_pattern.search(text) and not in_benchmark(path.relative_to(root)):
                 errors.append(f"absolute timestamp field in {path.relative_to(root)}")
 
     data_csv = [path for path in (root / "data").rglob("*.csv")]
@@ -643,18 +848,16 @@ def main() -> int:
 
     manifest = json.loads((results / "PUBLIC_MANIFEST.json").read_text(encoding="utf-8"))
     if manifest.get("text_identity") != (
-        "SHA-256 and byte counts use LF-normalized bytes for text files"
+        "SHA-256 and byte counts describe the stored bytes; .gitattributes "
+        "declares * -text, so every checkout reproduces them"
     ):
         errors.append("manifest text-identity rule missing or unsupported")
     listed_paths = {entry["path"] for entry in manifest["files"]}
     actual_paths = {
         path.relative_to(root).as_posix()
         for path in root.rglob("*")
-        if path.is_file()
-        and ".git" not in path.parts
-        and "__pycache__" not in path.parts
-        and path.suffix.lower() != ".pyc"
-        and path.name != "PUBLIC_MANIFEST.json"
+        if is_package_file(path, root)
+        and path.relative_to(root).as_posix() not in {"results/PUBLIC_MANIFEST.json", "SHA256SUMS"}
     }
     if listed_paths != actual_paths:
         missing_from_manifest = sorted(actual_paths - listed_paths)
@@ -679,6 +882,13 @@ def main() -> int:
         if actual_bytes != entry["bytes"]:
             errors.append(f"manifest size mismatch: {entry['path']}")
 
+    gitattributes = (root / ".gitattributes").read_text(encoding="utf-8").split()
+    if gitattributes[:2] != ["*", "-text"]:
+        errors.append(".gitattributes must declare * -text")
+    benchmark = check_observability_benchmark(root, errors)
+    raw_bound = check_raw_output_bindings(root, errors)
+    sums_entries, projected, adapted = check_inventories(root, errors)
+
     if errors:
         for item in errors:
             print(f"FAIL: {item}")
@@ -690,7 +900,8 @@ def main() -> int:
         f"onehot_metrics={len(onehot_metric_csv)} "
         f"reviewer_models={len(reviewer_models)} tie_records={len(tie_records)} "
         f"ait_feasibility_rows={len(feasibility_rows)} "
-        f"manifest_files={len(manifest['files'])}"
+        f"manifest_files={len(manifest['files'])} sha256sums={sums_entries} "
+        f"projected={projected} adapted={adapted} benchmark={benchmark} raw_outputs_bound={raw_bound}"
     )
     return 0
 

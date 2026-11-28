@@ -1,0 +1,159 @@
+{
+ "meta": {
+
+
+  "operation_id": "fw3-r1-a19-independent-recount-20261101",
+  "change_id": "MC-20261031-R1-REVIEWER-EVIDENCE-A1-A3",
+  "protocol": "<project-records>/02_design/locked_versions/R1_reviewer_evidence_protocol_locked_fb4b7dfb.md",
+  "written_at": "2026-11-01T17:45:23+03:00",
+  "purpose": "A1.9 comparison of independent counts with the primary evaluator"
+ },
+ "order_of_operations": {
+  "independent_counts_file": "out/a1/independent/independent_counts.json",
+  "independent_counts_sha256_at_compare": "485EFCB1B1C1336802D7DE409C639FF995AB2E3382B163F1EA8613B39ACEA78F",
+  "independent_counts_written_at": "2026-11-01T17:45:04+03:00",
+  "independent_counts_script_sha256": "920B17E309AC9A2E93F095A941BF476E72421443F605B604C13938507EA3FF69",
+  "compare_script_sha256": "920B17E309AC9A2E93F095A941BF476E72421443F605B604C13938507EA3FF69",
+  "script_unchanged_since_counts": true,
+  "primary_results_file": "out/a1/results/a1_results.json",
+  "primary_results_sha256": "BE45958A464708B4EDBA04406C16AAD432D9A56789A390C37261D4B3E5BCF563",
+  "primary_results_opened_at": "2026-11-01T17:45:22+03:00"
+ },
+ "cell_comparison": {
+  "comparator_alias_used": {
+   "L0": "L0",
+   "L0b": "L0b",
+   "L0c": "L0c",
+   "L0d": "L0d",
+   "L1": "L1",
+   "L2": "L2",
+   "L4": "L4",
+   "L5": "L5",
+   "declared_contract": "L0",
+   "tuple_unique": "L0b",
+   "nearest_time": "L0c",
+   "guarded_contract": "L0d"
+  },
+  "extra_alias_argument": "",
+  "dev": {
+   "their_list_present": true,
+   "their_objects": 384,
+   "cells_compared": 384,
+   "fields_compared": 2304,
+   "field_mismatches": 0,
+   "cells_with_mismatch": 0,
+   "independent_cells_not_in_primary": [],
+   "primary_cells_not_in_independent": [],
+   "primary_cells_without_decision_file": [],
+   "primary_duplicate_keys": [],
+   "primary_unparsed_objects": [],
+   "mismatches": [],
+   "mismatches_truncated": false
+  },
+  "conf": {
+   "their_list_present": true,
+   "their_objects": 384,
+   "cells_compared": 384,
+   "fields_compared": 2304,
+   "field_mismatches": 0,
+   "cells_with_mismatch": 0,
+   "independent_cells_not_in_primary": [],
+   "primary_cells_not_in_independent": [],
+   "primary_cells_without_decision_file": [],
+   "primary_duplicate_keys": [],
+   "primary_unparsed_objects": [],
+   "mismatches": [],
+   "mismatches_truncated": false
+  },
+  "total_cells_compared": 768,
+  "total_fields_compared": 4608,
+  "total_field_mismatches": 0
+ },
+ "frozen_rule_check": {
+  "scope_seeds": [
+   20260901,
+   20260902,
+   20260903,
+   20260904,
+   20260905,
+   20260906,
+   20260907,
+   20260908,
+   20260909,
+   20260910,
+   20260911,
+   20260912
+  ],
+  "rule_map": {
+   "L0": "declared_contract",
+   "L0b": "tuple_unique",
+   "L0c": "nearest_time",
+   "L0d": "guarded_contract"
+  },
+  "stats": {
+   "frozen_rows_loaded": 55296,
+   "rho_rows_checked": 55296,
+   "rho_mismatch": 0
+  },
+  "per_file": {
+   "L0_dev": {
+    "csv_rows": 6912,
+    "rows_compared": 6912,
+    "outcome_mismatch": 0,
+    "issues": {}
+   },
+   "L0_conf": {
+    "csv_rows": 6912,
+    "rows_compared": 6912,
+    "outcome_mismatch": 0,
+    "issues": {}
+   },
+   "L0b_dev": {
+    "csv_rows": 6912,
+    "rows_compared": 6912,
+    "outcome_mismatch": 0,
+    "issues": {}
+   },
+   "L0b_conf": {
+    "csv_rows": 6912,
+    "rows_compared": 6912,
+    "outcome_mismatch": 0,
+    "issues": {}
+   },
+   "L0c_dev": {
+    "csv_rows": 6912,
+    "rows_compared": 6912,
+    "outcome_mismatch": 0,
+    "issues": {}
+   },
+   "L0c_conf": {
+    "csv_rows": 6912,
+    "rows_compared": 6912,
+    "outcome_mismatch": 0,
+    "issues": {}
+   },
+   "L0d_dev": {
+    "csv_rows": 6912,
+    "rows_compared": 6912,
+    "outcome_mismatch": 0,
+    "issues": {}
+   },
+   "L0d_conf": {
+    "csv_rows": 6912,
+    "rows_compared": 6912,
+    "outcome_mismatch": 0,
+    "issues": {}
+   }
+  },
+  "rows_compared": 55296,
+  "outcome_mismatches": 0,
+  "frozen_rows_without_csv_row": {},
+  "outcome_mismatch_rows": [],
+  "selected_traffic_id_differences": [],
+  "rho_vs_frozen_resolvable_all_rows": {
+   "rows": 55296,
+   "mismatch": 0,
+   "mismatch_rows": []
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+  "checks": {
+    "all_frozen_hits_contextually_explained": true,
+    "expected_public_file_types_only": true,
+    "frozen_report_preserved": true,
+    "frozen_validator_failed_only_public_leakage": true,
+    "public_tree_unchanged_during_scan": true,
+    "self_tests_pass": true,
+    "structured_public_leakage_absent": true
+  },
+  "disposition": "contextually_closed",
+  "frozen_finding_explanations": [
+    {
+      "contextually_explained": true,
+      "occurrences": [
+        {
+          "classification": "benign_community_id_payload_substring",
+          "field": "community_id",
+          "line": 13,
+          "start_index": 14,
+          "value": "1:J/bNyJJ9REQsaRmdaucs+WEzbIA="
+        }
+      ],
+      "path": "29B64EFB7717A22EC68C/threat_T1.csv",
+      "token": "arm"
+    },
+    {
+      "contextually_explained": true,
+      "occurrences": [
+        {
+          "classification": "benign_community_id_payload_substring",
+          "field": "community_id",
+          "line": 7,
+          "start_index": 14,
+          "value": "1:J/bNyJJ9REQsaRmdaucs+WEzbIA="
+        }
+      ],
+      "path": "29B64EFB7717A22EC68C/threat_T2.csv",
+      "token": "arm"
+    },
+    {
+      "contextually_explained": true,
+      "occurrences": [
+        {
+          "classification": "benign_community_id_payload_substring",
+          "field": "community_id",
+          "line": 23,
+          "start_index": 7,
+          "value": "1:ohgJtArM0hp57rpVdRsT+ZXeSXw="
+        }
+      ],
+      "path": "DC7CD74581C6663F71F1/threat_T1.csv",
+      "token": "arm"
+    },
+    {
+      "contextually_explained": true,
+      "occurrences": [
+        {
+          "classification": "benign_community_id_payload_substring",
+          "field": "community_id",
+          "line": 20,
+          "start_index": 7,
+          "value": "1:ohgJtArM0hp57rpVdRsT+ZXeSXw="
+        }
+      ],
+      "path": "DC7CD74581C6663F71F1/threat_T2.csv",
+      "token": "arm"
+    },
+    {
+      "contextually_explained": true,
+      "occurrences": [
+        {
+          "classification": "benign_community_id_payload_substring",
+          "field": "community_id",
+          "line": 9,
+          "start_index": 18,
+          "value": "1:Qwr6wPHiSnsoXWsaarMdyL8GFMc="
+        }
+      ],
+      "path": "FCD44C95D4D88354401E/threat_T1.csv",
+      "token": "arm"
+    },
+    {
+      "contextually_explained": true,
+      "occurrences": [
+        {
+          "classification": "benign_community_id_payload_substring",
+          "field": "community_id",
+          "line": 8,
+          "start_index": 18,
+          "value": "1:Qwr6wPHiSnsoXWsaarMdyL8GFMc="
+        }
+      ],
+      "path": "FCD44C95D4D88354401E/threat_T2.csv",
+      "token": "arm"
+    }
+  ],
+  "frozen_lexical_findings": [
+    "29B64EFB7717A22EC68C/threat_T1.csv:arm",
+    "29B64EFB7717A22EC68C/threat_T2.csv:arm",
+    "DC7CD74581C6663F71F1/threat_T1.csv:arm",
+    "DC7CD74581C6663F71F1/threat_T2.csv:arm",
+    "FCD44C95D4D88354401E/threat_T1.csv:arm",
+    "FCD44C95D4D88354401E/threat_T2.csv:arm"
+  ],
+  "manuscript_evidence": false,
+  "metadata": {
+    "date_time": "2026-08-28 03:05 +03:00",
+
+    "operation_id": "fw3-postrun-evidence-closure-20260828"
+
+  },
+  "provenance": {
+    "adjudicator_sha256": "F61DE70F20EB588FE72B16414F7BB9950A77A92F3B31E8689908A775C325064C",
+    "config": "<project>\\<runs>\\observability_contract_benchmark\\configs\\full_r3_execution_relaunch2.json",
+    "config_sha256": "912AD18273F011B342176415CB4AF5C501B385EF9F2C332F4E149B1563845BB0",
+    "frozen_report": "<project>\\<runs>\\observability_contract_benchmark\\analysis\\full_r3_attempt22_relaunch2\\INDEPENDENT_VALIDATION.json",
+    "frozen_report_sha256": "0B5B88E71782D997E6D99513476BD5F803FDEB236C235C82CBD0F98FE1533070",
+    "manifest": "<project>\\<runs>\\observability_contract_benchmark\\local_full_r3\\corpus_revision1\\private\\session_manifest.json",
+    "manifest_sha256": "87DDF2A5A79A5C701207D3AC7A771D8B8A0EBDD6764C12EC88CB76E2213876B8",
+    "preserved_report": "<project>\\<runs>\\observability_contract_benchmark\\analysis\\full_r3_attempt22_relaunch2\\INDEPENDENT_VALIDATION_FROZEN_20260828.json",
+    "preserved_report_sha256": "0B5B88E71782D997E6D99513476BD5F803FDEB236C235C82CBD0F98FE1533070"
+  },
+  "public_inputs": {
+    "csv_count": 576,
+    "file_count": 720,
+    "json_count": 144,
+    "root": "<project>\\<runs>\\observability_contract_benchmark\\analysis\\full_r3_attempt22_relaunch2\\public_inputs",
+    "tree_sha256": "4AA3E3E53DFCF92400F17A3A5FD1A2762FF0AB77455A5FAC3ACDAAA43FE0A02E"
+  },
+  "requires_external_authorization": true,
+  "scope": "public_leakage_adjudication_only",
+  "self_tests": {
+    "detects_exact_arm_value": true,
+    "detects_forbidden_csv_header": true,
+    "detects_forbidden_json_key": true,
+    "detects_nonce_value": true,
+    "detects_pcap_reference": true,
+    "rejects_base64_arm_substring_false_positive": true
+  },
+  "status": "PASS",
+  "structured_leakage_findings": []
+}

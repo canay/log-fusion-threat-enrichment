@@ -48,5 +48,3 @@ python src/compare_deterministic_rerun.py
 The runner uses five fixed seeds for stochastic perturbation cells, 500
 bootstrap replicates for the baseline interval summary, a 5 GiB run-tree
 ceiling, and fail-closed resource guards.
-
-<!-- Date/time: 2026-08-10 04:03 +03:00 | Tool: Codex | Model: GPT-5 | Operation ID: fw3-comcom-ait-integration-public-repo-20260810 -->

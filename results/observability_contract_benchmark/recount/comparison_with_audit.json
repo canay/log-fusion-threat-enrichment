@@ -1,0 +1,1216 @@
+{
+ "source": "<project>\\<runs>\\recount\\out\\recount\\R_items.json",
+ "rules": "protocol 5.4",
+ "rows": [
+  {
+   "item": "R-1a",
+   "audit_number": "8 packets",
+   "audit_line": 59,
+   "audit_criterion_population": "generator source template of an ordinary TCP session (audit read generate_full_r3.py:205-244)",
+   "recount_quantity_json_path": "items[Q1a].value.ordinary_TCP_template.packets (generate_full_r3.py packet_template / frame, lines 136–143, 205–243; 98–106)",
+   "recount_exact_and_aggregation": "8 packets (syn, syn_ack, ack, marker_data, marker_ack, fin, fin_ack, last_ack)",
+   "compared_under_5_4": "8",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1a",
+   "audit_number": "5 forward",
+   "audit_line": 59,
+   "audit_criterion_population": "generator source template of an ordinary TCP session (audit read generate_full_r3.py:205-244)",
+   "recount_quantity_json_path": "items[Q1a].value.ordinary_TCP_template.packets (generate_full_r3.py packet_template / frame, lines 136–143, 205–243; 98–106)",
+   "recount_exact_and_aggregation": "5 forward",
+   "compared_under_5_4": "5",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1a",
+   "audit_number": "3 reverse",
+   "audit_line": 59,
+   "audit_criterion_population": "generator source template of an ordinary TCP session (audit read generate_full_r3.py:205-244)",
+   "recount_quantity_json_path": "items[Q1a].value.ordinary_TCP_template.packets (generate_full_r3.py packet_template / frame, lines 136–143, 205–243; 98–106)",
+   "recount_exact_and_aggregation": "3 reverse",
+   "compared_under_5_4": "3",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1a",
+   "audit_number": "0.22 s (0,22 s)",
+   "audit_line": 59,
+   "audit_criterion_population": "generator source template of an ordinary TCP session (audit read generate_full_r3.py:205-244)",
+   "recount_quantity_json_path": "items[Q1a].value.ordinary_TCP_template.packets (generate_full_r3.py packet_template / frame, lines 136–143, 205–243; 98–106); offsets in microseconds",
+   "recount_exact_and_aggregation": "first-to-last offset 11/50 s",
+   "compared_under_5_4": "0.22",
+   "verdict": "AGREE",
+   "note": "Capture-side context (items[Q1a].value.arms[].combinations): clock_calibrated: (8,5,3) 576/576 sessions, durations 220000/1 us; clock_understated_collision: (8,5,3) 576/576 sessions, durations 220000/1,220001/1 us; nat_false_fresh_collision: (8,5,3) 576/576 sessions, durations 220000/1,220001/1 us. Some capture sessions last 220001 us; 0.220001 s also rounds to 0.22 (2 decimals).",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1b",
+   "audit_number": "1,440 mixed records",
+   "audit_line": 60,
+   "audit_criterion_population": "traffic_truth member records of both pipelines pooled (audit duration_separability.py: 'both'; 23,040 records); packet count = record 'packets' (forward/input counter)",
+   "recount_quantity_json_path": "items[Q1b].value.cells[24 arm x pipeline].record_classes.mixed",
+   "recount_exact_and_aggregation": "1440 (summed over 12 arms x 2 pipelines (audit pools F1+F2); 720 per pipeline)",
+   "compared_under_5_4": "1440",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1b",
+   "audit_number": "all TCP",
+   "audit_line": 60,
+   "audit_criterion_population": "traffic_truth member records of both pipelines pooled (audit duration_separability.py: 'both'; 23,040 records); packet count = record 'packets' (forward/input counter)",
+   "recount_quantity_json_path": "items[Q1b].value.cells[24 arm x pipeline].mixed_protocol_distribution",
+   "recount_exact_and_aggregation": "protocol {'6': 1440}",
+   "compared_under_5_4": "all protocol 6",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1b",
+   "audit_number": "two member sessions each",
+   "audit_line": 60,
+   "audit_criterion_population": "traffic_truth member records of both pipelines pooled (audit duration_separability.py: 'both'; 23,040 records); packet count = record 'packets' (forward/input counter)",
+   "recount_quantity_json_path": "items[Q1b].value.cells[24 arm x pipeline].mixed_membership_size_distribution",
+   "recount_exact_and_aggregation": "|T(r)| {'2': 1440}",
+   "compared_under_5_4": "{'2': 1440}",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1b",
+   "audit_number": "forward packet counts 10 or 13",
+   "audit_line": 60,
+   "audit_criterion_population": "traffic_truth member records of both pipelines pooled (audit duration_separability.py: 'both'; 23,040 records); packet count = record 'packets' (forward/input counter)",
+   "recount_quantity_json_path": "items[Q1b].value.cells[24 arm x pipeline].mixed_input_packet_counter_distribution",
+   "recount_exact_and_aggregation": "input packets {10: 1152, 13: 288}",
+   "compared_under_5_4": "{10,13}",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1b",
+   "audit_number": "10,224 pure member records",
+   "audit_line": 60,
+   "audit_criterion_population": "traffic_truth member records of both pipelines pooled (audit duration_separability.py: 'both'; 23,040 records); packet count = record 'packets' (forward/input counter)",
+   "recount_quantity_json_path": "items[Q1b].value.cells[24 arm x pipeline].record_classes.pure",
+   "recount_exact_and_aggregation": "10224 (summed over 12 arms x 2 pipelines (audit pools F1+F2); 5,112 per pipeline)",
+   "compared_under_5_4": "10224",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1b",
+   "audit_number": "pure: at most 8 packets",
+   "audit_line": 60,
+   "audit_criterion_population": "traffic_truth member records of both pipelines pooled (audit duration_separability.py: 'both'; 23,040 records); packet count = record 'packets' (forward/input counter)",
+   "recount_quantity_json_path": "items[Q1b].value.cells[24 arm x pipeline].pure_input_packet_counter_distribution",
+   "recount_exact_and_aggregation": "input packets {3: 720, 4: 1872, 5: 6624, 6: 144, 8: 864}",
+   "compared_under_5_4": "max 8",
+   "verdict": "AGREE",
+   "note": "Output packet counters are 0 for all 23,040 records (items[Q3].value.per_record), so total = input packets.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1b",
+   "audit_number": "'packet count >= 10' flags 1,440 of 1,440 mixed",
+   "audit_line": 60,
+   "audit_criterion_population": "traffic_truth member records of both pipelines pooled (audit duration_separability.py: 'both'; 23,040 records); packet count = record 'packets' (forward/input counter)",
+   "recount_quantity_json_path": "items[Q1b].value.cells[24 arm x pipeline].mixed_input_packets_at_least_10",
+   "recount_exact_and_aggregation": "1440 of 1440",
+   "compared_under_5_4": "1440/1440",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1b",
+   "audit_number": "... and 0 pure",
+   "audit_line": 60,
+   "audit_criterion_population": "traffic_truth member records of both pipelines pooled (audit duration_separability.py: 'both'; 23,040 records); packet count = record 'packets' (forward/input counter)",
+   "recount_quantity_json_path": "items[Q1b].value.cells[24 arm x pipeline].pure_input_packets_at_least_10",
+   "recount_exact_and_aggregation": "0 of 10224",
+   "compared_under_5_4": "0/10224",
+   "verdict": "AGREE",
+   "note": "M cross-check (beside, not compared): A2 categories equal=22,896, strict_subset=144 (combined_stress, 72 per pipeline), others 0; unevaluable 0.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1c",
+   "audit_number": "mixed durations 0.320 s (min)",
+   "audit_line": 61,
+   "audit_criterion_population": "member records of both pipelines (duration_separability.py); duration = end - start",
+   "recount_quantity_json_path": "items[Q1c].value.cells[*].mixed.minimum_duration_ms (integer ms)",
+   "recount_exact_and_aggregation": "min over 24 cells 320/1 ms",
+   "compared_under_5_4": "0.320",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1c",
+   "audit_number": "mixed durations 2.995 s (max)",
+   "audit_line": 61,
+   "audit_criterion_population": "member records of both pipelines (duration_separability.py); duration = end - start",
+   "recount_quantity_json_path": "items[Q1c].value.cells[*].mixed.maximum_duration_ms",
+   "recount_exact_and_aggregation": "max over 24 cells 2995/1 ms",
+   "compared_under_5_4": "2.995",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1c",
+   "audit_number": "pure records in the safe and NAT arms exactly 0.220 s",
+   "audit_line": 61,
+   "audit_criterion_population": "audit text does not fix 'safe arms'; the audit's own line 62 uses the four S3 safe arms (incl. UDP directionality)",
+   "recount_quantity_json_path": "items[Q1c].value.cells[arm,pipeline].pure.{minimum,maximum}_duration_ms",
+   "recount_exact_and_aggregation": "reading A {clock_calibrated, unique_control, 3 NAT arms}: min=max=220 ms in F1 and F2; UDP directionality (S3 safe arm): F1 150/1-150/1 ms; F2 150/1-1353/1 ms",
+   "compared_under_5_4": "A: 0.220 (all); B (S3 safe set + NAT): UDP arm 0.150 / 0.150-1.353",
+   "verdict": "DIFFERS",
+   "note": "Reading-dependent: AGREE only if 'safe arms' excludes the UDP directionality arm (reading A); under the S3 safe-arm set that the audit itself uses at line 62, the UDP arm's pure records are 0.150 s (F1) and 0.150-1.353 s (F2). The audit's own duration_separability output shows the same, so the population definition, not the data, is at issue (5.5 step 3: definition ambiguity is a deviation, 7.3).",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1c",
+   "audit_number": "'duration >= 0.32 s' flags 1,440 of 1,440 mixed",
+   "audit_line": 61,
+   "audit_criterion_population": "member records of both pipelines (duration_separability.py); duration = end - start; threshold >= 0.32 s",
+   "recount_quantity_json_path": "items[Q1c].value.cells[*].mixed.duration_at_least_320_ms / population_size",
+   "recount_exact_and_aggregation": "1440 of 1440 (summed over 24 cells; equality counts)",
+   "compared_under_5_4": "1440/1440",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1c",
+   "audit_number": "... and 1,440 of 10,224 pure",
+   "audit_line": 61,
+   "audit_criterion_population": "member records of both pipelines (duration_separability.py); duration = end - start; threshold >= 0.32 s",
+   "recount_quantity_json_path": "items[Q1c].value.cells[*].pure.duration_at_least_320_ms / population_size",
+   "recount_exact_and_aggregation": "1440 of 10224 (F1 576 + F2 864: combined_stress 432+432, displacement 144+144, UDP F2 288)",
+   "compared_under_5_4": "1440/10224",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "reuse gap 144 to 0 (unsafe acceptances, each of the 4 cells)",
+   "audit_line": 62,
+   "audit_criterion_population": "decision_rows.json, declared_contract, 6 confirmatory seeds, per (arm, engine, pipeline) cell; audit_checks.py Check 1 ('all4' = four identical cells); keep if float dur < 0.32 - 1e-9",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].original_unsafe_acceptances -> .post_filter.retained_unsafe_acceptances",
+   "recount_exact_and_aggregation": "per cell T1/F1,T1/F2,T2/F1,T2/F2: 144->0, 144->0, 144->0, 144->0",
+   "compared_under_5_4": "144->0 (all 4 cells equal: True)",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "combined stress 144 to 0 (unsafe acceptances, each of the 4 cells)",
+   "audit_line": 62,
+   "audit_criterion_population": "decision_rows.json, declared_contract, 6 confirmatory seeds, per (arm, engine, pipeline) cell; audit_checks.py Check 1 ('all4' = four identical cells); keep if float dur < 0.32 - 1e-9",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].original_unsafe_acceptances -> .post_filter.retained_unsafe_acceptances",
+   "recount_exact_and_aggregation": "per cell T1/F1,T1/F2,T2/F1,T2/F2: 144->0, 144->0, 144->0, 144->0",
+   "compared_under_5_4": "144->0 (all 4 cells equal: True)",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "export-boundary displacement 38 to 0 (unsafe acceptances, each of the 4 cells)",
+   "audit_line": 62,
+   "audit_criterion_population": "decision_rows.json, declared_contract, 6 confirmatory seeds, per (arm, engine, pipeline) cell; audit_checks.py Check 1 ('all4' = four identical cells); keep if float dur < 0.32 - 1e-9",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].original_unsafe_acceptances -> .post_filter.retained_unsafe_acceptances",
+   "recount_exact_and_aggregation": "per cell T1/F1,T1/F2,T2/F1,T2/F2: 38->0, 38->0, 38->0, 38->0",
+   "compared_under_5_4": "38->0 (all 4 cells equal: True)",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "clock-understated collision 144 to 24 (unsafe acceptances, each of the 4 cells)",
+   "audit_line": 62,
+   "audit_criterion_population": "decision_rows.json, declared_contract, 6 confirmatory seeds, per (arm, engine, pipeline) cell; audit_checks.py Check 1 ('all4' = four identical cells); keep if float dur < 0.32 - 1e-9",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].original_unsafe_acceptances -> .post_filter.retained_unsafe_acceptances",
+   "recount_exact_and_aggregation": "per cell T1/F1,T1/F2,T2/F1,T2/F2: 144->0, 144->0, 144->0, 144->0",
+   "compared_under_5_4": "144->0 (all 4 cells equal: True)",
+   "verdict": "DIFFERS",
+   "note": "All 144 acceptances per cell are evaluable rejections (filter_status_counts 0/144/0). Acceptances whose selected record lasts exactly 320 ms, per cell: T1/F1 36, T1/F2 36, T2/F1 36, T2/F2 36; the recount rejects them (equality rejects). The audit kept 24 ('kalan 24 tam 0,32 s'lik kayitlar') through its float test at audit_checks.py line 60 -> protocol 5.5 step 4 (third count commissioned automatically; audit value superseded).",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "displacement: 9 correct acceptances lost",
+   "audit_line": 62,
+   "audit_criterion_population": "decision_rows.json, declared_contract, 6 confirmatory seeds, per (arm, engine, pipeline) cell; audit_checks.py Check 1 ('all4' = four identical cells); keep if float dur < 0.32 - 1e-9",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].post_filter.correct_acceptances_lost",
+   "recount_exact_and_aggregation": "per cell [9, 9, 9, 9] (per-arm total over 4 cells = 36)",
+   "compared_under_5_4": "9",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "F1 safe arms 144 of 144 kept",
+   "audit_line": 62,
+   "audit_criterion_population": "decision_rows.json, declared_contract, 6 confirmatory seeds, per (arm, engine, pipeline) cell; audit_checks.py Check 1 ('all4' = four identical cells); keep if float dur < 0.32 - 1e-9; F1 cells of the four S3 safe arms, both engines",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].original_acceptances / .post_filter.retained_acceptances (pipeline F1)",
+   "recount_exact_and_aggregation": "clock_calibrated/T1: 144/144; clock_calibrated/T2: 144/144; nat_fresh/T1: 144/144; nat_fresh/T2: 144/144; sessionization_udp_directionality_surface/T1: 144/144; sessionization_udp_directionality_surface/T2: 144/144; unique_control/T1: 144/144; unique_control/T2: 144/144",
+   "compared_under_5_4": "all 144/144",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "pooled correct coverage F1 731/1,125",
+   "audit_line": 62,
+   "audit_criterion_population": "audit pooled T1/F1 only: sum over arms of correct acceptances on resolvable rows / resolvable rows (audit_checks.py lines 81-86)",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].coverage_before.{numerator,denominator}, engine T1, pipeline F1, summed over 12 arms",
+   "recount_exact_and_aggregation": "731/1125 (T1/F1 cells summed); recount's own pooled F1 (both engines): 1462/2250 -> 1444/2250 (not like-for-like; ratio rule needs equal numerator and denominator)",
+   "compared_under_5_4": "731/1125",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "= 0.6498",
+   "audit_line": 62,
+   "audit_criterion_population": "audit pooled T1/F1 only: sum over arms of correct acceptances on resolvable rows / resolvable rows (audit_checks.py lines 81-86)",
+   "recount_quantity_json_path": "same",
+   "recount_exact_and_aggregation": "731/1125",
+   "compared_under_5_4": "0.6498",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "to 722/1,125",
+   "audit_line": 62,
+   "audit_criterion_population": "audit pooled T1/F1 only: sum over arms of correct acceptances on resolvable rows / resolvable rows (audit_checks.py lines 81-86)",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].coverage_after.{numerator,denominator}, T1/F1",
+   "recount_exact_and_aggregation": "722/1125",
+   "compared_under_5_4": "722/1125",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "= 0.6418",
+   "audit_line": 62,
+   "audit_criterion_population": "audit pooled T1/F1 only: sum over arms of correct acceptances on resolvable rows / resolvable rows (audit_checks.py lines 81-86)",
+   "recount_quantity_json_path": "same",
+   "recount_exact_and_aggregation": "722/1125",
+   "compared_under_5_4": "0.6418",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "F2 UDP surface loses 72 correct acceptances",
+   "audit_line": 62,
+   "audit_criterion_population": "decision_rows.json, declared_contract, 6 confirmatory seeds, per (arm, engine, pipeline) cell; audit_checks.py Check 1 ('all4' = four identical cells); keep if float dur < 0.32 - 1e-9; per F2 cell (T1/F2, T2/F2: 144 -> 72 in audit Check 1)",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline][sessionization_udp_directionality_surface,*,F2].post_filter.correct_acceptances_lost",
+   "recount_exact_and_aggregation": "T1/F2 72, T2/F2 72 (recount per-arm total over 4 cells = 144: different aggregation)",
+   "compared_under_5_4": "72",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "(fark 0,008) F1 pooled difference",
+   "audit_line": 62,
+   "audit_criterion_population": "audit pooled T1/F1 only: sum over arms of correct acceptances on resolvable rows / resolvable rows (audit_checks.py lines 81-86)",
+   "recount_quantity_json_path": "derived from the T1/F1 sums above",
+   "recount_exact_and_aggregation": "1/125",
+   "compared_under_5_4": "0.008",
+   "verdict": "AGREE",
+   "note": "In 5.1 scope (line 62), not listed in 5.3 column 2.",
+   "kind": "extra (5.1 scope)"
+  },
+  {
+   "item": "R-1d",
+   "audit_number": "(fark 0,072) F2 pooled difference",
+   "audit_line": 62,
+   "audit_criterion_population": "audit pooled T1/F2 only: sum over arms of correct acceptances on resolvable rows / resolvable rows (audit_checks.py lines 81-86)",
+   "recount_quantity_json_path": "T1/F2 cells summed: 731/1125 -> 650/1125",
+   "recount_exact_and_aggregation": "9/125",
+   "compared_under_5_4": "0.072",
+   "verdict": "AGREE",
+   "note": "81/1125: includes the 9 displacement losses besides the 72 UDP losses. In 5.1 scope, not in 5.3 column 2.",
+   "kind": "extra (5.1 scope)"
+  },
+  {
+   "item": "R-1e",
+   "audit_number": "F1 cells of reuse_gap valid under S3 (matched)",
+   "audit_line": 63,
+   "audit_criterion_population": "S3: arm without resolvable pairs -> pooled coverage within 0.05 and loss at most 0.05 in every safe arm; audit pooled T1/F1 only",
+   "recount_quantity_json_path": "items[Q1e].value.cells[reuse_gap,T1|T2,F1].status (recount pools both engines)",
+   "recount_exact_and_aggregation": "recount: T1/F1 matched (without resolvable rows); T2/F1 matched (without resolvable rows) | like-for-like per-engine pooling from Q1d cells: T1/F1 matched (pooled T1/F1 731/1125->722/1125, safe-arm L >= L0 - 0.05); T2/F1 matched (pooled T2/F1 731/1125->722/1125, safe-arm L >= L0 - 0.05)",
+   "compared_under_5_4": "matched",
+   "verdict": "AGREE",
+   "note": "F2 cells of both arms are not matched in the recount (pooled F2 1462/2250 -> 1300/2250; UDP safe arm 144/144 -> 72/144); the audit claimed F1 cells only.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1e",
+   "audit_number": "F1 cells of clock_understated_collision valid under S3 (matched)",
+   "audit_line": 63,
+   "audit_criterion_population": "S3: arm without resolvable pairs -> pooled coverage within 0.05 and loss at most 0.05 in every safe arm; audit pooled T1/F1 only",
+   "recount_quantity_json_path": "items[Q1e].value.cells[clock_understated_collision,T1|T2,F1].status (recount pools both engines)",
+   "recount_exact_and_aggregation": "recount: T1/F1 matched (without resolvable rows); T2/F1 matched (without resolvable rows) | like-for-like per-engine pooling from Q1d cells: T1/F1 matched (pooled T1/F1 731/1125->722/1125, safe-arm L >= L0 - 0.05); T2/F1 matched (pooled T2/F1 731/1125->722/1125, safe-arm L >= L0 - 0.05)",
+   "compared_under_5_4": "matched",
+   "verdict": "AGREE",
+   "note": "F2 cells of both arms are not matched in the recount (pooled F2 1462/2250 -> 1300/2250; UDP safe arm 144/144 -> 72/144); the audit claimed F1 cells only.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-1e",
+   "audit_number": "unsafe acceptance 1.0 -> 0 (reuse_gap, F1 cells)",
+   "audit_line": 63,
+   "audit_criterion_population": "unsafe acceptances / decisions per cell (144)",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].original_unsafe_acceptances, .post_filter.retained_unsafe_acceptances, .row_population_size",
+   "recount_exact_and_aggregation": "T1/F1 1/1 -> 0/1; T2/F1 1/1 -> 0/1",
+   "compared_under_5_4": "1.0 -> 0",
+   "verdict": "AGREE",
+   "note": "In 5.1 scope (line 63), not in 5.3 column 2.",
+   "kind": "extra (5.1 scope)"
+  },
+  {
+   "item": "R-1e",
+   "audit_number": "unsafe acceptance 1.0 -> 0 (clock_understated_collision, F1 cells)",
+   "audit_line": 63,
+   "audit_criterion_population": "unsafe acceptances / decisions per cell (144)",
+   "recount_quantity_json_path": "items[Q1d].value.cells[arm,engine,pipeline].original_unsafe_acceptances, .post_filter.retained_unsafe_acceptances, .row_population_size",
+   "recount_exact_and_aggregation": "T1/F1 1/1 -> 0/1; T2/F1 1/1 -> 0/1",
+   "compared_under_5_4": "1.0 -> 0",
+   "verdict": "AGREE",
+   "note": "In 5.1 scope (line 63), not in 5.3 column 2. For clock-understated collision this agrees with line 63 but contradicts the audit's own line 62 (144 -> 24).",
+   "kind": "extra (5.1 scope)"
+  },
+  {
+   "item": "R-2a/b",
+   "audit_number": "F1: 5,832 forward member records, end = session's last forward packet (within 1.5 ms)",
+   "audit_line": "76-77",
+   "audit_criterion_population": "traffic_truth member records per pipeline (5,832); |end - packet time| <= 1.5 ms (float TOL 0.0015), ledger times",
+   "recount_quantity_json_path": "items[Q2a].value.cells[ALL_ARMS,F1].last_forward",
+   "recount_exact_and_aggregation": "5832 of 5832 within 1.5 ms (arm sum 5832/5832); max |diff| 999/1000 ms (exact)",
+   "compared_under_5_4": "5832/5832, max 999/1000 ms <= 1.5",
+   "verdict": "AGREE",
+   "note": "Packet times from the traffic capture in the two sessionization arms (protocol 5.3, M), ledger elsewhere.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-2a/b",
+   "audit_number": "F1 last_forward: within 1 ms",
+   "audit_line": "76-77",
+   "audit_criterion_population": "NEW CHECK (stricter 1 ms; neither passes nor fails the audit number)",
+   "recount_quantity_json_path": "items[Q2a].value.cells[ALL_ARMS,F1].last_forward.absolute_at_most_1_ms",
+   "recount_exact_and_aggregation": "5832 of 5832; max 999/1000 ms",
+   "compared_under_5_4": "5832/5832",
+   "verdict": "new check",
+   "note": "",
+   "kind": "new check"
+  },
+  {
+   "item": "R-2a/b",
+   "audit_number": "F2: 5,832, end = session's last packet in either direction (1.5 ms, audit_checks4.py TOL)",
+   "audit_line": "76-77",
+   "audit_criterion_population": "traffic_truth member records per pipeline (5,832); |end - packet time| <= 1.5 ms (float TOL 0.0015), ledger times",
+   "recount_quantity_json_path": "items[Q2a].value.cells[ALL_ARMS,F2].last_either_direction",
+   "recount_exact_and_aggregation": "5832 of 5832 within 1.5 ms (arm sum 5832/5832); max |diff| 999/1000 ms (exact)",
+   "compared_under_5_4": "5832/5832, max 999/1000 ms <= 1.5",
+   "verdict": "AGREE",
+   "note": "Packet times from the traffic capture in the two sessionization arms (protocol 5.3, M), ledger elsewhere.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-2a/b",
+   "audit_number": "F2 last_either_direction: within 1 ms",
+   "audit_line": "76-77",
+   "audit_criterion_population": "NEW CHECK (stricter 1 ms; neither passes nor fails the audit number)",
+   "recount_quantity_json_path": "items[Q2a].value.cells[ALL_ARMS,F2].last_either_direction.absolute_at_most_1_ms",
+   "recount_exact_and_aggregation": "5832 of 5832; max 999/1000 ms",
+   "compared_under_5_4": "5832/5832",
+   "verdict": "new check",
+   "note": "",
+   "kind": "new check"
+  },
+  {
+   "item": "R-2a/b",
+   "audit_number": "context: F1 end vs last packet either direction / F2 end vs last forward packet",
+   "audit_line": "-",
+   "audit_criterion_population": "not an audit text number (audit_checks4 stdout lines 2, 6: 864 not equal)",
+   "recount_quantity_json_path": "items[Q2a].value.cells[ALL_ARMS,F1].last_either_direction; [ALL_ARMS,F2].last_forward",
+   "recount_exact_and_aggregation": "F1 4968/5832, F2 4968/5832 within 1.5 ms (864 outside each, all in the two sessionization arms)",
+   "compared_under_5_4": "-",
+   "verdict": "context",
+   "note": "",
+   "kind": "context"
+  },
+  {
+   "item": "R-2c",
+   "audit_number": "432 of 576 records (sessionization_tcp_termination_surface)",
+   "audit_line": 78,
+   "audit_criterion_population": "audit_checks4.py: per arm x pipeline member records; tail = last any-direction packet later than last forward packet by > 1.5 ms (432/576 per sessionization arm and pipeline)",
+   "recount_quantity_json_path": "items[Q2b].value.arms[sessionization_tcp_termination_surface].record_endpoint.pairs / classes['reverse last'].count",
+   "recount_exact_and_aggregation": "432 of 576 record pairs (unpaired F1 0, F2 0); session endpoint 432 of 576",
+   "compared_under_5_4": "432/576",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-2c",
+   "audit_number": "432 of 576 records (sessionization_udp_directionality_surface)",
+   "audit_line": 78,
+   "audit_criterion_population": "audit_checks4.py: per arm x pipeline member records; tail = last any-direction packet later than last forward packet by > 1.5 ms (432/576 per sessionization arm and pipeline)",
+   "recount_quantity_json_path": "items[Q2b].value.arms[sessionization_udp_directionality_surface].record_endpoint.pairs / classes['reverse last'].count",
+   "recount_exact_and_aggregation": "432 of 576 record pairs (unpaired F1 0, F2 0); session endpoint 432 of 576",
+   "compared_under_5_4": "432/576",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-2c",
+   "audit_number": "pipelines differ exactly when the last packet is a reverse packet",
+   "audit_line": 78,
+   "audit_criterion_population": "audit_checks4.py: per arm x pipeline member records; tail = last any-direction packet later than last forward packet by > 1.5 ms; differ = |F1 end - F2 end| > 1.5 ms",
+   "recount_quantity_json_path": "items[Q2b].value.arms[*].record_endpoint.classes[*].absolute_more_than_1_5_ms",
+   "recount_exact_and_aggregation": "reverse-last pairs differing > 1.5 ms: tcp 432/432, udp 432/432; forward-last + tie pairs differing > 1.5 ms: 0 in 12 arms; tie pairs 0",
+   "compared_under_5_4": "exactly",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-2c",
+   "audit_number": "none in the other ten arms",
+   "audit_line": 78,
+   "audit_criterion_population": "audit_checks4.py: per arm x pipeline member records; tail = last any-direction packet later than last forward packet by > 1.5 ms",
+   "recount_quantity_json_path": "items[Q2b].value.arms[10 arms].{record,session}_endpoint.classes['reverse last'].count",
+   "recount_exact_and_aggregation": "reverse-last record pairs 0, reverse-last single-record sessions 0 (other sessions 0), pairs differing > 1.5 ms 0",
+   "compared_under_5_4": "0",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-2c",
+   "audit_number": "pairs differing > 1 ms",
+   "audit_line": 78,
+   "audit_criterion_population": "NEW CHECK (1 ms)",
+   "recount_quantity_json_path": "items[Q2b].value.arms[*].record_endpoint.classes[*].absolute_more_than_1_ms",
+   "recount_exact_and_aggregation": "sessionization_tcp_termination_surface: reverse-last 432, others 0; sessionization_udp_directionality_surface: reverse-last 432, others 0; other ten arms 0",
+   "compared_under_5_4": "-",
+   "verdict": "new check",
+   "note": "",
+   "kind": "new check"
+  },
+  {
+   "item": "R-2d",
+   "audit_number": "F1 records last at most 0.21 s (sessionization arms)",
+   "audit_line": 79,
+   "audit_criterion_population": "audit_checks3.py: member records of the two sessionization arms, F1 (its output: longest 0.200 and 0.150 s)",
+   "recount_quantity_json_path": "items[Q1c].value.cells[SESS,F1].pure.maximum_duration_ms (member records; no mixed there); all-record max items[Q2c] beside",
+   "recount_exact_and_aggregation": "member max tcp 200/1 ms, udp 150/1 ms; all records (Q2c) 200/1 ms, 150/1 ms",
+   "compared_under_5_4": "0.200 s <= 0.21 (bound)",
+   "verdict": "AGREE",
+   "note": "Read as a bound ('en cok'): max 0.200 s <= 0.21 s. As a point value (max = 0.21 s) it would differ: 0.20 at 2 decimals; 0.210 s is the F2 TCP-termination maximum.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-2d",
+   "audit_number": "F2 under maxlife=1 has a 1.353 s record",
+   "audit_line": 79,
+   "audit_criterion_population": "audit_checks3.py: member records, F2, sessionization arms",
+   "recount_quantity_json_path": "items[Q1c].value.cells[sessionization_udp_directionality_surface,F2].pure.maximum_duration_ms; items[Q2c] same value",
+   "recount_exact_and_aggregation": "1353/1 ms (UDP arm F2; Q2c 1353/1 ms)",
+   "compared_under_5_4": "1.353",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-3a-c",
+   "audit_number": "combined stress F1: a 4.720 s record with a 1.570 s idle gap (8 packets)",
+   "audit_line": 89,
+   "audit_criterion_population": "audit_checks3.py: member records only; longest record and largest idle gap computed separately; gap from member forward packets in [start-2ms, end+2ms]; packets = record counter",
+   "recount_quantity_json_path": "items[Q3].value.per_record joined with items[Q1b].value.cells[].per_record[].T (member records)",
+   "recount_exact_and_aggregation": "member max duration 4720/1 ms (72 tied), its gap 1570/1 ms, input/output 8/0, assigned 8; member max gap 1570/1 ms",
+   "compared_under_5_4": "4.720 s, 1.570 s, 8 pkts",
+   "verdict": "AGREE",
+   "note": "Recount cell max-gap record (all records) is non-member 20260901/combined_stress/F1/13 (tie at 1570 ms). Ambiguous packets 0, unreconciled records 0.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-3a-c",
+   "audit_number": "displacement F1: 2.995 s records with a 1.855 s gap (13 packets)",
+   "audit_line": 90,
+   "audit_criterion_population": "audit_checks3.py: member records only; longest record and largest idle gap computed separately; gap from member forward packets in [start-2ms, end+2ms]; packets = record counter",
+   "recount_quantity_json_path": "items[Q3].value.per_record + Q1b T (member records)",
+   "recount_exact_and_aggregation": "member max duration 2995/1 ms (1 record(s), 13 pkts, own gap 1854109/1000 ms); member max gap 92757/50 ms in 20260909/export_boundary_displacement/F1/43 (duration 2937/1 ms, 13 pkts)",
+   "compared_under_5_4": "2.995 s; 1.855 s; 13 pkts",
+   "verdict": "AGREE",
+   "note": "AGREE as separate maxima (the audit tool's criterion). The composite reading 'a 2.995 s record containing a 1.855 s gap' is not supported: the 2.995 s record's own gap rounds to 1.854 s; the 1.855 s gap belongs to a 2.937 s record (composite exists: False).",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-3a-c",
+   "audit_number": "displacement F2: 2.995 s records with a 1.855 s gap (13 packets)",
+   "audit_line": 90,
+   "audit_criterion_population": "audit_checks3.py: member records only; longest record and largest idle gap computed separately; gap from member forward packets in [start-2ms, end+2ms]; packets = record counter",
+   "recount_quantity_json_path": "items[Q3].value.per_record + Q1b T (member records)",
+   "recount_exact_and_aggregation": "member max duration 2995/1 ms (1 record(s), 13 pkts, own gap 1854109/1000 ms); member max gap 92757/50 ms in 20260909/export_boundary_displacement/F2/43 (duration 2937/1 ms, 13 pkts)",
+   "compared_under_5_4": "2.995 s; 1.855 s; 13 pkts",
+   "verdict": "AGREE",
+   "note": "AGREE as separate maxima (the audit tool's criterion). The composite reading 'a 2.995 s record containing a 1.855 s gap' is not supported: the 2.995 s record's own gap rounds to 1.854 s; the 1.855 s gap belongs to a 2.937 s record (composite exists: False).",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-3a-c",
+   "audit_number": "reuse gap F1: a 1.280 s gap inside one record",
+   "audit_line": 91,
+   "audit_criterion_population": "audit_checks3.py: member records only; longest record and largest idle gap computed separately; gap from member forward packets in [start-2ms, end+2ms]; packets = record counter",
+   "recount_quantity_json_path": "items[Q3].value.per_record + Q1b T (member records)",
+   "recount_exact_and_aggregation": "member max gap 1280/1 ms in 20260901/reuse_gap/F1/7 (10 pkts)",
+   "compared_under_5_4": "1.280",
+   "verdict": "AGREE",
+   "note": "Recount packet Q3 'maximum idle gap over all records' = 1300/1 ms (20260901/reuse_gap/F1/16, non-member, 6 pkts): different population (includes non-member records), not compared. Audit text names F1 settings; F1 is the compared value.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-3a-c",
+   "audit_number": "reuse gap F2: a 1.280 s gap inside one record",
+   "audit_line": 91,
+   "audit_criterion_population": "audit_checks3.py: member records only; longest record and largest idle gap computed separately; gap from member forward packets in [start-2ms, end+2ms]; packets = record counter",
+   "recount_quantity_json_path": "items[Q3].value.per_record + Q1b T (member records)",
+   "recount_exact_and_aggregation": "member max gap 1280/1 ms in 20260901/reuse_gap/F2/7 (10 pkts)",
+   "compared_under_5_4": "1.280",
+   "verdict": "AGREE",
+   "note": "Recount packet Q3 'maximum idle gap over all records' = 1300/1 ms (20260901/reuse_gap/F2/16, non-member, 6 pkts): different population (includes non-member records), not compared. F2 reported beside.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-3a-c",
+   "audit_number": "UDP surface F2 maxlife=1: a 1.353 s record",
+   "audit_line": 91,
+   "audit_criterion_population": "audit_checks3.py: member records only; longest record and largest idle gap computed separately; gap from member forward packets in [start-2ms, end+2ms]; packets = record counter",
+   "recount_quantity_json_path": "items[Q3].value.per_record + Q1b T; = items[Q3].value.cells[UDP,F2].maximum_duration_record",
+   "recount_exact_and_aggregation": "1353/1 ms (20260901/sessionization_udp_directionality_surface/F2/3, 4 pkts)",
+   "compared_under_5_4": "1.353",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-3d",
+   "audit_number": "no record in the corpus was split by a 1 s setting (no like-for-like number)",
+   "audit_line": 92,
+   "audit_criterion_population": "endpoint Z (protocol 5.3 R-3d): report only",
+   "recount_quantity_json_path": "items[Z].value.cells[24].sessions_in_two_or_more_records",
+   "recount_exact_and_aggregation": "Z = 0 in all 24 arm x pipeline cells; total 0 over 13824 session-pipeline units",
+   "compared_under_5_4": "0",
+   "verdict": "REPORT (Z)",
+   "note": "Z = 0 per arm and pipeline. 'pass' needs the second implementation of 5.6 to agree exactly; a zero-split statement needs pass and Z = 0; it says nothing about exporter code (R-5).",
+   "kind": "endpoint Z"
+  },
+  {
+   "item": "R-4a",
+   "audit_number": "T1: in 12 of 12 pools the 12 late alerts share one timestamp = last threat-capture packet (within 2 ms)",
+   "audit_line": 105,
+   "audit_criterion_population": "event_truth late alerts (eof_without_fin + rst_reverse_tail, 12 per pool) of the TCP-termination arm; one instant per pool (3-decimal float) and |instant - last threat-ledger packet| < 2 ms (audit_checks2.py Check 4)",
+   "recount_quantity_json_path": "items[Q4a].value.pools[engine=T1].levels[eof_without_fin,rst_reverse_tail].{assigned_session_count,distinct_timestamps}, .last_threat_capture_packet_time",
+   "recount_exact_and_aggregation": "12 of 12 pools: 12 assigned late alerts, 1 distinct timestamp across both levels, max |ts - last packet| 0/1 s",
+   "compared_under_5_4": "12/12",
+   "verdict": "AGREE",
+   "note": "Union of the two late levels checked (the recount's own flag is per level). Alerts assigned two-way uniquely: 24/24 threat sessions in every pool and engine.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-4b",
+   "audit_number": "T2: 10 pools as T1",
+   "audit_line": 106,
+   "audit_criterion_population": "event_truth late alerts (eof_without_fin + rst_reverse_tail, 12 per pool) of the TCP-termination arm; one instant per pool (3-decimal float) and |instant - last threat-ledger packet| < 2 ms (audit_checks2.py Check 4)",
+   "recount_quantity_json_path": "items[Q4a].value.pools[engine=T2]",
+   "recount_exact_and_aggregation": "10 pools as T1; other pools: 20260906 (2 late alerts not within 2 ms, 3 distinct), 20260908 (1 late alerts not within 2 ms, 2 distinct)",
+   "compared_under_5_4": "10",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-4b",
+   "audit_number": "2 pools with 3 alerts stamped earlier",
+   "audit_line": 106,
+   "audit_criterion_population": "event_truth late alerts (eof_without_fin + rst_reverse_tail, 12 per pool) of the TCP-termination arm; one instant per pool (3-decimal float) and |instant - last threat-ledger packet| < 2 ms (audit_checks2.py Check 4)",
+   "recount_quantity_json_path": "items[Q4a].value.pools[engine=T2].levels[].alerts_within_2_ms_of_capture_last_packet",
+   "recount_exact_and_aggregation": "2 pools, 3 alerts",
+   "compared_under_5_4": "2 pools / 3 alerts",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-4b",
+   "audit_number": "360.03, 875.10 and 1,835.10 s before T1",
+   "audit_line": 106,
+   "audit_criterion_population": "event_truth _alert_after_marker_s, T2 - T1 rounded to 2 decimals (audit_checks2.py Check 3)",
+   "recount_quantity_json_path": "items[Q4b].value.pools[].T1_minus_T2_seconds[].difference (T1 - T2 > 0: T2 earlier)",
+   "recount_exact_and_aggregation": "180015953/500000 s (20260908/3D012B5746D3C37BF389); 437548503/500000 s (20260906/0903ED72C48F63CBCDDA); 917548503/500000 s (20260906/A2FFF71DE3789A50477C)",
+   "compared_under_5_4": "360.03, 875.10, 1835.10",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-4c",
+   "audit_number": "sessions closed by FIN: alert 0.170 s after the marker packet, at the FIN packet time",
+   "audit_line": 107,
+   "audit_criterion_population": "audit_checks.py Check 2: _alert_after_marker_s of the FIN levels of the TCP-termination arm (fin_forward_last, fin_reverse_tail; also printed: reuse_gap, unique_control, all 0.170)",
+   "recount_quantity_json_path": "items[Q4c].value.arms[sessionization_tcp_termination_surface,T1|T2].alert_minus_marker_seconds[].{difference,alert_minus_fin_seconds}",
+   "recount_exact_and_aggregation": "T1: n=144, alert-marker 17/100..17/100 s, alert-FIN 0/1..0/1 s, 144/144 within 2 ms of FIN, sessions = FIN levels of Q4a: True; T2: n=144, alert-marker 17/100..17/100 s, alert-FIN 0/1..0/1 s, 144/144 within 2 ms of FIN, sessions = FIN levels of Q4a: True",
+   "compared_under_5_4": "0.170 s; alert - FIN = 0",
+   "verdict": "AGREE",
+   "note": "Scope caveat (recount population of all threat sessions with a FIN packet, T1; T2 identical): not universal - clock_understated_collision 0.000-0.170 s, 147/288 at FIN; combined_stress 1.670-4.670 s, 288/288 at FIN; export_boundary_displacement 0.000-1.816 s, 218/288 at FIN. reuse_gap, unique_control and nat_fresh: exactly 0.17 s; other ordinary arms 0.17-0.170001 s.",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-4d",
+   "audit_number": "T1 and T2 alert times equal within 1 ms for 3,453 of 3,456 sessions",
+   "audit_line": 108,
+   "audit_criterion_population": "event_truth sessions with an alert in both engines (3,456); |T2 - T1| <= 1 ms (audit_checks2.py Check 3)",
+   "recount_quantity_json_path": "items[Q4d].value.all_arms.{threat_sessions,assigned_in_both,times_differ_at_most_1_ms}",
+   "recount_exact_and_aggregation": "3453 of 3456 assigned in both (threat sessions 3456)",
+   "compared_under_5_4": "3453/3456",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-4d",
+   "audit_number": "3 differ by hundreds of seconds",
+   "audit_line": 108,
+   "audit_criterion_population": "same population",
+   "recount_quantity_json_path": "items[Q4d].value.arms[].times_differ_more_than_1_ms.{value,items}",
+   "recount_exact_and_aggregation": "3 sessions, |T1 - T2| = 180015953/500000, 437548503/500000, 917548503/500000 s",
+   "compared_under_5_4": "3",
+   "verdict": "AGREE",
+   "note": "Count agrees; magnitudes 360.03-1835.10 s (qualitative 'hundreds of seconds' is loose for 1835 s).",
+   "kind": "audit number"
+  },
+  {
+   "item": "R-4d",
+   "audit_number": "manuscript '35 to 2,560 s' (main.tex 456)",
+   "audit_line": "main.tex 456",
+   "audit_criterion_population": "TCP-termination threat sessions without FIN, alert - marker, both engines (audit Check 2: 35.267 .. 2559.616)",
+   "recount_quantity_json_path": "items[Q4d].value.TCP_no_FIN_alert_minus_marker_seconds.over_both_engines.{minimum,maximum}",
+   "recount_exact_and_aggregation": "17633503/500000 .. 639903927/250000 s over 288 session-engine pairs (T1 and T2 identical)",
+   "compared_under_5_4": "35 to 2560",
+   "verdict": "AGREE",
+   "note": "",
+   "kind": "audit number"
+  }
+ ],
+ "Z_cells": [
+  [
+   "clock_calibrated",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "clock_calibrated",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "clock_understated_collision",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "clock_understated_collision",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "combined_stress",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "combined_stress",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "export_boundary_displacement",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "export_boundary_displacement",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "export_window_omission",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "export_window_omission",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "nat_false_fresh_collision",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "nat_false_fresh_collision",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "nat_fresh",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "nat_fresh",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "nat_known_stale",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "nat_known_stale",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "reuse_gap",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "reuse_gap",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "sessionization_tcp_termination_surface",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "sessionization_tcp_termination_surface",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "sessionization_udp_directionality_surface",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "sessionization_udp_directionality_surface",
+   "F2",
+   0,
+   "576"
+  ],
+  [
+   "unique_control",
+   "F1",
+   0,
+   "576"
+  ],
+  [
+   "unique_control",
+   "F2",
+   0,
+   "576"
+  ]
+ ],
+ "R5": [
+  {
+   "claim_id": "N1",
+   "audit_lines": "234",
+   "claim": "nfpcapd: time expiry done in Expire_FlowTree (flowtree.c:367), which CacheCheck calls (flowtree.c:246), on the ProcessPacket path",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [
+    "src/nfpcapd/flowtree.c Expire_FlowTree 367–388",
+    "src/nfpcapd/flowtree.c CacheCheck 246–259"
+   ],
+   "label": "code",
+   "basis": "call path ProcessPacket -> CacheCheck -> Expire_FlowTree quoted"
+  },
+  {
+   "claim_id": "N1x",
+   "audit_lines": "234",
+   "claim": "exclusivity: expiry 'only' in Expire_FlowTree and 'only' CacheCheck calls it",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "Q5 reports no search for other callers or expiry sites (it does report the separate EOF drain Flush_FlowTree)"
+  },
+  {
+   "claim_id": "N2",
+   "audit_lines": "234; 96",
+   "claim": "offline trigger at end of ProcessPacket with packet time: if ((hdr->ts.tv_sec - lastRun) > 1) CacheCheck (pcaproc.c:1133)",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [
+    "src/nfpcapd/pcaproc.c ProcessPacket 1133–1136",
+    "src/nfpcapd/packet_pcap.c pcap_packet_thread 258–294"
+   ],
+   "label": "code",
+   "basis": "Q5: 'CacheCheck is called only when the current integer packet seconds minus lastRun exceeds 1'"
+  },
+  {
+   "claim_id": "N3",
+   "audit_lines": "234; 96",
+   "claim": "CacheCheck throttled by EXPIREINTERVALL 10 (flowtree.c:61, 253): scan at most every ~10 s",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [
+    "src/nfpcapd/flowtree.c EXPIREINTERVALL definition 61–68",
+    "src/nfpcapd/flowtree.c CacheCheck 246–259"
+   ],
+   "label": "code",
+   "basis": "Q5: 'scans only when when-lastExpire > 10 seconds' (strictly more than 10 s)"
+  },
+  {
+   "claim_id": "N4",
+   "audit_lines": "234",
+   "claim": "at end of file Flush_FlowTree writes everything (nfpcapd.c:753)",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [
+    "src/nfpcapd/nfpcapd.c main shutdown 740–758",
+    "src/nfpcapd/flowtree.c Flush_FlowTree 342–365"
+   ],
+   "label": "code",
+   "basis": "Q5 adds: exported end times stay the last packet times"
+  },
+  {
+   "claim_id": "N5",
+   "audit_lines": "235; 96",
+   "claim": "comparison (when - t_last.tv_sec) > inactive || (when - t_first.tv_sec) > active: integer seconds, strictly greater (flowtree.c:380-382)",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [
+    "src/nfpcapd/flowtree.c Expire_FlowTree 367–388"
+   ],
+   "label": "code",
+   "basis": "condition quoted verbatim (plus '|| when == 0')"
+  },
+  {
+   "claim_id": "N6",
+   "audit_lines": "236; 96",
+   "claim": "no line assigns SIGNAL_FIN to a new node; FIN or RST does not end the node (pcaproc.c:372, 406, 947)",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [
+    "src/nfpcapd/pcaproc.c ProcessTCPFlow 356–416",
+    "src/nfpcapd/pcaproc.c ProcessPacket TCP branch 919–951"
+   ],
+   "label": "code",
+   "basis": "absence claim: Q5 'not_found': no FIN/RST/SYN -> SIGNAL_FIN mapping in the capture path; SIGNAL_FIN branches exist"
+  },
+  {
+   "claim_id": "N7",
+   "audit_lines": "236; 96",
+   "claim": "packet for an existing node merged without a SYN check; new SYN does not start a new flow (pcaproc.c:395-398)",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [
+    "src/nfpcapd/pcaproc.c ProcessTCPFlow 356–416"
+   ],
+   "label": "code",
+   "basis": "Q5: 'SYN is only a flag here, not a new-session split condition'"
+  },
+  {
+   "claim_id": "N8",
+   "audit_lines": "236",
+   "claim": "defaults active 300 s, inactive 60 s (flowtree.c:67-68)",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [
+    "src/nfpcapd/flowtree.c EXPIREINTERVALL definition 61–68"
+   ],
+   "label": "code",
+   "basis": "static expireActiveTimeout = 300; expireInactiveTimeout = 60 quoted"
+  },
+  {
+   "claim_id": "N9",
+   "audit_lines": "237; 96",
+   "claim": "effective idle threshold about 1 to 13-14 s under -e 300,1 (audit: 'cikarim')",
+   "q5": "Q5(a) v1.7.3",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "audit's own label; Q5 gives no such window"
+  },
+  {
+   "claim_id": "S1",
+   "audit_lines": "240",
+   "claim": "softflowd defaults general/tcp 3600, tcp.rst 120, tcp.fin 300, udp/icmp 300, maxlife 7 d, expint 60 (softflowd.h:66-73)",
+   "q5": "Q5(b) 222999df",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "softflowd.h not read in Q5; no default values stated"
+  },
+  {
+   "claim_id": "S2",
+   "audit_lines": "241",
+   "claim": "tcp.fin applied only when FIN seen in both directions (softflowd.c:586-623)",
+   "q5": "Q5(b) 222999df",
+   "q5_evidence": [
+    "softflowd.c flow_update_expiry 575–658"
+   ],
+   "label": "code",
+   "basis": "(tcp_flags[0] & TH_FIN) && (tcp_flags[1] & TH_FIN) quoted"
+  },
+  {
+   "claim_id": "S3",
+   "audit_lines": "242; 95",
+   "claim": "-r: check_expired(..., capfile == NULL ? CE_EXPIRE_NORMAL : CE_EXPIRE_FORCED) (softflowd.c:2643-2644)",
+   "q5": "Q5(b) 222999df",
+   "q5_evidence": [
+    "softflowd.c main expiry loop and shutdown 2638–2672"
+   ],
+   "label": "code",
+   "basis": "quoted verbatim"
+  },
+  {
+   "claim_id": "S4",
+   "audit_lines": "242; 95",
+   "claim": "under CE_EXPIRE_FORCED the time condition is skipped; only expires_at == 0 flows leave (softflowd.c:949); max-lifetime flows marked",
+   "q5": "Q5(b) 222999df",
+   "q5_evidence": [
+    "softflowd.c check_expired 923–985",
+    "softflowd.c flow_update_expiry 575–658"
+   ],
+   "label": "code",
+   "basis": "Q5: forced mode 'does not evict entries merely because their scheduled expiry time has elapsed'; expires_at=0 also for > 2 GiB and span > maxlife; table-full force_expire"
+  },
+  {
+   "claim_id": "S5",
+   "audit_lines": "242; 95",
+   "claim": "at end of file CE_EXPIRE_ALL writes all flows",
+   "q5": "Q5(b) 222999df",
+   "q5_evidence": [
+    "softflowd.c main capture dispatch and EOF 2591–2610",
+    "softflowd.c main expiry loop and shutdown 2638–2672"
+   ],
+   "label": "code",
+   "basis": "pcap EOF -> graceful_shutdown_request -> check_expired(CE_EXPIRE_ALL)"
+  },
+  {
+   "claim_id": "S6",
+   "audit_lines": "242; 95",
+   "claim": "man page says the same (softflowd.8:160-163)",
+   "q5": "Q5(b) 222999df",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "man page not read in Q5 (the source comment at 2638-2672 says so)"
+  },
+  {
+   "claim_id": "S7",
+   "audit_lines": "243",
+   "claim": "no SYN test for a packet of an existing flow (softflowd.c:720-760)",
+   "q5": "Q5(b) 222999df",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "Q5(b) does not address SYN; its excerpt 738-762 shows only the update branch"
+  },
+  {
+   "claim_id": "S8",
+   "audit_lines": "243",
+   "claim": "IPFIX template carries packetDeltaCount, octetDeltaCount, tcpControlBits, flowEndReason (ipfix.c:34-111)",
+   "q5": "Q5(b) 222999df",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "ipfix.c not read in Q5"
+  },
+  {
+   "claim_id": "S9",
+   "audit_lines": "95",
+   "claim": "consequence: F2 tcp=1 and maxlife=300 ineffective; one flow per key until EOF",
+   "q5": "Q5(b) 222999df",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "derived; Q5: offline softflowd 'is not a per-packet idle-gap sessionizer' but forced expiry still exists (span > maxlife, > 2 GiB, table full)"
+  },
+  {
+   "claim_id": "S10",
+   "audit_lines": "98",
+   "claim": "live capture with defaults (nfpcapd idle 60 s; softflowd 300 s after bidirectional FIN) would still merge short reuse (audit: inference)",
+   "q5": "Q5(a,b) ",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "audit's own label; not tested"
+  },
+  {
+   "claim_id": "C1",
+   "audit_lines": "246; 110",
+   "claim": "Suricata IDS: data added to the stream not inspected alone unless a rule needs the packet (detect-engine.c:1989)",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "detect-engine.c not in Q5 evidence"
+  },
+  {
+   "claim_id": "C2",
+   "audit_lines": "246; 110",
+   "claim": "raw stream inspection opened by session close, pseudo end-of-flow packet or full chunk (2,560 B); ACKed data only (stream-tcp-reassemble.c:946-958)",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "not in Q5; Q5 only: an alert 'can carry the later packet that causes inspection'"
+  },
+  {
+   "claim_id": "C3",
+   "audit_lines": "247; 110",
+   "claim": "pseudo packets at timeout and close take TimeGet() (flow-timeout.c:92, 249)",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [
+    "src/flow-timeout.c FlowForceReassemblyPseudoPacketSetup 246–253",
+    "src/flow-worker.c FlowWorkerFlowTimeout 447–470"
+   ],
+   "label": "code",
+   "basis": "p->ts = TimeGet() at flow-timeout.c 249; timeout path calls Detect and outputs (line 92 not shown in Q5)"
+  },
+  {
+   "claim_id": "C4",
+   "audit_lines": "247; 110",
+   "claim": "offline, TimeGet is the current capture time (util-time.c:166)",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [
+    "src/util-time.c TimeSetByThread / TimeGet 116–175",
+    "src/tm-threads.c TmThreadsGetMinimalTimestamp 2301–2338"
+   ],
+   "label": "code",
+   "basis": "Q5: minimum active packet-thread timestamp; 'No general source rule guarantees that every EOF alert equals the last packet of its own session'"
+  },
+  {
+   "claim_id": "C5",
+   "audit_lines": "247",
+   "claim": "at capture end FlowForceReassembly() is called (suricata.c:2292)",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [
+    "src/suricata.c PostRunDeinit 2275–2296",
+    "src/flow-timeout.c FlowForceReassemblyForHash / FlowForceReassembly 375–429"
+   ],
+   "label": "code",
+   "basis": "7.0.17 only; in 8.0.6 Q5 finds the drain in FlowWorkToDoCleanup (different function) -> for a T2 statement the cited function does not match"
+  },
+  {
+   "claim_id": "C6",
+   "audit_lines": "247; 110",
+   "claim": "alert timestamp = time of the packet that triggered inspection (output-json.c:821)",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [
+    "src/output-json-alert.c AlertJson 820–830",
+    "src/output-json.c CreateEveHeader 810–830"
+   ],
+   "label": "code",
+   "basis": "AlertJson -> CreateEveHeader serializes p->ts; same path in 8.0.6 (output-json-alert.c 740-750, output-json.c 832-852)"
+  },
+  {
+   "claim_id": "C7",
+   "audit_lines": "248; 110",
+   "claim": "pkt_src written in every event, 'stream (flow timeout)' for pseudo packets (output-json.c:897; decode.c:851)",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "not in Q5"
+  },
+  {
+   "claim_id": "C8",
+   "audit_lines": "248; 110",
+   "claim": "flow.start on by default, giving the flow's first packet time (output-json-alert.c:1093)",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "not in Q5"
+  },
+  {
+   "claim_id": "C9",
+   "audit_lines": "248",
+   "claim": "stream.inline only in IPS mode; inline inspects the data packet at its own time (stream-tcp.c:587-606; stream-tcp-reassemble.c:1536)",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "not in Q5"
+  },
+  {
+   "claim_id": "C10",
+   "audit_lines": "248; 110",
+   "claim": "defaults: chunk 2,560; flow timeouts tcp new 60, established 600, closed 60",
+   "q5": "Q5(c) 7.0.17",
+   "q5_evidence": [],
+   "label": "inference",
+   "basis": "suricata.yaml/defaults not in Q5"
+  }
+ ],
+ "status": {
+  "R-1a": "agree on every number",
+  "R-1b": "agree on every number",
+  "R-1c": "differs on: pure records in the safe and NAT arms exactly 0.220 s (reading-dependent: agrees if 'safe arms' = clock_calibrated, unique_control (+ nat_fresh); under the S3 safe set of audit line 62 the UDP directionality arm's pure records are 0.150 s F1 / 0.150-1.353 s F2; definition ambiguity -> 5.5 step 3 / deviation 7.3)",
+  "R-1d": "differs on: clock-understated collision 144 to 24 (unsafe acceptances, each of the 4 cells) (recount 144 -> 0 in all four cells: all 36 acceptances per cell whose selected record lasts exactly 320 ms are rejected because equality rejects; audit's 24 come from its float test, audit_checks.py line 60 -> 5.5 step 4, automatic third count; all other R-1d numbers agree, the pooled T1/F1 coverage only after summing T1/F1 cells, since the recount's own pooled figure covers both engines: 1462/2250 -> 1444/2250)",
+  "R-1e": "agree on every number (both engines' F1 cells matched under the recount's both-engine pooling and under the audit's per-engine pooling; extra line-63 '1.0 -> 0' agrees for both arms and contradicts audit line 62's 24)",
+  "R-2a/b": "agree on every number (new check 1 ms: 5832/5832 in both; max |diff| 999/1000 ms)",
+  "R-2c": "agree on every number (per sessionization arm; new check > 1 ms gives the same counts)",
+  "R-2d": "agree on every number ('at most 0.21 s' read as a bound, as 5.4 treats 'within X'; F1 max is 0.200 s, so a point reading 'max = 0.21 s' would differ)",
+  "R-3a-c": "agree on every number (like-for-like over member records, computed from Q3 per_record + Q1b T(r); the recount's own Q3 reuse-gap all-record max 1.300 s is a non-member record; displacement: 2.995 s and 1.855 s are maxima of different records, the 2.995 s record's own gap is 1.854109 s -> the composite wording would differ)",
+  "R-3d": "report only: Z = 0 in all 24 cells (total 0); pass needs the 5.6 second implementation",
+  "R-4a": "agree on every number",
+  "R-4b": "agree on every number",
+  "R-4c": "agree on every number (audit population: FIN levels of the TCP-termination arm, exactly 17/100 s and alert = FIN time; not universal across arms: clock_understated_collision, combined_stress, export_boundary_displacement deviate)",
+  "R-4d": "agree on every number",
+  "R-5": "code: N1, N2, N3, N4, N5, N6, N7, N8, S2, S3, S4, S5, C3, C4, C5, C6 | inference: N1x, N9, S1, S6, S7, S8, S9, S10, C1, C2, C7, C8, C9, C10"
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "bootstrap_bytes": 677566,
+  "bootstrap_sha256": "4A5C03D48F0C8BE04CE4A90C261BCF7CF1428636596CA5469DA67F06F0AA2EDD",
+  "endpoint_cells": 192,
+  "endpoint_metric_instances": 576,
+  "frozen_output_hashes": {
+    "entries": 731,
+    "mismatch": 0,
+    "missing": 0
+  },
+  "frozen_raw_hashes": {
+    "entries": 864,
+    "maximum_local_path_length": 272,
+    "mismatch": 0,
+    "missing": 0
+  },
+  "metadata": {
+    "date_time": "2026-08-28 04:00:33 +03:00",
+
+    "operation_id": "fw3-seed-cluster-bootstrap-closure-20260828"
+
+  },
+  "protected_hashes": {
+    "<earlier-manuscript>/main.pdf": "168CC437E8AEEBCC5EE971F9585A825DB2A972B7BD908ABCE604EA4AC82EACF0",
+    "<earlier-manuscript>/main.tex": "1EA25FF65F7DC7187531ABFCB01A7C1EC416FFB955E8DC3771B72BDB1E376EB8",
+    "<runs>/observability_contract_benchmark/analysis/full_r3_attempt22_relaunch2/INDEPENDENT_VALIDATION_POST_ADJUDICATION_20260828.json": "ED4AE0EA22327BF64F8AC7253B20A9CC69905169979C17D1A5783EA2E06F0760",
+    "<runs>/observability_contract_benchmark/analysis_support/post_adjudication_gate_alias/ANALYSIS_PROVENANCE.json": "A6E29D689E9D20646DDB3C747A64987D1D9D0782FF7B60801E0F295BA278DA82",
+    "<runs>/observability_contract_benchmark/analysis_support/post_adjudication_gate_alias/FULL_R3_GATE.json": "27402A548F604D8DE32C5C2D23D4575AEE2B8857FDC004AB6E62EEB19C58BDBA",
+    "<runs>/observability_contract_benchmark/analysis_support/post_adjudication_gate_alias/INDEPENDENT_VALIDATION.json": "ED4AE0EA22327BF64F8AC7253B20A9CC69905169979C17D1A5783EA2E06F0760"
+  },
+  "replicates": 10000,
+  "resample_plan_sha256": "92F0CE34E0D6D9880B1E7BFDC3BD7DB1622538EC0284B4A2DFA320D8F31A5FB4",
+  "rng_seed": 11824733843353687863,
+  "rng_seed_material_sha256": "A419E4C7C8A2D737CEF773FED915CDCFF7BAA40880E69709753F3AC3206CEFAE",
+  "runtime_boundary": {
+    "reported_executable_basename": "python.exe",
+    "reported_platform": "Windows-11-10.0.26200-SP0",
+    "reported_python_implementation": "CPython",
+    "reported_python_version": "3.12.7",
+    "validator_executable_basename": "python.exe",
+    "validator_platform": "Windows-11-10.0.26200-SP0",
+    "validator_python_implementation": "CPython",
+    "validator_python_version": "3.12.7"
+  },
+  "scientific_boundary": {
+    "confirmatory_inference_changed": false,
+    "descriptive_only": true,
+    "manuscript_evidence": false
+  },
+  "scope": "independent_full_r3_seed_cluster_bootstrap_validation",
+  "seed_clusters": 12,
+  "status": "PASS",
+  "surface_cells": 8,
+  "surface_metric_instances": 16,
+  "whole_cell_nulls": {
+    "correct_singleton_coverage_resolvable": 48,
+    "unsafe_among_accepted": 32
+  }
+}

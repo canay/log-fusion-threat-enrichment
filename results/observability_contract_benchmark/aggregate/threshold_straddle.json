@@ -1,0 +1,29 @@
+{
+  "displacement_shift": {
+    "above": 152,
+    "above_fraction": 0.5277777777777778,
+    "below": 136,
+    "below_fraction": 0.4722222222222222,
+    "n": 288,
+    "status": "PASS",
+    "threshold": 1.25
+  },
+  "udp_reverse_tail_delay": {
+    "above": 144,
+    "above_fraction": 0.6666666666666666,
+    "below": 72,
+    "below_fraction": 0.3333333333333333,
+    "n": 216,
+    "status": "PASS",
+    "threshold": 0.2
+  },
+  "understated_clock_shift": {
+    "above": 144,
+    "above_fraction": 0.5,
+    "below": 144,
+    "below_fraction": 0.5,
+    "n": 288,
+    "status": "PASS",
+    "threshold": 0.25
+  }
+}

@@ -1,0 +1,150 @@
+{
+ "all_pass": true,
+ "fixture_table": "in/r3run/raw/20260901/reuse_gap/f1/nfdump_private.psv",
+ "fixture_table_sha256": "E91D206A77DEC207AA44FA9B8E46BE9B44288376B325138003AA1D8C1E15275B",
+ "fixtures": [
+  {
+   "expected": {
+    "differing_pairs": 0,
+    "fields": [],
+    "identical": true,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "order_equal": true
+   },
+   "id": "X-1",
+   "observed": {
+    "differing_pairs": 0,
+    "fields": [],
+    "identical": true,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "order_equal": true
+   },
+   "pass": true,
+   "what": "the file against itself"
+  },
+  {
+   "expected": {
+    "differing_pairs": 0,
+    "fields": [],
+    "identical": true,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "order_equal": false
+   },
+   "id": "X-2",
+   "observed": {
+    "differing_pairs": 0,
+    "fields": [],
+    "identical": true,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "order_equal": false
+   },
+   "pass": true,
+   "what": "its rows in reversed order"
+  },
+  {
+   "expected": {
+    "differing_pairs": 1,
+    "fields": [
+     [
+      "ter"
+     ]
+    ],
+    "identical": false,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "order_equal": false
+   },
+   "id": "X-3",
+   "observed": {
+    "differing_pairs": 1,
+    "fields": [
+     [
+      "ter"
+     ]
+    ],
+    "identical": false,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "order_equal": false
+   },
+   "pass": true,
+   "what": "one row's end field increased by one unit of the last emitted decimal digit"
+  },
+  {
+   "expected": {
+    "differing_pairs": 0,
+    "fields": [],
+    "identical": false,
+    "only_in_a": 1,
+    "only_in_b": 0,
+    "order_equal": false
+   },
+   "id": "X-4",
+   "observed": {
+    "differing_pairs": 0,
+    "fields": [],
+    "identical": false,
+    "only_in_a": 1,
+    "only_in_b": 0,
+    "order_equal": false
+   },
+   "pass": true,
+   "what": "one row removed"
+  },
+  {
+   "expected": {
+    "differing_pairs": 0,
+    "fields": [],
+    "identical": false,
+    "only_in_a": 0,
+    "only_in_b": 1,
+    "order_equal": false
+   },
+   "id": "X-5",
+   "observed": {
+    "differing_pairs": 0,
+    "fields": [],
+    "identical": false,
+    "only_in_a": 0,
+    "only_in_b": 1,
+    "order_equal": false
+   },
+   "pass": true,
+   "what": "one row duplicated"
+  },
+  {
+   "expected": {
+    "differing_pairs": 1,
+    "fields": [
+     [
+      "ter"
+     ]
+    ],
+    "identical": false,
+    "only_in_a": 0,
+    "only_in_b": 1,
+    "order_equal": false
+   },
+   "id": "X-6",
+   "observed": {
+    "differing_pairs": 1,
+    "fields": [
+     [
+      "ter"
+     ]
+    ],
+    "identical": false,
+    "only_in_a": 0,
+    "only_in_b": 1,
+    "order_equal": false
+   },
+   "pass": true,
+   "what": "a split: r replaced by r1 (end := r's start) and r2 (start := r's end)"
+  }
+ ],
+ "rows_in_fixture_table": 48
+}

@@ -1,0 +1,13 @@
+{
+ "all_decode": true,
+ "distinct_decoded_nonces": 48,
+ "expected_sessions": 48,
+ "packets": 384,
+ "payload_bearing_forward_packets": 48,
+ "pool": {
+  "arm": "reuse_gap",
+  "pool_id": "24887B7172CA46D8EC25",
+  "seed": 20260901
+ },
+ "verdict": "feasible"
+}

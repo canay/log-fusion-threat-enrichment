@@ -1,0 +1,497 @@
+{
+  "clock_bound_s": 0.25,
+  "direction_semantics": "native_unidirectional_forward_match",
+  "flow_key": [
+    "src_ip",
+    "src_port",
+    "dest_ip",
+    "dest_port",
+    "proto"
+  ],
+  "intervals": [
+    {
+      "complete_through": 1620909241,
+      "file_window_end": 1620909240,
+      "file_window_start": 1620909180,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "F66F267542E49905"
+    },
+    {
+      "complete_through": 1620909361,
+      "file_window_end": 1620909360,
+      "file_window_start": 1620909300,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "7CC9EB48169CD29B"
+    },
+    {
+      "complete_through": 1620909481,
+      "file_window_end": 1620909480,
+      "file_window_start": 1620909420,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "58C3E971182EC0FD"
+    },
+    {
+      "complete_through": 1620909601,
+      "file_window_end": 1620909600,
+      "file_window_start": 1620909540,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "1FCC716EB0A06860"
+    },
+    {
+      "complete_through": 1620909659,
+      "file_window_end": 1620909720,
+      "file_window_start": 1620909660,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "2FD80487E68A86C2"
+    },
+    {
+      "complete_through": 1620909841,
+      "file_window_end": 1620909840,
+      "file_window_start": 1620909780,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "582C049B36947F05"
+    },
+    {
+      "complete_through": 1620909899,
+      "file_window_end": 1620909960,
+      "file_window_start": 1620909900,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "5D13BA01AC555AF2"
+    },
+    {
+      "complete_through": 1620910081,
+      "file_window_end": 1620910080,
+      "file_window_start": 1620910020,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "91D24F7E3B6BB282"
+    },
+    {
+      "complete_through": 1620910201,
+      "file_window_end": 1620910200,
+      "file_window_start": 1620910140,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "9B7519F7EDAC1B0A"
+    },
+    {
+      "complete_through": 1620910259,
+      "file_window_end": 1620910320,
+      "file_window_start": 1620910260,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "80287AB188159B24"
+    },
+    {
+      "complete_through": 1620910379,
+      "file_window_end": 1620910440,
+      "file_window_start": 1620910380,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "085886F1D6C6B7C3"
+    },
+    {
+      "complete_through": 1620910561,
+      "file_window_end": 1620910560,
+      "file_window_start": 1620910500,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "82AA4FA1D09D974E"
+    },
+    {
+      "complete_through": 1620910681,
+      "file_window_end": 1620910680,
+      "file_window_start": 1620910620,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "70A1D8133B25678F"
+    },
+    {
+      "complete_through": 1620910801,
+      "file_window_end": 1620910800,
+      "file_window_start": 1620910740,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "D93D2B1A21911078"
+    },
+    {
+      "complete_through": 1620910921,
+      "file_window_end": 1620910920,
+      "file_window_start": 1620910860,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "977A6FB018D0AB62"
+    },
+    {
+      "complete_through": 1620911041,
+      "file_window_end": 1620911040,
+      "file_window_start": 1620910980,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "407E074C161F50A1"
+    },
+    {
+      "complete_through": 1620911161,
+      "file_window_end": 1620911160,
+      "file_window_start": 1620911100,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "1FD0E7610B3A5C07"
+    },
+    {
+      "complete_through": 1620911281,
+      "file_window_end": 1620911280,
+      "file_window_start": 1620911220,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "B61346AE2C00A795"
+    },
+    {
+      "complete_through": 1620911401,
+      "file_window_end": 1620911400,
+      "file_window_start": 1620911340,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "178C6DBF1678B2F9"
+    },
+    {
+      "complete_through": 1620911521,
+      "file_window_end": 1620911520,
+      "file_window_start": 1620911460,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "C295ABC172F159C4"
+    },
+    {
+      "complete_through": 1620911641,
+      "file_window_end": 1620911640,
+      "file_window_start": 1620911580,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "55645F3EEEDDF562"
+    },
+    {
+      "complete_through": 1620911761,
+      "file_window_end": 1620911760,
+      "file_window_start": 1620911700,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "2EBDC47BCB5CB083"
+    },
+    {
+      "complete_through": 1620911819,
+      "file_window_end": 1620911880,
+      "file_window_start": 1620911820,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "17671AC04630370E"
+    },
+    {
+      "complete_through": 1620912001,
+      "file_window_end": 1620912000,
+      "file_window_start": 1620911940,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "00DF0141BB20ECD5"
+    }
+  ],
+  "nat_mappings": [
+    {
+      "map_id": "03545C7E15AF5C81",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41024,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.10",
+      "pre_src_port": 24000,
+      "valid_from": 1620909191.3960166,
+      "valid_to": 1620909211.3960166
+    },
+    {
+      "map_id": "3D5709F96F47BBD3",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41025,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.11",
+      "pre_src_port": 24001,
+      "valid_from": 1620909311.3960166,
+      "valid_to": 1620909331.3960166
+    },
+    {
+      "map_id": "119D3C505B9E86FC",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41026,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.12",
+      "pre_src_port": 24002,
+      "valid_from": 1620909431.3960166,
+      "valid_to": 1620909451.3960166
+    },
+    {
+      "map_id": "066B17C810D52FA0",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41027,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.13",
+      "pre_src_port": 24003,
+      "valid_from": 1620909551.3960166,
+      "valid_to": 1620909571.3960166
+    },
+    {
+      "map_id": "E2507098DA12A3E1",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41028,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.14",
+      "pre_src_port": 24004,
+      "valid_from": 1620909671.3960166,
+      "valid_to": 1620909691.3960166
+    },
+    {
+      "map_id": "B1ACB1060EEE9A51",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41029,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.15",
+      "pre_src_port": 24005,
+      "valid_from": 1620909791.3960166,
+      "valid_to": 1620909811.3960166
+    },
+    {
+      "map_id": "F1DAE7392FCE5D78",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41030,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.16",
+      "pre_src_port": 24006,
+      "valid_from": 1620909911.3960166,
+      "valid_to": 1620909931.3960166
+    },
+    {
+      "map_id": "564D84519FB179B4",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41031,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.17",
+      "pre_src_port": 24007,
+      "valid_from": 1620910031.3960166,
+      "valid_to": 1620910051.3960166
+    },
+    {
+      "map_id": "0E115C4C3338D54E",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41032,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.18",
+      "pre_src_port": 24008,
+      "valid_from": 1620910151.3960166,
+      "valid_to": 1620910171.3960166
+    },
+    {
+      "map_id": "01E4192F916A4892",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41033,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.19",
+      "pre_src_port": 24009,
+      "valid_from": 1620910271.3960166,
+      "valid_to": 1620910291.3960166
+    },
+    {
+      "map_id": "024BB5FA8B2C4EF2",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41034,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.20",
+      "pre_src_port": 24010,
+      "valid_from": 1620910391.3960166,
+      "valid_to": 1620910411.3960166
+    },
+    {
+      "map_id": "2726BF3A1B8CDE42",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41035,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.21",
+      "pre_src_port": 24011,
+      "valid_from": 1620910511.3960166,
+      "valid_to": 1620910531.3960166
+    },
+    {
+      "map_id": "5462AD8EC2B9D68C",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41036,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.22",
+      "pre_src_port": 24012,
+      "valid_from": 1620910631.3960166,
+      "valid_to": 1620910651.3960166
+    },
+    {
+      "map_id": "7CB76D3314608E00",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41037,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.23",
+      "pre_src_port": 24013,
+      "valid_from": 1620910751.3960166,
+      "valid_to": 1620910771.3960166
+    },
+    {
+      "map_id": "0CD095C3702A14AA",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41038,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.24",
+      "pre_src_port": 24014,
+      "valid_from": 1620910871.3960166,
+      "valid_to": 1620910891.3960166
+    },
+    {
+      "map_id": "A5E240F494F7526A",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41039,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.25",
+      "pre_src_port": 24015,
+      "valid_from": 1620910991.3960166,
+      "valid_to": 1620911011.3960166
+    },
+    {
+      "map_id": "AC45E5442645F196",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41040,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.26",
+      "pre_src_port": 24016,
+      "valid_from": 1620911111.3960166,
+      "valid_to": 1620911131.3960166
+    },
+    {
+      "map_id": "19ED4C0106AEE890",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41041,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.27",
+      "pre_src_port": 24017,
+      "valid_from": 1620911231.3960166,
+      "valid_to": 1620911251.3960166
+    },
+    {
+      "map_id": "F198C909C9AFD4A1",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41042,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.28",
+      "pre_src_port": 24018,
+      "valid_from": 1620911351.3960166,
+      "valid_to": 1620911371.3960166
+    },
+    {
+      "map_id": "195D3D8E12FC5836",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41043,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.29",
+      "pre_src_port": 24019,
+      "valid_from": 1620911471.3960166,
+      "valid_to": 1620911491.3960166
+    },
+    {
+      "map_id": "410EEDF780BAED0F",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41044,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.30",
+      "pre_src_port": 24020,
+      "valid_from": 1620911591.3960166,
+      "valid_to": 1620911611.3960166
+    },
+    {
+      "map_id": "FA69FF26F8E2448F",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41045,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.31",
+      "pre_src_port": 24021,
+      "valid_from": 1620911711.3960166,
+      "valid_to": 1620911731.3960166
+    },
+    {
+      "map_id": "A52B8667259C4C39",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41046,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.32",
+      "pre_src_port": 24022,
+      "valid_from": 1620911831.3960166,
+      "valid_to": 1620911851.3960166
+    },
+    {
+      "map_id": "044A261679F03D30",
+      "post_dest_ip": "203.0.113.40",
+      "post_dest_port": 443,
+      "post_src_ip": "198.51.100.60",
+      "post_src_port": 41047,
+      "pre_dest_ip": "203.0.113.40",
+      "pre_dest_port": 443,
+      "pre_src_ip": "10.19.21.33",
+      "pre_src_port": 24023,
+      "valid_from": 1620911951.3960166,
+      "valid_to": 1620911971.3960166
+    }
+  ],
+  "pool_id": "9E832913E9BD4153681D",
+  "schema_version": 1
+}

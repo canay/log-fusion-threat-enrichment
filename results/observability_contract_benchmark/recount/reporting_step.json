@@ -1,0 +1,1015 @@
+{
+ "written_at": "2026-11-20T02:22:28+03:00",
+ "operation_id": "fw3-r1-package-b-run-20261117",
+
+
+ "host": "workstation-1",
+ "record": "determinations of the reporting step at the end of protocol 5.5 (locked v10, line 342), with deviation D1 (c339fa0a); read values and fixed rules only; nothing is admitted here (each result is admitted or withheld under protocol 7.1); recorded outside every frozen run folder",
+ "computation": {
+  "values": {
+   "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+   "sha256": "CC384BB7CDAF55DAEAE6C2C523645852B725518EF88EEC0D96DC9F4DD2C9F3B2"
+  },
+  "second_method": {
+   "path": "<audit-records>/package_b_run/L6/out/crosscheck_l6.20261120T021832.json",
+   "sha256": "13BA5EBAAF2B54C42AFEA425C396AEC270FC7C9A6C3AE116CB5B6B86B681524C"
+  },
+  "verdict": "confirmed by two agreeing independent methods"
+ },
+ "determinations": [
+  {
+   "id": "E1-F1-0.5",
+   "endpoint": "E1 twin-witness arm, record comparison (primary E1 endpoint)",
+   "scope": "exporter F1, reuse gap 0.5 s (exact 1/2 s), 72 pairs over the 12 reuse-gap pools",
+   "rule_ref": "protocol v10 2.6 (line 238: comparison set, difference classes, completeness = exactly 6 pairs of the level in each of 12 pools); 2.8 (line 244 reading I = all 72 identical; line 245 reading II; line 246 per level, never pooled); 2.9 (line 249); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-R F1 gap 1/2: pairs | identical | multiplicity-only | field-value | field-value pairs per differing field (non-zero) | field-value pairs with unmatched rows': run = eval = 72 | 72 | 0 | 0 | {} | 0; 'E1-R structural defects' 0 = 0; verdict EQUAL, 201 of 201 items equal"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/record_comparison.json",
+     "sha256_prefix": "7120AEBEDED9",
+     "entry": "aggregate[F1, 0.5] complete true; pairs[] of F1 at 0.5 s: 6 per seed in each of the 12 seeds 20260901-20260912 (targeted read; file named by SHA-256 in e1_compare run.record_comparison_sha256)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-R table row 'F1 | 1/2 | 72 | 72 | 0 | 0'; 'Structural pair/pipeline defects: 0'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-F1-0.5'] (mechanical recomputation; controls 34 of 34)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "reading I",
+   "preliminary": "reading I (L4_LABELS_PRELIMINARY labels.E1['F1 gap 0.5 s'])",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-F1-0.9",
+   "endpoint": "E1 twin-witness arm, record comparison (primary E1 endpoint)",
+   "scope": "exporter F1, reuse gap 0.9 s (exact 9/10 s), 72 pairs over the 12 reuse-gap pools",
+   "rule_ref": "protocol v10 2.6 (line 238: comparison set, difference classes, completeness = exactly 6 pairs of the level in each of 12 pools); 2.8 (line 244 reading I = all 72 identical; line 245 reading II; line 246 per level, never pooled); 2.9 (line 249); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-R F1 gap 9/10: pairs | identical | multiplicity-only | field-value | field-value pairs per differing field (non-zero) | field-value pairs with unmatched rows': run = eval = 72 | 72 | 0 | 0 | {} | 0; 'E1-R structural defects' 0 = 0; verdict EQUAL, 201 of 201 items equal"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/record_comparison.json",
+     "sha256_prefix": "7120AEBEDED9",
+     "entry": "aggregate[F1, 0.9] complete true; pairs[] of F1 at 0.9 s: 6 per seed in each of the 12 seeds 20260901-20260912 (targeted read; file named by SHA-256 in e1_compare run.record_comparison_sha256)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-R table row 'F1 | 9/10 | 72 | 72 | 0 | 0'; 'Structural pair/pipeline defects: 0'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-F1-0.9'] (mechanical recomputation; controls 34 of 34)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "reading I",
+   "preliminary": "reading I (L4_LABELS_PRELIMINARY labels.E1['F1 gap 0.9 s'])",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-F1-1.1",
+   "endpoint": "E1 twin-witness arm, record comparison (primary E1 endpoint)",
+   "scope": "exporter F1, reuse gap 1.1 s (exact 11/10 s), 72 pairs over the 12 reuse-gap pools",
+   "rule_ref": "protocol v10 2.6 (line 238: comparison set, difference classes, completeness = exactly 6 pairs of the level in each of 12 pools); 2.8 (line 244 reading I = all 72 identical; line 245 reading II; line 246 per level, never pooled); 2.9 (line 249); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-R F1 gap 11/10: pairs | identical | multiplicity-only | field-value | field-value pairs per differing field (non-zero) | field-value pairs with unmatched rows': run = eval = 72 | 72 | 0 | 0 | {} | 0; 'E1-R structural defects' 0 = 0; verdict EQUAL, 201 of 201 items equal"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/record_comparison.json",
+     "sha256_prefix": "7120AEBEDED9",
+     "entry": "aggregate[F1, 1.1] complete true; pairs[] of F1 at 1.1 s: 6 per seed in each of the 12 seeds 20260901-20260912 (targeted read; file named by SHA-256 in e1_compare run.record_comparison_sha256)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-R table row 'F1 | 11/10 | 72 | 72 | 0 | 0'; 'Structural pair/pipeline defects: 0'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-F1-1.1'] (mechanical recomputation; controls 34 of 34)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "reading I",
+   "preliminary": "reading I (L4_LABELS_PRELIMINARY labels.E1['F1 gap 1.1 s'])",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-F1-1.5",
+   "endpoint": "E1 twin-witness arm, record comparison (primary E1 endpoint)",
+   "scope": "exporter F1, reuse gap 1.5 s (exact 3/2 s), 72 pairs over the 12 reuse-gap pools",
+   "rule_ref": "protocol v10 2.6 (line 238: comparison set, difference classes, completeness = exactly 6 pairs of the level in each of 12 pools); 2.8 (line 244 reading I = all 72 identical; line 245 reading II; line 246 per level, never pooled); 2.9 (line 249); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-R F1 gap 3/2: pairs | identical | multiplicity-only | field-value | field-value pairs per differing field (non-zero) | field-value pairs with unmatched rows': run = eval = 72 | 72 | 0 | 0 | {} | 0; 'E1-R structural defects' 0 = 0; verdict EQUAL, 201 of 201 items equal"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/record_comparison.json",
+     "sha256_prefix": "7120AEBEDED9",
+     "entry": "aggregate[F1, 1.5] complete true; pairs[] of F1 at 1.5 s: 6 per seed in each of the 12 seeds 20260901-20260912 (targeted read; file named by SHA-256 in e1_compare run.record_comparison_sha256)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-R table row 'F1 | 3/2 | 72 | 72 | 0 | 0'; 'Structural pair/pipeline defects: 0'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-F1-1.5'] (mechanical recomputation; controls 34 of 34)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "reading I",
+   "preliminary": "reading I (L4_LABELS_PRELIMINARY labels.E1['F1 gap 1.5 s'])",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-F2-0.5",
+   "endpoint": "E1 twin-witness arm, record comparison (primary E1 endpoint)",
+   "scope": "exporter F2, reuse gap 0.5 s (exact 1/2 s), 72 pairs over the 12 reuse-gap pools",
+   "rule_ref": "protocol v10 2.6 (line 238: comparison set, difference classes, completeness = exactly 6 pairs of the level in each of 12 pools); 2.8 (line 244 reading I = all 72 identical; line 245 reading II; line 246 per level, never pooled); 2.9 (line 249); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-R F2 gap 1/2: pairs | identical | multiplicity-only | field-value | field-value pairs per differing field (non-zero) | field-value pairs with unmatched rows': run = eval = 72 | 72 | 0 | 0 | {} | 0; 'E1-R structural defects' 0 = 0; verdict EQUAL, 201 of 201 items equal"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/record_comparison.json",
+     "sha256_prefix": "7120AEBEDED9",
+     "entry": "aggregate[F2, 0.5] complete true; pairs[] of F2 at 0.5 s: 6 per seed in each of the 12 seeds 20260901-20260912 (targeted read; file named by SHA-256 in e1_compare run.record_comparison_sha256)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-R table row 'F2 | 1/2 | 72 | 72 | 0 | 0'; 'Structural pair/pipeline defects: 0'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-F2-0.5'] (mechanical recomputation; controls 34 of 34)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "reading I",
+   "preliminary": "reading I (L4_LABELS_PRELIMINARY labels.E1['F2 gap 0.5 s'])",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-F2-0.9",
+   "endpoint": "E1 twin-witness arm, record comparison (primary E1 endpoint)",
+   "scope": "exporter F2, reuse gap 0.9 s (exact 9/10 s), 72 pairs over the 12 reuse-gap pools",
+   "rule_ref": "protocol v10 2.6 (line 238: comparison set, difference classes, completeness = exactly 6 pairs of the level in each of 12 pools); 2.8 (line 244 reading I = all 72 identical; line 245 reading II; line 246 per level, never pooled); 2.9 (line 249); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-R F2 gap 9/10: pairs | identical | multiplicity-only | field-value | field-value pairs per differing field (non-zero) | field-value pairs with unmatched rows': run = eval = 72 | 72 | 0 | 0 | {} | 0; 'E1-R structural defects' 0 = 0; verdict EQUAL, 201 of 201 items equal"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/record_comparison.json",
+     "sha256_prefix": "7120AEBEDED9",
+     "entry": "aggregate[F2, 0.9] complete true; pairs[] of F2 at 0.9 s: 6 per seed in each of the 12 seeds 20260901-20260912 (targeted read; file named by SHA-256 in e1_compare run.record_comparison_sha256)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-R table row 'F2 | 9/10 | 72 | 72 | 0 | 0'; 'Structural pair/pipeline defects: 0'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-F2-0.9'] (mechanical recomputation; controls 34 of 34)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "reading I",
+   "preliminary": "reading I (L4_LABELS_PRELIMINARY labels.E1['F2 gap 0.9 s'])",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-F2-1.1",
+   "endpoint": "E1 twin-witness arm, record comparison (primary E1 endpoint)",
+   "scope": "exporter F2, reuse gap 1.1 s (exact 11/10 s), 72 pairs over the 12 reuse-gap pools",
+   "rule_ref": "protocol v10 2.6 (line 238: comparison set, difference classes, completeness = exactly 6 pairs of the level in each of 12 pools); 2.8 (line 244 reading I = all 72 identical; line 245 reading II; line 246 per level, never pooled); 2.9 (line 249); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-R F2 gap 11/10: pairs | identical | multiplicity-only | field-value | field-value pairs per differing field (non-zero) | field-value pairs with unmatched rows': run = eval = 72 | 72 | 0 | 0 | {} | 0; 'E1-R structural defects' 0 = 0; verdict EQUAL, 201 of 201 items equal"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/record_comparison.json",
+     "sha256_prefix": "7120AEBEDED9",
+     "entry": "aggregate[F2, 1.1] complete true; pairs[] of F2 at 1.1 s: 6 per seed in each of the 12 seeds 20260901-20260912 (targeted read; file named by SHA-256 in e1_compare run.record_comparison_sha256)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-R table row 'F2 | 11/10 | 72 | 72 | 0 | 0'; 'Structural pair/pipeline defects: 0'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-F2-1.1'] (mechanical recomputation; controls 34 of 34)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "reading I",
+   "preliminary": "reading I (L4_LABELS_PRELIMINARY labels.E1['F2 gap 1.1 s'])",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-F2-1.5",
+   "endpoint": "E1 twin-witness arm, record comparison (primary E1 endpoint)",
+   "scope": "exporter F2, reuse gap 1.5 s (exact 3/2 s), 72 pairs over the 12 reuse-gap pools",
+   "rule_ref": "protocol v10 2.6 (line 238: comparison set, difference classes, completeness = exactly 6 pairs of the level in each of 12 pools); 2.8 (line 244 reading I = all 72 identical; line 245 reading II; line 246 per level, never pooled); 2.9 (line 249); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-R F2 gap 3/2: pairs | identical | multiplicity-only | field-value | field-value pairs per differing field (non-zero) | field-value pairs with unmatched rows': run = eval = 72 | 72 | 0 | 0 | {} | 0; 'E1-R structural defects' 0 = 0; verdict EQUAL, 201 of 201 items equal"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/record_comparison.json",
+     "sha256_prefix": "7120AEBEDED9",
+     "entry": "aggregate[F2, 1.5] complete true; pairs[] of F2 at 1.5 s: 6 per seed in each of the 12 seeds 20260901-20260912 (targeted read; file named by SHA-256 in e1_compare run.record_comparison_sha256)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-R table row 'F2 | 3/2 | 72 | 72 | 0 | 0'; 'Structural pair/pipeline defects: 0'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-F2-1.5'] (mechanical recomputation; controls 34 of 34)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "reading I",
+   "preliminary": "reading I (L4_LABELS_PRELIMINARY labels.E1['F2 gap 1.5 s'])",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-witness-F1",
+   "endpoint": "E1 witness rules (secondary E1 endpoint; post hoc duration filter and count check)",
+   "scope": "pipeline F1: duration filter and count check, engines T1 and T2 (4 scopes of 288 units)",
+   "rule_ref": "protocol v10 2.7 (line 240: witness rules, completeness = all 288 units pass); 2.8 reading I (line 244: the clause after the semicolon only when the two witness comparisons of the pipeline are complete for both engines and equal in every unit); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-W duration_filter T1 F1', 'E1-W duration_filter T2 F1', 'E1-W count_check T1 F1', 'E1-W count_check T2 F1': units passing 288, equal units 288, unequal 0, structural defects 0, frozen decisions {rejected: 288} and twin decisions {rejected: 288}, run = eval; 'E1-W unequal unit lists (both empty)'"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/decision_comparison.json",
+     "sha256_prefix": "BE37FE75FAF5",
+     "entry": "witness_rules[F1]: complete true, units_passing 288, units_equal 288, units_differing 0, structural_defects 0 (targeted read; named by SHA-256 in e1_compare)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-W table: duration_filter and count_check 1152 eligible, 1152 equal, 0 unequal, 0 defective (pooled over engines and pipelines)"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-witness-F1']"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "allowed",
+   "preliminary": "allowed (L4 labels.E1_witness_clause.F1 true; then from controller files, single source)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-witness-F2",
+   "endpoint": "E1 witness rules (secondary E1 endpoint; post hoc duration filter and count check)",
+   "scope": "pipeline F2: duration filter and count check, engines T1 and T2 (4 scopes of 288 units)",
+   "rule_ref": "protocol v10 2.7 (line 240: witness rules, completeness = all 288 units pass); 2.8 reading I (line 244: the clause after the semicolon only when the two witness comparisons of the pipeline are complete for both engines and equal in every unit); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "items 'E1-W duration_filter T1 F2', 'E1-W duration_filter T2 F2', 'E1-W count_check T1 F2', 'E1-W count_check T2 F2': units passing 288, equal units 288, unequal 0, structural defects 0, frozen decisions {rejected: 288} and twin decisions {rejected: 288}, run = eval; 'E1-W unequal unit lists (both empty)'"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/decision_comparison.json",
+     "sha256_prefix": "BE37FE75FAF5",
+     "entry": "witness_rules[F2]: complete true, units_passing 288, units_equal 288, units_differing 0, structural_defects 0 (targeted read; named by SHA-256 in e1_compare)"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "E1-W table: duration_filter and count_check 1152 eligible, 1152 equal, 0 unequal, 0 defective (pooled over engines and pipelines)"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-witness-F2']"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "allowed",
+   "preliminary": "allowed (L4 labels.E1_witness_clause.F2 true; then from controller files, single source)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-prerequisite-2.9",
+   "endpoint": "E1 preconditions and replay prerequisite",
+   "scope": "whole E1 arm (attempt e1-a1-20261118) with the replay control of E2 attempt e2-a1-20261118",
+   "rule_ref": "protocol v10 2.9 (line 249: replay prerequisite applied again by the reporting step to the replay control in its agreed or adjudicated values); 3.4 (line 264); 7.5 S3, S4, S5 (lines 406-408); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5/e2_compare.20261119T0901.out.json",
+     "sha256_prefix": "41136D950A8E",
+     "entry": "replay: 288 units compared, units_differing [], identical [288, 288], matched identical rows [23040, 23040], differing pairs, rows only in frozen and in other [0, 0]; verdict EQUAL"
+    },
+    {
+     "path": "<runs>/default_profile_evaluation/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "544E86B70BC5",
+     "entry": "'E2-R: pass. Identical units: 288; missing outputs: 0.'; 'Input integrity failures: 0.'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L4/e2_evidentiary_assessment.20261118T212121.json",
+     "sha256_prefix": "78396F9FFA91",
+     "entry": "replay_control: passed true, identical_units 288 of 288, failing_units [], frozen_rows_total 23040; terminal_status COMPLETED"
+    },
+    {
+     "path": "<runs>/default_profile_arm/logs/terminal_status.json",
+     "sha256_prefix": "B8F29F2BFFAC",
+     "entry": "status COMPLETED, exit_code 0, stop_rule null"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/logs/terminal_status.json",
+     "sha256_prefix": "53F8A8C9C25E",
+     "entry": "status COMPLETED, exit_code 0, stop_rule null"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/RESULTS_SUMMARY.md",
+     "sha256_prefix": "DCD4B7793469",
+     "entry": "generator_tests overall PASS (T-E1-1 to T-E1-8; not recomputed by 5.6)"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L4/L4_LABELS_PRELIMINARY.20261118T212321.json",
+     "sha256_prefix": "285889E7F99D",
+     "entry": "e1_prerequisites: t_e1 overall PASS; step0 equal_to_frozen true and same_env true for both runs (not recomputed by 5.6)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "met",
+   "preliminary": "met (L4: all prerequisites clear)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-protocol-only-scopes",
+   "endpoint": "E1 protocol_only and unevaluable scopes",
+   "scope": "arm; 8 exporter-level record comparisons; 16 rule and 8 witness decision scopes",
+   "rule_ref": "protocol v10 0.5 (line 177); 2.6 (line 238); 2.7 (line 240); 2.9 (line 249); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "8 E1-R scopes 72 pairs each, 'E1-R structural defects' 0; 16 E1-D scopes and 8 E1-W scopes 'units passing' 288, structural defects 0; totals 576, 4608, 2304"
+    },
+    {
+     "path": "<runs>/twin_witness_arm/out/reuse_gap/record_comparison.json",
+     "sha256_prefix": "7120AEBEDED9",
+     "entry": "structural_defects []; 6 pairs per level in each of 12 pools; rows_frozen > 0 for all 576 pairs"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "'Structural pair/pipeline defects: 0'; 'Input integrity defects: 0'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L6/out/reporting_step_values.20261120T021632.json",
+     "sha256_prefix": "CC384BB7CDAF",
+     "entry": "determinations['E1-protocol-only-scopes']"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "none (no arm-level protocol_only; no unevaluable exporter-level record comparison; no unevaluable decision or witness scope)",
+   "preliminary": "none (L4: every scope complete, 0 structural defects)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E1-D1.7",
+   "endpoint": "E1 deviation D1 (second evaluation of E1, input check of P2)",
+   "scope": "both versions of the second evaluation of E1",
+   "rule_ref": "deviation record D1.7 (line 39), D1.6 (lines 36-37), D1.10 (line 45); protocol v10 7.3 (line 399), 5.6 (line 344), 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<project-records>/02_design/locked_versions/R1_package_b_deviation_D1_locked_c339fa0a.md",
+     "sha256_prefix": "C339FA0AE122",
+     "entry": "D1.4 version 1 and version 2 sentences (lines 21-25); D1.6; D1.7"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_v1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "271A5BC3B295",
+     "entry": "version 1 (run fw3-r1-pkgb-l5-e1eval-agentb-20261119, run manifest F964D17F1383): E1-R 576 formed, 0 pass P4; E1-D 4608 formed, 160 pass P4; E1-W 2304 formed, 0 pass P4"
+    },
+    {
+     "path": "<runs>/twin_witness_evaluation_d1/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "2546A8CE61CD",
+     "entry": "version 2 under D1: E1-R 576 eligible pairs, E1-D 4608 and E1-W 2304 eligible units, 0 input integrity defects"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L5b/e1_compare.20261119T160347.out.json",
+     "sha256_prefix": "E4E30300E687",
+     "entry": "eval run manifest 90799E99AA9B, E1_EVAL.json 7644261F494C; 201 of 201 items equal, verdict EQUAL"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "deviated; both versions reported; every count-based E1 determination rests on version 2 (D1), none on version 1",
+   "preliminary": "no deviation status: the L4 record (2026-11-18) predates D1 (locked 2026-11-19)",
+   "difference": "E1 now carries the deviated status of D1.7 with both versions of its second evaluation; no E1 label changed.",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E2-evidentiary-3.4",
+   "endpoint": "E2 replay control, evidentiary assessment after finalization",
+   "scope": "attempt e2-a1-20261118; 288 units (144 pools x 2 pipelines)",
+   "rule_ref": "protocol v10 3.4 (line 264); 3.5 (lines 267-274); 6.8 (line 367); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/default_profile_arm/logs/terminal_status.json",
+     "sha256_prefix": "B8F29F2BFFAC",
+     "entry": "status COMPLETED, exit_code 0, stop_rule null"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L5/e2_compare.20261119T0901.out.json",
+     "sha256_prefix": "41136D950A8E",
+     "entry": "replay: 288 compared, 0 differing; identical [288, 288]; matched identical rows [23040, 23040]; verdict EQUAL"
+    },
+    {
+     "path": "<runs>/default_profile_evaluation/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "544E86B70BC5",
+     "entry": "'E2-R: pass. Identical units: 288; missing outputs: 0.'; matched_identical_rows 23040; differing_pairs, rows_only_in_frozen, rows_only_in_other 0"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L4/e2_evidentiary_assessment.20261118T212121.json",
+     "sha256_prefix": "78396F9FFA91",
+     "entry": "replay_control passed, 288 of 288 identical, failing_units [], frozen_rows_total 23040"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "passed",
+   "preliminary": "passed (L4 e2_evidentiary_assessment replay_control.passed true)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E2-reading",
+   "endpoint": "E2 default-profile re-export, default comparison",
+   "scope": "288 units; 24 arm x pipeline cells of 12 units",
+   "rule_ref": "protocol v10 3.2 (line 259); 3.4 (line 264); 3.5 (line 274); 3.6 reading A (line 277); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5/e2_compare.20261119T0901.out.json",
+     "sha256_prefix": "41136D950A8E",
+     "entry": "default: 288 compared, 0 differing; identical [288, 288]; matched identical rows [23040, 23040]; differing pairs, rows only in frozen, rows only in other [0, 0]"
+    },
+    {
+     "path": "<runs>/default_profile_evaluation/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "544E86B70BC5",
+     "entry": "'E2-A: pass. Default invocations: 288; passing: 288; failing: 0.'; 'E2-D: evaluated. Identical units: 288; missing outputs: 0.'; 'Input integrity failures: 0.'"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L4/e2_evidentiary_assessment.20261118T212121.json",
+     "sha256_prefix": "78396F9FFA91",
+     "entry": "default_conditions: failed_conditions [], argument_check_failures [], units_not_invoked_once [], default_invocations 288, command_record_sha_ok true; per_arm_and_pipeline 12 of 12 identical in all 24 cells"
+    },
+    {
+     "path": "<runs>/default_profile_arm/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "515889C054DA",
+     "entry": "default: comparison_computed true, failed_conditions [], identical_units 288 of 288"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "reading A",
+   "preliminary": "reading A (L4 labels.E2)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E2-secondary-3.6",
+   "endpoint": "E2 pre-specified secondary analysis (3.6)",
+   "scope": "the differing pools of the provisional default comparison (none)",
+   "rule_ref": "protocol v10 3.6 reading B paragraph (line 278: trigger, admission, preliminary for reporting); 7.1 (line 375); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/default_profile_arm/out/RESULTS_SUMMARY.md",
+     "sha256_prefix": "515889C054DA",
+     "entry": "secondary: {pools: 0}"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L4/e2_evidentiary_assessment.20261118T212121.json",
+     "sha256_prefix": "78396F9FFA91",
+     "entry": "secondary_evidence: triggered false, admitted false; provisional_and_evidentiary_agree true; default_comparison.differing_pools []"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L5/e2_compare.20261119T0901.out.json",
+     "sha256_prefix": "41136D950A8E",
+     "entry": "default units_differing [] (agreed values: no differing pool)"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "not triggered",
+   "preliminary": "not triggered (L4 e2.secondary_evidence triggered false, admitted false; label string 'not admitted (not applicable under reading A)')",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "Z",
+   "endpoint": "endpoint Z (5.3 R-3d)",
+   "scope": "144 pools x 2 pipelines; 24 arm x pipeline cells; 13,824 session-pipeline units",
+   "rule_ref": "protocol v10 5.3 R-3d (line 316); 5.4 (line 324); 5.6 (line 344); 3.6 reading A and 3.7 (lines 277, 283); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5/z_compare.20261119T0831.out.json",
+     "sha256_prefix": "254725B0450D",
+     "entry": "cells 24, cells_equal 24, populations_equal true, total_recount 0, total_second 0, recount_failed false, second_failed false; every cell count 0 with empty session list"
+    },
+    {
+     "path": "<runs>/split_session_evaluation/out/z/RESULTS_SUMMARY.md",
+     "sha256_prefix": "168D6D9B8C3E",
+     "entry": "Z table: 0 in all 24 cells, population 576 each, status evaluable; 'Failed flag for Z: false.'"
+    },
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "Z_cells: 0 in all 24 cells (recount); row R-3d 'REPORT (Z)'"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass, Z = 0",
+   "preliminary": "not in the L4 record (Z was computed at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-1a",
+   "endpoint": "recount item R-1a",
+   "scope": "legacy TCP template, audit line 59",
+   "rule_ref": "protocol v10 5.3 R-1a (line 307); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-1a]: 8 packets, 5 forward, 3 reverse, 0.22 s: 4 of 4 AGREE; status['R-1a'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-1b",
+   "endpoint": "recount item R-1b",
+   "scope": "mixed and pure record counts and packet counters, audit line 60",
+   "rule_ref": "protocol v10 5.3 R-1b (line 308); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-1b]: 1,440 mixed; all TCP; two member sessions each; forward counts 10 (1,152) or 13 (288); 10,224 pure; pure at most 8 packets; 'packet count >= 10' flags 1,440 of 1,440 mixed and 0 pure: 8 of 8 AGREE; status['R-1b'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-1c",
+   "endpoint": "recount item R-1c",
+   "scope": "record durations, audit line 61",
+   "rule_ref": "protocol v10 5.3 R-1c (line 309); 5.4 (lines 327, 331); 5.5 steps 2, 3, 5, 6 (lines 336-340) and line 341; 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "row 'pure records in the safe and NAT arms exactly 0.220 s' DIFFERS (UDP directionality arm 0.150 s F1, 0.150-1.353 s F2); the other 4 numbers AGREE"
+    },
+    {
+     "path": "<runs>/recount_adjudication/ADJUDICATION_R1C_R1D.json",
+     "sha256_prefix": "639F79F48580",
+     "entry": "decision.R-1c: pass; pairs_sharing_every_number [recount+third]; admitted_values"
+    },
+    {
+     "path": "<runs>/recount_adjudication/PROCEDURE_5_5_RECORD.md",
+     "sha256_prefix": "0A8B429C8184",
+     "entry": "'R-1c: pass.' with admitted values [public copy: an entry of an internal consultation is omitted]"
+    }
+   ],
+   "value_status": "adjudicated",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-1d",
+   "endpoint": "recount item R-1d",
+   "scope": "duration filter on the declared contract, confirmatory seeds, audit line 62 (34 numbers)",
+   "rule_ref": "protocol v10 5.3 R-1d (line 310); 5.4 (lines 324, 329, 331, 332); 5.5 steps 3, 4, 6 (lines 337, 338, 340) and line 341; 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "row 'clock-understated collision 144 to 24' DIFFERS (recount 144 -> 0 in each of 4 cells); every other R-1d number AGREE"
+    },
+    {
+     "path": "<runs>/recount_adjudication/STEP3_COMPARISON_R1D.json",
+     "sha256_prefix": "03CAF97DA10D",
+     "entry": "corrected audit (step 3) = recount in 34 of 34 numbers; decision_R-1d pass; step4_condition_met true (recount = third count, (e) 144->0 x4); identity_failures_on_admitted_values []"
+    },
+    {
+     "path": "<runs>/recount_adjudication/ADJUDICATION_R1C_R1D.json",
+     "sha256_prefix": "639F79F48580",
+     "entry": "third count (e) 144->0 in the 4 collision cells; (g), (h) missing comparands"
+    },
+    {
+     "path": "<runs>/recount_adjudication/PROCEDURE_5_5_RECORD.md",
+     "sha256_prefix": "0A8B429C8184",
+     "entry": "L5d section: 'Decision for R-1d by result object (step 6): pass' [public copy: an entry of an internal consultation is omitted]"
+    }
+   ],
+   "value_status": "adjudicated",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-1e",
+   "endpoint": "recount item R-1e",
+   "scope": "validity of the duration-filter cells under S3, audit line 63",
+   "rule_ref": "protocol v10 5.3 R-1e (line 311); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-1e]: F1 cells of reuse_gap and of clock_understated_collision matched; unsafe acceptance 1.0 -> 0 in both arms (5.1 scope): 4 of 4 AGREE; status['R-1e'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-2a/b",
+   "endpoint": "recount item R-2a/b",
+   "scope": "record end times, audit lines 76-77",
+   "rule_ref": "protocol v10 5.3 R-2a/b (line 312); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-2a/b]: F1 5,832 of 5,832 end at the session's last forward packet within 1.5 ms; F2 5,832 of 5,832 at the last packet in either direction; max |diff| 999/1000 ms: 2 of 2 AGREE (1 ms new check beside); status['R-2a/b'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-2c",
+   "endpoint": "recount item R-2c",
+   "scope": "cause of the 432-pair divergence, audit line 78",
+   "rule_ref": "protocol v10 5.3 R-2c (line 313); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-2c]: 432 of 576 record pairs in each sessionization arm; differ exactly when the last packet is a reverse packet; none in the other ten arms: 4 of 4 AGREE (> 1 ms new check beside); status['R-2c'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-2d",
+   "endpoint": "recount item R-2d",
+   "scope": "record lengths in the sessionization arms, audit line 79",
+   "rule_ref": "protocol v10 5.3 R-2d (line 314); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-2d]: F1 at most 0.21 s read as a bound (recount max 0.200 s and 0.150 s); F2 1.353 s record: 2 of 2 AGREE; status['R-2d'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-3a-c",
+   "endpoint": "recount item R-3a-c",
+   "scope": "longest records and idle gaps, audit lines 89-91",
+   "rule_ref": "protocol v10 5.3 R-3a-c (line 315); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-3a-c]: combined stress F1 4.720 s record, 1.570 s gap, 8 packets; displacement F1 and F2 2.995 s and 1.855 s as separate maxima, 13 packets; reuse gap F1 and F2 1.280 s gap; UDP F2 1.353 s: 6 of 6 AGREE; status['R-3a-c'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-3d",
+   "endpoint": "recount item R-3d = endpoint Z",
+   "scope": "'no record in the corpus was split by a 1 s setting' (audit line 92), measured as endpoint Z",
+   "rule_ref": "protocol v10 5.3 R-3d (line 316); 0.5 (line 177: Z is an item of R); 5.6 (line 344); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<audit-records>/package_b_run/L5/z_compare.20261119T0831.out.json",
+     "sha256_prefix": "254725B0450D",
+     "entry": "24 of 24 cells equal, total 0 = 0"
+    },
+    {
+     "path": "<runs>/split_session_evaluation/out/z/RESULTS_SUMMARY.md",
+     "sha256_prefix": "168D6D9B8C3E",
+     "entry": "Z 0 in all 24 cells, evaluable"
+    },
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "row R-3d 'REPORT (Z)'; status 'report only: Z = 0 in all 24 cells'"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-4a",
+   "endpoint": "recount item R-4a",
+   "scope": "T1 late-alert stamps, audit line 105",
+   "rule_ref": "protocol v10 5.3 R-4a (line 317); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-4a]: 12 of 12 pools, 12 late alerts at one timestamp equal to the last threat-capture packet: AGREE; status['R-4a'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-4b",
+   "endpoint": "recount item R-4b",
+   "scope": "T2 late-alert stamps, audit line 106",
+   "rule_ref": "protocol v10 5.3 R-4b (line 318); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-4b]: 10 pools as T1; 2 pools with 3 alerts; 360.03, 875.10 and 1,835.10 s before T1 (exact 180015953/500000, 437548503/500000, 917548503/500000 s): 3 of 3 AGREE; status['R-4b'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-4c",
+   "endpoint": "recount item R-4c",
+   "scope": "FIN-closed alert timing, audit line 107",
+   "rule_ref": "protocol v10 5.3 R-4c (line 319); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-4c]: alert 17/100 s after the marker, at the FIN time, 144 of 144 per engine in the FIN levels of the TCP-termination arm: AGREE; status['R-4c'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-4d",
+   "endpoint": "recount item R-4d",
+   "scope": "T1-T2 alert agreement, the three records with item R-4d in the rows of results/observability_contract_benchmark/recount/comparison_with_audit.json [public copy: references into the unpublished audit and an earlier manuscript source are omitted]",
+   "rule_ref": "protocol v10 5.3 R-4d (line 320); 5.4 (lines 324-331); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "rows[item=R-4d]: 3,453 of 3,456 within 1 ms; 3 differ (360.03 to 1,835.10 s); '35 to 2,560 s' (exact 17633503/500000 to 639903927/250000 s): 3 of 3 AGREE; status['R-4d'] 'agree on every number'"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "all 1169 input hashes verified; ambiguous packets 0; unreconciled records 0; identity checks passed 219801; no unevaluable quantity"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "pass",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "R-5",
+   "endpoint": "recount item R-5 (source-code mechanism claims)",
+   "scope": "30 claims of audit lines 94-98, 110, 233-248: nfpcapd v1.7.3 (N1-N9, N1x), softflowd 222999df (S1-S10), Suricata 7.0.17 (C1-C10; 8.0.6 for any T2 statement)",
+   "rule_ref": "protocol v10 5.3 R-5 (line 321); 5.4 code claims (line 330); 5.5 reporting step (line 342)",
+   "rests_on": [
+    {
+     "path": "<runs>/recount_adjudication/comparison_with_audit.json",
+     "sha256_prefix": "535DF9B53D5E",
+     "entry": "R5[30 claims] labels with Q5 evidence; status['R-5']"
+    },
+    {
+     "path": "<runs>/recount/out/recount/RESULTS_SUMMARY.md",
+     "sha256_prefix": "4FA16E64AD17",
+     "entry": "Q5 cites verified archive members and exact source lines"
+    }
+   ],
+   "value_status": "agreed",
+   "determination": "code: N1, N2, N3, N4, N5, N6, N7, N8, S2, S3, S4, S5, C3, C4, C5, C6; inference: N1x, N9, S1, S6, S7, S8, S9, S10, C1, C2, C7, C8, C9, C10",
+   "preliminary": "not in the L4 record (the recount ran at L5)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  },
+  {
+   "id": "E5",
+   "endpoint": "E5 enterprise reuse curve",
+   "scope": "whole arm",
+   "rule_ref": "protocol v10 4.2 (line 289); 4.3 (line 291); 0.5 (line 177)",
+   "rests_on": [
+    {
+     "path": "<project-records>/02_design/locked_versions/R1_package_b_protocol_locked_7ecd70a0.md",
+     "sha256_prefix": "7ECD70A06952",
+     "entry": "4.2 decision; 4.3 status UNAVAILABLE at stage not_started"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L4/L4_LABEL_RECORD.md",
+     "sha256_prefix": "F6475DDEA8D9",
+     "entry": "section 5: not run in this revision; UNAVAILABLE at stage not_started"
+    },
+    {
+     "path": "<audit-records>/package_b_run/L4/L4_LABELS_PRELIMINARY.20261118T212321.json",
+     "sha256_prefix": "285889E7F99D",
+     "entry": "labels.E5"
+    }
+   ],
+   "value_status": "not_recomputed",
+   "determination": "not run",
+   "preliminary": "not run in this revision; terminal status UNAVAILABLE at stage not_started (4.3)",
+   "difference": "none",
+   "row_7_2": "[public copy: the row of the manuscript plan of protocol 7.2 is omitted]"
+  }
+ ],
+ "withheld": [
+  {
+   "item": "R-1d audit value (e): clock-understated collision 144 to 24 unsafe acceptances in each of the four cells (audit line 62)",
+   "reason": "superseded under 5.5 step 4: produced by the audit's float threshold comparison at audit_checks.py line 60; the owner's step-3 correction gives 0, and the recount and the third count agree on the exact value 144 to 0 (STEP3_COMPARISON_R1D.json 03CAF97DA10D)"
+  },
+  {
+   "item": "R-1c audit sentence: 'pure records in the safe and NAT arms exactly 0.220 s' (audit line 61)",
+   "reason": "not admitted by the result object of 5.5 step 6: the recount and the third count share 0.150 s (F1) and 0.150 to 1.353 s (F2) in the UDP directionality arm; 0.220 s holds only in clock_calibrated, unique_control and the three NAT arms (ADJUDICATION_R1C_R1D.json 639F79F48580)"
+  },
+  {
+   "item": "R-3a-c composite reading: 'a 2.995 s record containing a 1.855 s gap' in export-boundary displacement (audit line 90)",
+   "reason": "not supported by the recount: the 2.995 s record's own gap is 1854109/1000 ms (1.854 s) and the 1.855 s gap belongs to a 2.937 s record; the two numbers pass only as separate maxima (comparison_with_audit.json 535DF9B53D5E, R-3a-c rows)"
+  },
+  {
+   "item": "R-4c read as universal: 'alert 0.170 s after the marker, at the FIN packet time' outside the FIN levels of the TCP-termination arm",
+   "reason": "the agreement holds for the audit's population only; clock_understated_collision (0.000-0.170 s), combined_stress (1.670-4.670 s) and export_boundary_displacement (0.000-1.816 s) deviate (comparison_with_audit.json, R-4c scope caveat)"
+  },
+  {
+   "item": "R-5 claims labelled inference (N1x, N9, S1, S6, S7, S8, S9, S10, C1, C2, C7, C8, C9, C10) and any T2 (Suricata 8.0.6) statement resting on C5",
+   "reason": "5.4 (line 330): no 'code' statement; the text may say only that the measured behaviour is consistent with them; for 8.0.6 the capture-end drain is in a different function (FlowWorkToDoCleanup)"
+  },
+  {
+   "item": "E1 second evaluation, version 1 (run fw3-r1-pkgb-l5-e1eval-agentb-20261119): E1-R 0 of 576, E1-D 160 of 4,608, E1-W 0 of 2,304 passing P4",
+   "reason": "not counts of E1 (D1.6) and excluded from evidentiary use (D1.10); reportable only as the diagnostic totals that D1.7 places beside version 2"
+  },
+  {
+   "item": "the name 'cumulative flags' for the twelfth projected field (%fl) in the sentence of 2.8",
+   "reason": "at the date of this record the name rested on one source, so the reporting step did not admit it (two-source rule); the readings compare the field as emitted text and do not depend on its name. Deviation D2 (D2.4), recorded later, gives the correct name of the field"
+  },
+  {
+   "item": "any E5 number, reading, curve, count, share or statement about how often a five-tuple is reused at the enterprise site",
+   "reason": "E5 was not run (4.2, 4.3); no E5 value exists, only its terminal status UNAVAILABLE at stage not_started"
+  }
+ ],
+ "d1_7": "E1 is reported as deviated, with both versions of its second evaluation. Version 1 (locked v10 packet, run fw3-r1-pkgb-l5-e1eval-agentb-20261119) carries no count of E1 and no determination of this step. Version 2 (D1 clarified packet 01C648AEB744, folder <runs>/twin_witness_evaluation_d1/) agrees with the run in 201 of 201 items and carries E1-F1-0.5 to E1-F2-1.5, E1-witness-F1, E1-witness-F2 and E1-protocol-only-scopes. E1-prerequisite-2.9 rests on neither version (the E2 replay control agreed with E2's second evaluation, and run records that 5.6 does not recompute)."
+}

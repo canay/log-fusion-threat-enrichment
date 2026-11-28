@@ -1,0 +1,65 @@
+[
+    {
+        "Id": "sha256:ca6a3fad1e7765a8cf9f20a1f5e2cc3698dcda3ac10901a979b296e50601f99e",
+        "RepoTags": [
+            "jasonish/suricata:8.0.6"
+        ],
+        "RepoDigests": [
+            "jasonish/suricata@sha256:ca6a3fad1e7765a8cf9f20a1f5e2cc3698dcda3ac10901a979b296e50601f99e"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-08-24T23:10:34.261009851Z",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.utf8"
+            ],
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Volumes": {
+                "/etc/suricata": {},
+                "/var/lib/suricata": {},
+                "/var/log/suricata": {},
+                "/var/run/suricata": {}
+            },
+            "WorkingDir": "/",
+            "ArgsEscaped": true
+        },
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Size": 164668063,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:638767f22007455981b7714256769f7b818bcf2a1de4580ea10480e1b1a3d050",
+                "sha256:17bacff2005a8ef0d22a14f55698a5df8e1cda8267e9e0d2de05b661477a5104",
+                "sha256:76bcc89d83ba2163c17bbb3d5be1daceb9f3a7c02e6a2eb5f8c44beaeec2e477",
+                "sha256:4c2e756814bdf2a1bb531feb08eb720bcd6d6d1bc9844af234edacdc02ac75fc",
+                "sha256:2d5f7b99a1c687b265af227106e112fb6a162163f0e7f9081a78657a6aaae1cc",
+                "sha256:07960825cb4c7dec5816119eb6e24c51c4117e9ec7954bd72d5d58798376b9d3",
+                "sha256:d14a2da59c2acd9db288101c64b9f990aee3fdbee0ce77ec9ddaf33683585dcf",
+                "sha256:e47e33ffe2a4c57fb9914ba70dd01c7887d3c36c161934fb21f614f826b95bb7",
+                "sha256:0ae816889c1a101db67ab3797315d57889b051262c98b16f18b8e1dd4202feb4",
+                "sha256:899fb7e738bd98c8843ea4c4043468e477f4c758c4383bcd685629f6ca7b5a4c",
+                "sha256:00613b502d344f6fbbab92492de8509358726d343565866755e773136df36726",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-08-27T23:16:59.401474197Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+            "digest": "sha256:ca6a3fad1e7765a8cf9f20a1f5e2cc3698dcda3ac10901a979b296e50601f99e",
+            "size": 743
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "docker.io/jasonish/suricata"
+                }
+            ]
+        }
+    }
+]

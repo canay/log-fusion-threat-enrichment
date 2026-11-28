@@ -1,0 +1,184 @@
+{
+  "clock_bound_s": 0.25,
+  "direction_semantics": "native_unidirectional_forward_match",
+  "flow_key": [
+    "src_ip",
+    "src_port",
+    "dest_ip",
+    "dest_port",
+    "proto"
+  ],
+  "intervals": [
+    {
+      "complete_through": 1610459221,
+      "file_window_end": 1610459220,
+      "file_window_start": 1610459160,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "427B065349878421"
+    },
+    {
+      "complete_through": 1610459341,
+      "file_window_end": 1610459340,
+      "file_window_start": 1610459280,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "02FF7803A41BA9A6"
+    },
+    {
+      "complete_through": 1610459461,
+      "file_window_end": 1610459460,
+      "file_window_start": 1610459400,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "5D5BB8628CBE5B17"
+    },
+    {
+      "complete_through": 1610459581,
+      "file_window_end": 1610459580,
+      "file_window_start": 1610459520,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "98D73262F932C808"
+    },
+    {
+      "complete_through": 1610459701,
+      "file_window_end": 1610459700,
+      "file_window_start": 1610459640,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "05BA8DC2F060245B"
+    },
+    {
+      "complete_through": 1610459821,
+      "file_window_end": 1610459820,
+      "file_window_start": 1610459760,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "2B58EE28B5FD85F1"
+    },
+    {
+      "complete_through": 1610459941,
+      "file_window_end": 1610459940,
+      "file_window_start": 1610459880,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "6E31DE5FE28AAA83"
+    },
+    {
+      "complete_through": 1610460061,
+      "file_window_end": 1610460060,
+      "file_window_start": 1610460000,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "2E5803214D8B069E"
+    },
+    {
+      "complete_through": 1610460119,
+      "file_window_end": 1610460180,
+      "file_window_start": 1610460120,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "0B56755DE6F828DC"
+    },
+    {
+      "complete_through": 1610460239,
+      "file_window_end": 1610460300,
+      "file_window_start": 1610460240,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "A7D7F06BF6E4C062"
+    },
+    {
+      "complete_through": 1610460421,
+      "file_window_end": 1610460420,
+      "file_window_start": 1610460360,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "DA53E3BF507DB63D"
+    },
+    {
+      "complete_through": 1610460541,
+      "file_window_end": 1610460540,
+      "file_window_start": 1610460480,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "9527A1254F1F6EB0"
+    },
+    {
+      "complete_through": 1610460661,
+      "file_window_end": 1610460660,
+      "file_window_start": 1610460600,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "4A544ACD38B6B4EF"
+    },
+    {
+      "complete_through": 1610460781,
+      "file_window_end": 1610460780,
+      "file_window_start": 1610460720,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "1C80FF54D3EFA626"
+    },
+    {
+      "complete_through": 1610460839,
+      "file_window_end": 1610460900,
+      "file_window_start": 1610460840,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "AC12C4A234AE610C"
+    },
+    {
+      "complete_through": 1610460959,
+      "file_window_end": 1610461020,
+      "file_window_start": 1610460960,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "4BCBEBA498650E71"
+    },
+    {
+      "complete_through": 1610461141,
+      "file_window_end": 1610461140,
+      "file_window_start": 1610461080,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "2B66413EDD6C0723"
+    },
+    {
+      "complete_through": 1610461261,
+      "file_window_end": 1610461260,
+      "file_window_start": 1610461200,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "D3469137440804AB"
+    },
+    {
+      "complete_through": 1610461319,
+      "file_window_end": 1610461380,
+      "file_window_start": 1610461320,
+      "freshness_attestation": "KNOWN_INCOMPLETE",
+      "interval_id": "8374BA625D43266F"
+    },
+    {
+      "complete_through": 1610461501,
+      "file_window_end": 1610461500,
+      "file_window_start": 1610461440,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "6350FC57A66A8DCE"
+    },
+    {
+      "complete_through": 1610461621,
+      "file_window_end": 1610461620,
+      "file_window_start": 1610461560,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "CBFDB3334ECDB48B"
+    },
+    {
+      "complete_through": 1610461741,
+      "file_window_end": 1610461740,
+      "file_window_start": 1610461680,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "77EBFB694C30251C"
+    },
+    {
+      "complete_through": 1610461861,
+      "file_window_end": 1610461860,
+      "file_window_start": 1610461800,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "6B79FEC930DE87FF"
+    },
+    {
+      "complete_through": 1610461981,
+      "file_window_end": 1610461980,
+      "file_window_start": 1610461920,
+      "freshness_attestation": "FRESH_ATTESTED",
+      "interval_id": "0F4D50C3859EFA72"
+    }
+  ],
+  "nat_mappings": [],
+  "pool_id": "A5196BCCB298BA63B9EB",
+  "schema_version": 1
+}
