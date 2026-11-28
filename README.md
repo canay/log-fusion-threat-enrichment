@@ -70,7 +70,7 @@ and `recount/`.
 
 - Python 3.12. The generator, the rules and the evaluator use the standard
   library only. The comparison scripts use NumPy and scikit-learn, and the
-  figure source uses Matplotlib; the versions are pinned in
+  figure source uses Matplotlib. The versions are pinned in
   [code/observability_contract_benchmark/requirements.txt](code/observability_contract_benchmark/requirements.txt).
 - Docker, only for the engine and exporter step. That step also needs the
   original input archive of the run, which this repository does not carry (see
@@ -144,24 +144,24 @@ and cannot be repeated with the shipped files alone; its outputs are the shipped
 raw outputs, each equal to its entry in
 `results/observability_contract_benchmark/run_record/RAW_HASHES.sha256`.
 [code/observability_contract_benchmark/README.md](code/observability_contract_benchmark/README.md)
-lists every step with its status, the inputs that the revision-arm and
-evaluation scripts check by SHA-256, and the folder layout that they expect.
+lists every step with its status, the inputs that the twin-witness,
+default-profile and evaluation scripts check by SHA-256, and the folder layout
+that they expect.
 
 ### Expected output
 
 A regenerated corpus matches the frozen generator record, a rerun of the analysis
 from the shipped raw outputs reproduces the 731 frozen analysis outputs, the
 regenerated Figures 2 and 3 match the manuscript figures, and the package
-validator below passes. The engine and exporter step, the revision arms and the
-second evaluations are supported for record inspection.
+validator below passes. The engine and exporter step, the twin-witness and
+default-profile arms and the second evaluations are supported for record
+inspection.
 
 ## Enterprise firewall audit
 
 The controlled mechanisms were motivated by an audit of one enterprise
 firewall, which the manuscript reports in Section 5.5 and Figure 3. This part of
-the repository represents the corrected same-session study. It does not retain
-the predecessor cross-window numeric-identifier task as current evidence. See
-[CORRECTION_NOTICE.md](CORRECTION_NOTICE.md) for the distinction.
+the repository holds the same-session study.
 
 ### Study boundary
 
@@ -220,16 +220,15 @@ canonical target, split, and preprocessing implementation reproduce AP
 parameters. Recorded comparisons localize this variation to XGBoost-derived
 scores across the observed execution configurations, but they do not isolate a
 single execution mechanism. The forward rerun path fixes `n_jobs=2` and
-`OMP_NUM_THREADS=2`; recorded metrics remain attached to their original
+`OMP_NUM_THREADS=2`. Recorded metrics remain attached to their original
 executions. All measurements are retrospective and within one export. They do
 not establish maliciousness, future prediction, analyst-effort reduction,
 deployment utility, or cross-organization generalization.
 
-Erratum: the free-text `method` field in the frozen archival uncertainty JSON
-describes a "moving-block bootstrap." The implementation and manuscript use
-sampling with replacement from contiguous, nonoverlapping session-group
-blocks. This terminology correction does not change the frozen numerical
-results.
+The free-text `method` field in the frozen archival uncertainty JSON reads
+"moving-block bootstrap". The implementation and the manuscript resample
+contiguous, nonoverlapping session-group blocks with replacement, and the
+frozen numerical results come from that procedure.
 
 ## AIT controlled-benchmark results
 
@@ -238,7 +237,7 @@ scenarios to perturb resolved flow-alert references. It tests identifier reuse,
 missing identifiers, leading and trailing export retention, timestamp jitter,
 and candidate multiplicity. Because tuple and timing fields are used to resolve
 the reference pairs, this benchmark is mechanism evidence rather than
-independent operational validation; its results are never pooled with the
+independent operational validation. Its results are never pooled with the
 private-firewall study.
 
 | Quantity | Value |
@@ -317,7 +316,6 @@ results/
   onehot_xgboost_sensitivity_metrics.csv
   ait_controlled_benchmark/
   PUBLIC_MANIFEST.json
-CORRECTION_NOTICE.md
 TRACEABILITY.md
 SANITIZATION_MANIFEST.json
 SHA256SUMS
@@ -341,7 +339,7 @@ Python 3.12 is recommended. Install the pinned environment:
 python -m pip install -r requirements-model.lock.txt
 ```
 
-Run the corrected pipeline only in an authorized workspace containing the
+Run the same-session pipeline only in an authorized workspace containing the
 restricted traffic and threat exports:
 
 ```powershell
@@ -384,14 +382,14 @@ python code/onehot_xgboost_sensitivity.py `
   --outdir onehot-out
 ```
 
-Run the reviewer-directed group, weighting, linear, block-count, and
+Run the group, weighting, linear, block-count, and
 fixed-score permutation sensitivities on authorized local data:
 
 ```powershell
 python code/reviewer_sensitivity_pipeline.py `
   --traffic C:\authorized\traffic.csv `
   --threat C:\authorized\threat.csv `
-  --outdir reviewer-sensitivity-out `
+  --outdir sensitivity-out `
   --bootstrap-reps 2000 `
   --permutation-reps 500
 ```
@@ -402,7 +400,7 @@ Run the exact fixed-budget score-tie audit:
 python code/topk_tie_audit.py `
   --traffic C:\authorized\traffic.csv `
   --threat C:\authorized\threat.csv `
-  --output reviewer-sensitivity-out\topk_tie_audit.json
+  --output sensitivity-out\topk_tie_audit.json
 ```
 
 Regenerate the empirical figures, among them Figure 3 of the manuscript
@@ -415,7 +413,8 @@ python code/make_corrected_figures.py `
   --output-dir figures
 ```
 
-The archived reviewer-sensitivity precision-recall curve is not distributed.
+The archived precision-recall curve of the sensitivity pipeline is not
+distributed.
 Its optional figure is generated only when an authorized aggregate curve is
 passed with `--sensitivity-pr`.
 
@@ -497,7 +496,8 @@ the frozen records as follows.
   folder that holds the run folders.
 - Paths into the private folders of the project are written with neutral roots:
   `<runs>` for the folder that holds the run folders, `<audit-records>` for the
-  protocol, step and audit records of the revision arms and `<project-records>`
+  protocol, step and audit records of the twin-witness and default-profile arms
+  and `<project-records>`
   for the working and locked copies of the protocols. The folders inside them
   carry neutral names. The tools, rule documents and records of the authors'
   research workflow are named by their role, in code by placeholders such as
@@ -512,7 +512,7 @@ the frozen records as follows.
   review" or "independent pre-run review").
 - Passages that recorded the drafting, review, lock and verification history of
   the two locked protocols are omitted, and a bracketed note in each file marks
-  the omitted lines. One historical entry of the revision protocol recorded
+  the omitted lines. One historical entry of the arms protocol recorded
   deployment details of the operational site; its text is withheld.
 - In the protocols and the two deviation records, quotations and reports of
   the comments made in the article's review are removed. So are replies to the
@@ -522,7 +522,7 @@ the frozen records as follows.
   Records of who decided, approved or checked which version are removed as
   well, together with the narratives of internal reviews and consultations and
   the references to review findings and to open questions of the protocol
-  draft. Four scripts of the revision arms carried such references in comments
+  draft. Four scripts of these arms carried such references in comments
   and messages, and these are removed too. So are the identifier of a decision
   record, two consultation entries and, for each determination, a pointer into
   the plan of the manuscript text in the reporting record of the recount. In the

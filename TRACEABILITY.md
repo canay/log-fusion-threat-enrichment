@@ -7,11 +7,11 @@ firewall audit, one externally sourced controlled benchmark, and the runs of the
 constructed observability-contract benchmark:
 
 ```text
-2026-07-17 strict-temporal corrected same-session exposure-uncertainty run
-2026-07-24 reviewer-sensitivity closure run
+2026-07-17 strict-temporal same-session exposure-uncertainty run
+2026-07-24 sensitivity closure run
 2026-07-25 locked-script current-host reproduction run
 2026-07-25 major-trigger construct-closure run
-2026-07-25 reviewer-major round-2 audit run
+2026-07-25 round-2 audit run
 2026-07-25 one-hot XGBoost representation-sensitivity run
 2026-08-10 AIT controlled-linkage benchmark across eight testbed scenarios
 2026-08-28 observability-contract benchmark, confirmatory run (576 invocations; label confirmatory_run_relaunch2)
@@ -80,7 +80,7 @@ outputs (README.md, "Run").
 
 | Claim family | Public evidence |
 |---|---|
-| Corrected target and linkage acceptance | `results/corrected_linkage_results.json` |
+| Same-session target and linkage acceptance | `results/corrected_linkage_results.json` |
 | Current-host locked reference, exposure-only, and rolling-origin metrics | `results/current_host_locked_reproduction.json` |
 | Primary, seed, and rolling-origin model metrics | `results/corrected_linkage_metrics.csv` |
 | Fixed-budget descriptive precision and recall point measurements | `results/corrected_linkage_topk.csv` |
@@ -108,11 +108,11 @@ outputs (README.md, "Run").
 | AIT acquisition links and source checksums | `data/ait_controlled_benchmark/README.md` |
 | AIT controlled-benchmark implementation | `code/ait_controlled_benchmark/src/` |
 | Exact historical producing script | `code/archive/strict_temporal_exposure_uncertainty_pipeline_locked_20260717.py` |
-| Forward corrected target, strict split, exposure, and uncertainty implementation | `code/strict_temporal_exposure_uncertainty_pipeline.py` |
+| Forward same-session target, strict split, exposure, and uncertainty implementation | `code/strict_temporal_exposure_uncertainty_pipeline.py` |
 | Construct-closure implementation | `code/major_trigger_closure.py` |
 | Exact-set, timestamp, zero-ID, feature-boundary, and provenance implementation | `code/reviewer_major_round2.py` |
 | One-hot XGBoost representation-sensitivity implementation | `code/onehot_xgboost_sensitivity.py` |
-| Reviewer-sensitivity and fixed-score permutation implementation | `code/reviewer_sensitivity_pipeline.py` |
+| Sensitivity and fixed-score permutation implementation | `code/reviewer_sensitivity_pipeline.py` |
 | Exact fixed-budget score-tie implementation | `code/topk_tie_audit.py` |
 | Exact modeling dependency lock | `requirements-model.lock.txt` |
 | Empirical figure regeneration | `code/make_corrected_figures.py`, `code/fig_style.py` |
@@ -137,7 +137,7 @@ README gives the status of each and states whether archived copies are offered.
 
 Run label in Table S11. Table S11 of the Supporting Information names the version-1 second evaluation of the twin-witness arm by its working run label and its run-manifest SHA-256, which begins with F964D17F1383. In this repository the same run carries the label `fw3-r1-pkgb-l5-e1eval-agentb-20261119`, with the same run-manifest SHA-256 (`results/observability_contract_benchmark/recount/reporting_step.json`); its summary is `results/observability_contract_benchmark/second_evaluations/twin_witness_evaluation_v1.md`.
 
-## Model lines of the revision arms and the recount
+## Model lines of the twin-witness and default-profile arms and the recount
 
 Section S12 of the Supporting Information states which evaluations computed the
 counts of the twin-witness and default-profile arms and which of them share an

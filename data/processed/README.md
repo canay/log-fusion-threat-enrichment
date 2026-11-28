@@ -5,7 +5,7 @@ No processed row-level dataset is distributed in this repository.
 The manuscript and public package may report privacy-screened aggregate counts
 and metrics. Institutional permission also covers anonymized aggregate
 application, category, and policy-pocket summaries when they are derived from
-the corrected same-session target and contain no row-level mapping.
+the same-session target and contain no row-level mapping.
 
 Do not place any of the following under this directory:
 

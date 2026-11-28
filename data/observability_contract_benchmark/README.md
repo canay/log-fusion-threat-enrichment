@@ -55,8 +55,8 @@ Suricata outputs from the inputs of the recount.
 
 The repository keeps every file at or below 5 MiB, the limit of its own validator, which also stays well below the
 50 MB warning and 100 MB limit of GitHub, and the files that this release adds total less than 50 MB. On 2026-11-28
-the authors decided, as recorded in their decision log, to release the constructed benchmark with the revision of
-the article. Under that decision and these size limits, the files below were deliberately left out on the same
+the authors decided, as recorded in their decision log, to release the constructed benchmark in this repository.
+Under that decision and these size limits, the files below were deliberately left out on the same
 date. Each one is either written again byte for byte from the shipped files or kept as an archived copy by the
 authors.
 Requests for an archived copy go to the corresponding author of the article. An item whose status reads
@@ -109,4 +109,4 @@ written with neutral roots (for example `<audit-records>/package_b_protocol/reco
 `code/observability_contract_benchmark/README.md` maps to this repository. The instructions of the evaluation
 packets that named private project folders are replaced by the same restriction without the folder names. The
 locked SHA-256 values quoted inside the protocols (for example `FB4B7DFB...` for the matched-coverage protocol and
-`7ECD70A0...` for the revision protocol) refer to the frozen originals.
+`7ECD70A0...` for the arms protocol) refer to the frozen originals.

@@ -94,7 +94,7 @@ the run, for example its time probe, which are not shipped; its result is
 the comparison, the re-derivation and the seed-level report are in `results/observability_contract_benchmark/`
 (`aggregate/`, `validation/`, `matched_coverage/`, `membership_rederivation/`, `seed_stability/`).
 
-## Inputs that the revision and evaluation scripts check by SHA-256
+## Inputs that the arm and evaluation scripts check by SHA-256
 
 A public copy keeps the SHA-256 of its frozen original in `SANITIZATION_MANIFEST.json` (`original_sha256`), and
 that value is the one the scripts check. The public copy differs from it only by the changes that the manifest
@@ -120,7 +120,7 @@ same manifest; a byte copy is checked against the prefix in the table directly.
 | run manifest of the confirmatory run `RUN_MANIFEST.json` | `F1ADDC5D1383` | public copy, `results/observability_contract_benchmark/run_record/RUN_MANIFEST.json` |
 | `RUN_PROVENANCE.json` | `54FB22BEC38E` | byte copy, `results/observability_contract_benchmark/run_record/RUN_PROVENANCE.json` |
 | `PACKAGE_MANIFEST.json` | `10461C80E266` | public copy, `data/observability_contract_benchmark/config/PACKAGE_MANIFEST.json` |
-| locked protocol of the revision arms | `7ECD70A06952` | public copy, `data/observability_contract_benchmark/protocols/revision_arms_protocol.md` |
+| locked protocol of the twin-witness and default-profile arms | `7ECD70A06952` | public copy, `data/observability_contract_benchmark/protocols/revision_arms_protocol.md` |
 | frozen harness `run_full_r3_relaunch2_phased.sh` | `424249D841D8` | public copy, `toolchain/run_full_r3_relaunch2_phased.sh` |
 | execution configuration `full_r3_execution_relaunch2.json` | `912AD18273F0` | public copy, `data/observability_contract_benchmark/config/full_r3_execution_relaunch2.json` |
 | generator `generate_full_r3.py` | `BE5E61F3962F` | byte copy, `generator/generate_full_r3.py` |
@@ -144,7 +144,7 @@ same manifest; a byte copy is checked against the prefix in the table directly.
 
 ## Layout expected by the frozen run scripts
 
-The comparison, revision-arm and evaluation scripts address their inputs through the folder layout of their run.
+The comparison, arm and evaluation scripts address their inputs through the folder layout of their run.
 To inspect one of them against the records, read its paths through this table:
 
 | Run layout | Repository path |
@@ -173,7 +173,7 @@ workflow, with the neutral roots and placeholders below:
 | `<runs>/<label>/` | the folder that holds the run folders; `<label>` is the run label | the run folders, read through the table above |
 | `<audit-records>/package_b_protocol/recount_inputs/`, `.../eval_inputs/` | recount and evaluation inputs of the revision-arm protocol | `data/observability_contract_benchmark/evaluation_inputs/`; the Suricata outputs of `recount_inputs/eve/` are `results/observability_contract_benchmark/engine_records/`; the first twin-witness binding record (`8CD8EFBE0025`) is not shipped, and the `e1_eval_binding.json` of `evaluation_inputs/` is the record written under deviation D1 (`7E7E1BCA6D3A`; see the layout table above); the table of inputs above gives the SHA-256 of each frozen version, and a downloaded public copy is checked against the `public_sha256` of its entry in `SANITIZATION_MANIFEST.json` |
 | `<audit-records>/package_b_protocol/protocol_drafts/`, `.../protocol_drafts_v<n>/` | drafting records and packet specifications of that protocol | not shipped, apart from `input_manifest_pcap_psv.json` (byte copy in `evaluation_inputs/`) |
-| `<audit-records>/package_b_run/L4/` to `L7/`, `W1/` | records of the steps of the revision arms: bindings, comparisons, reporting values and evidence | not shipped; the reporting step is `results/observability_contract_benchmark/recount/reporting_step.json` |
+| `<audit-records>/package_b_run/L4/` to `L7/`, `W1/` | records of the steps of the twin-witness and default-profile arms: bindings, comparisons, reporting values and evidence | not shipped; the reporting step is `results/observability_contract_benchmark/recount/reporting_step.json` |
 | `<audit-records>/method_audit/` | records of the method audit of 2026-11-13 | not shipped; its duration-filter script is `revision_evaluation/audit_code_correction/audit_checks.original.py` |
 | `<audit-records>/d2_search/` | search record of deviation D2 | not shipped |
 | `<project-records>/02_design/` and `.../locked_versions/` | working and locked copies of the protocols and deviation records | public copies in `data/observability_contract_benchmark/protocols/` |

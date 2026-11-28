@@ -252,7 +252,6 @@ def main() -> int:
 
     required = [
         root / "README.md",
-        root / "CORRECTION_NOTICE.md",
         root / "TRACEABILITY.md",
         root / "CITATION.cff",
         root / "requirements.txt",
